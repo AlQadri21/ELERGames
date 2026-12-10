@@ -2,13 +2,18 @@
   "slug": "02_main_stage",
   "title": "Main Stage",
   "description": "Main Stage Map -> Story/Tutorial -> Team & Item Setup -> Select Friend Support -> Battle -> Clear/Roulette.",
+  "coverage_status": "sebagian",
+  "known_gaps": "Hanya Stage 1 dari Video 02; belum ada battle kalah/fail, repeat/multiplier penuh, atau feather tidak cukup.",
   "source_videos": [
     "02_screen-20261210-070442"
   ],
   "counts": {
     "states": 21,
     "primary_states": 21,
+    "unique_states": 17,
+    "duplicate_states": 4,
     "transitions": 22,
+    "transitions_action_unidentified": 6,
     "cropped_templates": 4,
     "sprites": 137
   },
@@ -381,7 +386,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_02_00m26s73_main_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v02_state_02_00m26s73_main_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 3,
@@ -409,7 +415,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_03_00m28s40_main_stage_story_intro.png",
       "by_goal_keyframe_file": "keyframes/v02_state_03_00m28s40_main_stage_story_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 4,
@@ -515,7 +522,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_04_00m30s60_main_stage_story_intro.png",
       "by_goal_keyframe_file": "keyframes/v02_state_04_00m30s60_main_stage_story_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 5,
@@ -1011,7 +1019,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_05_00m32s58_stage_tutorial_repeat_multiplier_sho.png",
       "by_goal_keyframe_file": "keyframes/v02_state_05_00m32s58_stage_tutorial_repeat_multiplier_sho.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 6,
@@ -1326,7 +1335,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_06_00m34s77_stage_tutorial_repeat_multiplier_sho.png",
       "by_goal_keyframe_file": "keyframes/v02_state_06_00m34s77_stage_tutorial_repeat_multiplier_sho.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 7,
@@ -1804,7 +1814,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_07_00m41s14_stage_tutorial_repeat_multiplier_sho.png",
       "by_goal_keyframe_file": "keyframes/v02_state_07_00m41s14_stage_tutorial_repeat_multiplier_sho.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 8,
@@ -2408,7 +2419,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_08_00m43s44_stage_tutorial_repeat_multiplier_sho.png",
       "by_goal_keyframe_file": "keyframes/v02_state_08_00m43s44_stage_tutorial_repeat_multiplier_sho.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 9,
@@ -2886,7 +2898,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_09_00m45s42_stage_tutorial_repeat_multiplier_sho.png",
       "by_goal_keyframe_file": "keyframes/v02_state_09_00m45s42_stage_tutorial_repeat_multiplier_sho.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 10,
@@ -3498,7 +3511,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_10_00m49s29_stage_team_item_setup.png",
       "by_goal_keyframe_file": "keyframes/v02_state_10_00m49s29_stage_team_item_setup.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 11,
@@ -4110,7 +4124,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_11_00m51s69_stage_team_item_setup.png",
       "by_goal_keyframe_file": "keyframes/v02_state_11_00m51s69_stage_team_item_setup.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 12,
@@ -4576,7 +4591,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_12_00m54s72_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v02_state_12_00m54s72_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 13,
@@ -5042,7 +5058,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_13_00m55s66_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v02_state_13_00m55s66_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 14,
@@ -5507,7 +5524,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_14_00m58s06_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v02_state_14_00m58s06_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 15,
@@ -5788,7 +5806,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_15_01m01s19_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v02_state_15_01m01s19_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 16,
@@ -6031,7 +6050,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_16_01m04s53_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v02_state_16_01m04s53_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 17,
@@ -6527,7 +6547,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_17_01m19s36_battle_clear_victory.png",
       "by_goal_keyframe_file": "keyframes/v02_state_17_01m19s36_battle_clear_victory.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 18,
@@ -6709,7 +6730,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_18_01m30s95_battle_clear_bonus_roulette.png",
       "by_goal_keyframe_file": "keyframes/v02_state_18_01m30s95_battle_clear_bonus_roulette.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 19,
@@ -6931,7 +6953,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_19_01m32s52_battle_clear_bonus_roulette.png",
       "by_goal_keyframe_file": "keyframes/v02_state_19_01m32s52_battle_clear_bonus_roulette.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 20,
@@ -7134,7 +7157,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_20_01m37s53_battle_clear_bonus_roulette.png",
       "by_goal_keyframe_file": "keyframes/v02_state_20_01m37s53_battle_clear_bonus_roulette.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 21,
@@ -7358,7 +7382,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_21_01m43s06_battle_clear_bonus_roulette.png",
       "by_goal_keyframe_file": "keyframes/v02_state_21_01m43s06_battle_clear_bonus_roulette.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 22,
@@ -7746,7 +7771,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_22_01m47s97_main_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v02_state_22_01m47s97_main_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -7798,7 +7824,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Lobby / Home Screen] -> [Main Stage Map]"
     },
     {
       "step_id": 2,
@@ -7848,7 +7876,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Main Stage Map] -> [Main Stage: Story Intro]"
     },
     {
       "step_id": 3,
@@ -7898,7 +7928,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Main Stage: Story Intro -> Main Stage: Story Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 4,
@@ -7948,7 +7980,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Main Stage: Story Intro] -> [Stage: Tutorial (Repeat / Multiplier / Shortcut)]"
     },
     {
       "step_id": 5,
@@ -7998,7 +8032,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [Stage: Tutorial (Repeat / Multiplier / Shortcut)]"
     },
     {
       "step_id": 6,
@@ -8048,7 +8084,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Stage: Tutorial (Repeat / Multiplier / Shortcut)]"
     },
     {
       "step_id": 7,
@@ -8098,7 +8136,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Stage: Tutorial (Repeat / Multiplier / Shortcut) -> Stage: Tutorial (Repeat / Multiplier / Shortcut) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 8,
@@ -8148,7 +8188,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Stage: Tutorial (Repeat / Multiplier / Shortcut) -> Stage: Tutorial (Repeat / Multiplier / Shortcut) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 9,
@@ -8198,7 +8240,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Stage: Tutorial (Repeat / Multiplier / Shortcut)] -> lanjut ke [Stage: Team & Item Setup]"
     },
     {
       "step_id": 10,
@@ -8248,7 +8292,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Toggle / klik kontrol UI [NEXT] pada [Stage: Team & Item Setup]"
     },
     {
       "step_id": 11,
@@ -8298,7 +8344,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Stage: Team & Item Setup] -> [Stage: Select Friend Support]"
     },
     {
       "step_id": 12,
@@ -8348,7 +8396,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Toggle / klik kontrol UI [START] pada [Stage: Select Friend Support]"
     },
     {
       "step_id": 13,
@@ -8398,7 +8448,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Stage: Select Friend Support]"
     },
     {
       "step_id": 14,
@@ -8448,7 +8500,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Stage: Select Friend Support] -> lanjut ke [Battle Gameplay HUD]"
     },
     {
       "step_id": 15,
@@ -8498,7 +8552,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Battle Gameplay HUD -> Battle Gameplay HUD (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 16,
@@ -8548,7 +8604,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Gameplay HUD] -> [Battle Clear / Victory]"
     },
     {
       "step_id": 17,
@@ -8598,7 +8656,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Clear / Victory] -> [Battle Clear Bonus (Roulette)]"
     },
     {
       "step_id": 18,
@@ -8648,7 +8708,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Battle Clear Bonus (Roulette) -> Battle Clear Bonus (Roulette) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 19,
@@ -8698,7 +8760,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Battle Clear Bonus (Roulette) -> Battle Clear Bonus (Roulette) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 20,
@@ -8748,7 +8812,9 @@
       "sequence": 20,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Battle Clear Bonus (Roulette)]"
     },
     {
       "step_id": 21,
@@ -8798,7 +8864,9 @@
       "sequence": 21,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Battle Clear Bonus (Roulette)] -> lanjut ke [Main Stage Map]"
     },
     {
       "step_id": 22,
@@ -8848,7 +8916,9 @@
       "sequence": 22,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Main Stage Map] -> [Overlay: Quick Menu Dropdown]"
     }
   ],
   "templates": {
@@ -8877,7 +8947,8 @@
         "height": 108,
         "file": "btn_start.png",
         "by_goal_file": "templates/cropped/btn_start.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_next",
@@ -8902,7 +8973,8 @@
         "height": 106,
         "file": "btn_next.png",
         "by_goal_file": "templates/cropped/btn_next.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_free",
@@ -8927,7 +8999,8 @@
         "height": 62,
         "file": "btn_free.png",
         "by_goal_file": "templates/cropped/btn_free.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_retry",
@@ -8952,7 +9025,8 @@
         "height": 95,
         "file": "btn_retry.png",
         "by_goal_file": "templates/cropped/btn_retry.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       }
     ],
     "sprite_atlases": [

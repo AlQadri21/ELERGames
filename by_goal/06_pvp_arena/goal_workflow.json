@@ -2,13 +2,18 @@
   "slug": "06_pvp_arena",
   "title": "PVP Arena",
   "description": "PVP League Rank/Intro -> Ranker Info -> Battle -> Result (WIN).",
+  "coverage_status": "belum lengkap",
+  "known_gaps": "Hanya league intro + ranker info (13 state); belum ada battle PVP sungguhan maupun result PVP murni (battle di Video 04 adalah Friend Battle).",
   "source_videos": [
     "04_screen-20261210-071247"
   ],
   "counts": {
     "states": 17,
     "primary_states": 13,
+    "unique_states": 8,
+    "duplicate_states": 9,
     "transitions": 19,
+    "transitions_action_unidentified": 7,
     "cropped_templates": 4,
     "sprites": 37
   },
@@ -307,7 +312,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_06_00m22s70_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_06_00m22s70_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 7,
@@ -565,7 +571,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_07_00m30s10_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_07_00m30s10_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 8,
@@ -1007,7 +1014,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_08_00m32s91_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_08_00m32s91_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 9,
@@ -1521,7 +1529,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_09_00m38s01_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_09_00m38s01_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 10,
@@ -2109,7 +2118,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_10_00m41s13_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_10_00m41s13_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 11,
@@ -2587,7 +2597,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_11_00m48s22_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_11_00m48s22_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 12,
@@ -3119,7 +3130,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_12_00m50s71_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_12_00m50s71_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 13,
@@ -3705,7 +3717,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_13_00m54s15_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_13_00m54s15_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 14,
@@ -4183,7 +4196,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_14_00m57s69_pvp_league_rank_intro.png",
       "by_goal_keyframe_file": "keyframes/v04_state_14_00m57s69_pvp_league_rank_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 15,
@@ -4793,7 +4807,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_15_00m59s25_pvp_arena_ranker_info.png",
       "by_goal_keyframe_file": "keyframes/v04_state_15_00m59s25_pvp_arena_ranker_info.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 16,
@@ -5385,7 +5400,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_16_01m02s79_pvp_arena_ranker_info.png",
       "by_goal_keyframe_file": "keyframes/v04_state_16_01m02s79_pvp_arena_ranker_info.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 22,
@@ -5867,7 +5883,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_22_01m26s64_pvp_no_trophy_confirm.png",
       "by_goal_keyframe_file": "keyframes/v04_state_22_01m26s64_pvp_no_trophy_confirm.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -6206,7 +6223,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_24_01m34s66_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v04_state_24_01m34s66_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -6469,7 +6487,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_25_01m38s51_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v04_state_25_01m38s51_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 26,
@@ -6709,7 +6728,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_26_01m53s82_pvp_friend_battle_result_win.png",
       "by_goal_keyframe_file": "keyframes/v04_state_26_01m53s82_pvp_friend_battle_result_win.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 27,
@@ -7301,7 +7321,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_27_02m11s32_pvp_arena_ranker_info.png",
       "by_goal_keyframe_file": "keyframes/v04_state_27_02m11s32_pvp_arena_ranker_info.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 28,
@@ -7875,7 +7896,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_28_02m19s54_pvp_arena_ranker_info.png",
       "by_goal_keyframe_file": "keyframes/v04_state_28_02m19s54_pvp_arena_ranker_info.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -7927,7 +7949,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Lobby / Home Screen] -> [PVP: League Rank / Intro]"
     },
     {
       "step_id": 6,
@@ -7977,7 +8001,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "PVP: League Rank / Intro -> PVP: League Rank / Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 7,
@@ -8027,7 +8053,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "PVP: League Rank / Intro -> PVP: League Rank / Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 8,
@@ -8077,7 +8105,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [PVP: League Rank / Intro]"
     },
     {
       "step_id": 9,
@@ -8127,7 +8157,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [PVP: League Rank / Intro]"
     },
     {
       "step_id": 10,
@@ -8177,7 +8209,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "PVP: League Rank / Intro -> PVP: League Rank / Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 11,
@@ -8227,7 +8261,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "PVP: League Rank / Intro -> PVP: League Rank / Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 12,
@@ -8277,7 +8313,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "PVP: League Rank / Intro -> PVP: League Rank / Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 13,
@@ -8327,7 +8365,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "PVP: League Rank / Intro -> PVP: League Rank / Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 14,
@@ -8377,7 +8417,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [PVP: League Rank / Intro] -> [PVP Arena: Ranker Info]"
     },
     {
       "step_id": 15,
@@ -8427,7 +8469,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [PVP Arena: Ranker Info]"
     },
     {
       "step_id": 16,
@@ -8478,7 +8522,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [PVP Arena: Ranker Info] -> lanjut ke [Friend Battle: Opponent List]"
     },
     {
       "step_id": 21,
@@ -8529,7 +8575,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Friend Battle: Guardian Setup] -> [PVP: No Trophy Confirm]"
     },
     {
       "step_id": 22,
@@ -8580,7 +8628,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [PVP: No Trophy Confirm] -> lanjut ke [Friend Battle: Guardian Setup]"
     },
     {
       "step_id": 23,
@@ -8631,7 +8681,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Friend Battle: Guardian Setup] -> [Battle Gameplay HUD]"
     },
     {
       "step_id": 24,
@@ -8682,7 +8734,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Battle Gameplay HUD -> Battle Gameplay HUD (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 25,
@@ -8733,7 +8787,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Gameplay HUD] -> [PVP / Friend Battle Result (WIN)]"
     },
     {
       "step_id": 26,
@@ -8784,7 +8840,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [PVP / Friend Battle Result (WIN)] -> [PVP Arena: Ranker Info]"
     },
     {
       "step_id": 27,
@@ -8834,7 +8892,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [PVP Arena: Ranker Info]"
     }
   ],
   "templates": {
@@ -8863,7 +8923,8 @@
         "height": 89,
         "file": "btn_battle.png",
         "by_goal_file": "templates/cropped/btn_battle.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_defenders",
@@ -8888,7 +8949,8 @@
         "height": 80,
         "file": "btn_defenders.png",
         "by_goal_file": "templates/cropped/btn_defenders.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_record",
@@ -8913,7 +8975,8 @@
         "height": 81,
         "file": "btn_record.png",
         "by_goal_file": "templates/cropped/btn_record.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "tab_friends",
@@ -8938,7 +9001,8 @@
         "height": 77,
         "file": "tab_friends.png",
         "by_goal_file": "templates/cropped/tab_friends.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       }
     ],
     "sprite_atlases": [

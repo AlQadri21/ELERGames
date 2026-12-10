@@ -217,7 +217,7 @@ def write_master_workflow_md(root: Path, manifest: dict[str, Any], catalog: dict
             c19 = tr["changed_center_1920"]
             lines.append(
                 f"{tr['step_id']}. **`[{tr['before_time']} -> {tr['after_time']}]` ({tr['transition_kind']})** — {tr['action_description']}  \n"
-                f"   - Fokus Koordinat: Native `({c23[0]}, {c23[1]})` | Norm-1920 `({c19[0]}, {c19[1]})`  \n"
+                f"   - Pusat area berubah (bukan titik tap): Native `({c23[0]}, {c23[1]})` | Norm-1920 `({c19[0]}, {c19[1]})`  \n"
                 f"   - Foto: [`Sebelum`](extracted/{vid['folder']}/{tr['before_file']}) · "
                 f"[`Sesudah`](extracted/{vid['folder']}/{tr['after_file']}) · "
                 f"[`Kartu Perbandingan`](extracted/{vid['folder']}/{tr['compare_file']})"
@@ -688,6 +688,17 @@ function openLightbox(src, cap) {{
   document.getElementById('lightbox').style.display = 'flex';
 }}
 
+document.addEventListener('error', (ev) => {{
+  const img = ev.target;
+  if (img && img.tagName === 'IMG' && !img.dataset.missing) {{
+    img.dataset.missing = '1';
+    const note = document.createElement('div');
+    note.style.cssText = 'padding:18px 12px;color:var(--muted);font-size:12px;text-align:center';
+    note.textContent = 'PNG tidak ada di clone (di-ignore git) — kartu compare tetap tersedia, atau jalankan build di disk lokal.';
+    img.replaceWith(note);
+  }}
+}}, true);
+
 document.addEventListener('click', (ev) => {{
   const img = ev.target.closest('img[data-lb-src]');
   if (img) {{
@@ -841,7 +852,7 @@ function render() {{
       <div class="step-card">
         <div class="step-head">
           <div><strong>${{esc(t.source_label || ('Step ' + String(t.step_id).padStart(2,'0')))}}</strong> — ${{esc(t.action_description)}}</div>
-          <span class="badge ${{cls}}">${{esc(t.transition_kind)}} · Fokus (${{t.changed_center_2340[0]}}, ${{t.changed_center_2340[1]}})</span>
+          <span class="badge ${{cls}}">${{esc(t.transition_kind)}} · Pusat berubah, bukan titik tap (${{t.changed_center_2340[0]}}, ${{t.changed_center_2340[1]}})</span>
         </div>
         <div class="pair-grid">
           <div class="img-box">

@@ -6,8 +6,16 @@ Repositori ini disiapkan agar **AI coding agent berikutnya** (Claude Code, Codex
 
 ---
 
-## 1. Isi Repositori (Sudah Selesai & Terverifikasi 100%)
+## 1. Isi Repositori
 
+> **Catatan cakupan (audit 2026-12-11):** dataset ini fondasi per-fitur
+> dari 7 video, **belum mewakili keseluruhan game** dan alur per tugas
+> belum sempurna (mis. Special Stage dan PVP belum ada battle-nya,
+> awal reroll login/terms/nickname tidak terekam, 120/266 deskripsi
+> transisi generik, keyframe PNG tidak ikut di clone). Rinciannya di
+> [`AUDIT_CAKUPAN.md`](./AUDIT_CAKUPAN.md).
+
+- **[`AUDIT_CAKUPAN.md`](./AUDIT_CAKUPAN.md)** — Audit jujur cakupan: bolong per goal, angka duplikat, kualitas template, dan rekaman yang masih dibutuhkan.
 - **[`ALUR_KERJA_7_VIDEO.md`](./ALUR_KERJA_7_VIDEO.md)** — Katalog master alur kerja langkah demi langkah untuk seluruh 7 video (`273` state UI bersih & `266` transisi `SEBELUM -> SESUDAH`), lengkap dengan tabel geometri layar (`2340x1080` -> active Cocos2d-x `2:1` canvas `2160x1080` di `x=128..2287` -> konversi `1920x1080`).
 - **[`PADDLEOCR_DAN_RANGER_KIWI_GUIDE.md`](./PADDLEOCR_DAN_RANGER_KIWI_GUIDE.md)** — Panduan teknis krusial penggunaan **PaddleOCR** (termasuk breaking change `PP-OCRv5` `inference.json`, tuning `use_cls=False` & `det_db_unclip_ratio=1.8`, serta integrasi native Android `arm64-v8a` via RapidOCR ONNX/NCNN) dan strategi *alpha-masked template matching* memakai sprite resmi.
 - **[`manifest.json`](./manifest.json)** — Dataset JSON terstruktur berisi seluruh metadata 7 video, 273 state, seluruh hasil pembacaan bounding-box PaddleOCR `1440px` (`ocr_full_res: true`), deteksi `has_loading_spinner` (`192x192`), tombol terlihat, serta 266 transisi.

@@ -2,6 +2,8 @@
   "slug": "03_special_stage",
   "title": "Special Stage",
   "description": "Special Stage Tutorial/Map -> Entry -> Team/Support -> Battle -> Clear.",
+  "coverage_status": "belum lengkap",
+  "known_gaps": "Hanya tutorial + map (7 state); belum ada entry, team/support, battle, maupun clear. Deskripsi alur penuh belum terbukti data.",
   "source_videos": [
     "01_screen-20261210-070210",
     "02_screen-20261210-070442"
@@ -9,7 +11,10 @@
   "counts": {
     "states": 7,
     "primary_states": 7,
+    "unique_states": 6,
+    "duplicate_states": 1,
     "transitions": 8,
+    "transitions_action_unidentified": 4,
     "cropped_templates": 3,
     "sprites": 86
   },
@@ -40,7 +45,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_32_01m36s90_special_stage_tutorial.png",
       "by_goal_keyframe_file": "keyframes/v01_state_32_01m36s90_special_stage_tutorial.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 33,
@@ -108,7 +114,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_33_01m37s98_special_stage_tutorial.png",
       "by_goal_keyframe_file": "keyframes/v01_state_33_01m37s98_special_stage_tutorial.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 34,
@@ -176,7 +183,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_34_01m42s30_special_stage_tutorial.png",
       "by_goal_keyframe_file": "keyframes/v01_state_34_01m42s30_special_stage_tutorial.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 35,
@@ -244,7 +252,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_35_01m48s33_special_stage_tutorial.png",
       "by_goal_keyframe_file": "keyframes/v01_state_35_01m48s33_special_stage_tutorial.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 36,
@@ -295,7 +304,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_36_01m50s49_special_stage_tutorial.png",
       "by_goal_keyframe_file": "keyframes/v01_state_36_01m50s49_special_stage_tutorial.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 37,
@@ -899,7 +909,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_37_01m54s01_special_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v01_state_37_01m54s01_special_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -1485,7 +1496,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_25_01m59s35_special_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v02_state_25_01m59s35_special_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -1537,7 +1549,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Attendance Event] -> lanjut ke [Special Stage: Tutorial]"
     },
     {
       "step_id": 32,
@@ -1587,7 +1601,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Special Stage: Tutorial -> Special Stage: Tutorial (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 33,
@@ -1637,7 +1653,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Special Stage: Tutorial -> Special Stage: Tutorial (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 34,
@@ -1687,7 +1705,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Special Stage: Tutorial -> Special Stage: Tutorial (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 35,
@@ -1737,7 +1757,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Special Stage: Tutorial -> Special Stage: Tutorial (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 36,
@@ -1787,7 +1809,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Special Stage: Tutorial] -> [Special Stage Map]"
     },
     {
       "step_id": 37,
@@ -1837,7 +1861,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Special Stage Map] -> [Overlay: Quick Menu Dropdown]"
     },
     {
       "step_id": 24,
@@ -1887,7 +1913,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Overlay: Quick Menu Dropdown] -> [Special Stage Map]"
     }
   ],
   "templates": {
@@ -1916,7 +1944,8 @@
         "height": 108,
         "file": "btn_start.png",
         "by_goal_file": "templates/cropped/btn_start.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_next",
@@ -1941,7 +1970,8 @@
         "height": 106,
         "file": "btn_next.png",
         "by_goal_file": "templates/cropped/btn_next.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_free",
@@ -1966,7 +1996,8 @@
         "height": 62,
         "file": "btn_free.png",
         "by_goal_file": "templates/cropped/btn_free.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       }
     ],
     "sprite_atlases": [

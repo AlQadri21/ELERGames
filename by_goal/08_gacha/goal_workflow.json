@@ -2,6 +2,8 @@
   "slug": "08_gacha",
   "title": "Gacha",
   "description": "Gabungan Video 06 + 07: Gacha Menu Rangers/Gear/Normal -> Confirm (Play Gacha?) -> Summon Animation (Skip) -> Result.",
+  "coverage_status": "sebagian",
+  "known_gaps": "Menu sangat terduplikasi karena scroll (33 Gacha Menu + 17 Gear); summon animation hanya 1 state, belum ada multi-pull dan ruby/tiket tidak cukup.",
   "source_videos": [
     "01_screen-20261210-070210",
     "06_screen-20261210-071903",
@@ -10,7 +12,10 @@
   "counts": {
     "states": 72,
     "primary_states": 72,
+    "unique_states": 13,
+    "duplicate_states": 59,
     "transitions": 71,
+    "transitions_action_unidentified": 44,
     "cropped_templates": 9,
     "sprites": 50
   },
@@ -568,7 +573,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_65_03m26s31_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v01_state_65_03m26s31_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 66,
@@ -1123,7 +1129,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_66_03m30s09_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v01_state_66_03m30s09_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 67,
@@ -1678,7 +1685,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_67_03m36s58_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v01_state_67_03m36s58_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 68,
@@ -2233,7 +2241,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_68_03m40s54_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v01_state_68_03m40s54_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 2,
@@ -2788,7 +2797,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_02_00m08s38_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_02_00m08s38_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 3,
@@ -3343,7 +3353,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_03_00m10s40_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_03_00m10s40_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 4,
@@ -3898,7 +3909,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_04_00m11s91_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_04_00m11s91_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 5,
@@ -4453,7 +4465,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_05_00m18s27_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_05_00m18s27_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 6,
@@ -5008,7 +5021,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_06_00m20s09_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_06_00m20s09_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 7,
@@ -5563,7 +5577,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_07_00m20s49_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_07_00m20s49_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 8,
@@ -6118,7 +6133,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_08_00m22s11_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_08_00m22s11_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 9,
@@ -6673,7 +6689,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_09_00m24s94_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_09_00m24s94_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 10,
@@ -7228,7 +7245,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_10_00m26s35_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_10_00m26s35_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 11,
@@ -7819,7 +7837,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_11_00m27s97_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_11_00m27s97_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 12,
@@ -8392,7 +8411,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_12_00m30s69_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_12_00m30s69_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 13,
@@ -9001,7 +9021,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_13_00m32s00_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_13_00m32s00_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 14,
@@ -9574,7 +9595,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_14_00m34s93_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_14_00m34s93_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 15,
@@ -10129,7 +10151,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_15_00m35s94_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_15_00m35s94_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 16,
@@ -10738,7 +10761,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_16_00m36s45_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_16_00m36s45_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 17,
@@ -11293,7 +11317,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_17_00m37s76_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_17_00m37s76_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 18,
@@ -11848,7 +11873,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_18_00m41s70_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_18_00m41s70_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 19,
@@ -12439,7 +12465,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_19_00m43s21_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_19_00m43s21_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 20,
@@ -12994,7 +13021,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_20_00m45s33_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_20_00m45s33_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 21,
@@ -13603,7 +13631,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_21_00m48s56_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_21_00m48s56_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 22,
@@ -14194,7 +14223,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_22_00m49s87_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_22_00m49s87_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 23,
@@ -14749,7 +14779,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_23_00m54s21_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_23_00m54s21_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 24,
@@ -15340,7 +15371,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_24_01m01s79_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_24_01m01s79_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 25,
@@ -15931,7 +15963,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_25_01m09s76_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_25_01m09s76_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 26,
@@ -16468,7 +16501,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_26_01m17s33_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_26_01m17s33_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 27,
@@ -17005,7 +17039,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_27_01m24s90_gacha_menu_normal_friendship.png",
       "by_goal_keyframe_file": "keyframes/v06_state_27_01m24s90_gacha_menu_normal_friendship.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 28,
@@ -17596,7 +17631,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_28_01m29s55_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_28_01m29s55_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 29,
@@ -18169,7 +18205,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_29_01m30s56_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_29_01m30s56_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 30,
@@ -18760,7 +18797,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_30_01m31s97_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_30_01m31s97_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 31,
@@ -19351,7 +19389,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_31_01m33s18_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_31_01m33s18_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 32,
@@ -19942,7 +19981,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_32_01m34s80_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_32_01m34s80_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 33,
@@ -20515,7 +20555,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_33_01m36s01_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_33_01m36s01_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 34,
@@ -21106,7 +21147,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_34_01m36s82_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_34_01m36s82_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 35,
@@ -21697,7 +21739,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_35_01m37s93_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_35_01m37s93_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 36,
@@ -22288,7 +22331,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_36_01m40s05_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_36_01m40s05_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 37,
@@ -22879,7 +22923,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_37_01m41s26_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_37_01m41s26_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 38,
@@ -23452,7 +23497,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_38_01m45s20_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_38_01m45s20_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 39,
@@ -24025,7 +24071,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_39_01m46s71_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_39_01m46s71_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 40,
@@ -24580,7 +24627,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_40_01m49s13_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_40_01m49s13_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 41,
@@ -25153,7 +25201,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_41_01m49s44_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_41_01m49s44_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 42,
@@ -25744,7 +25793,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_42_01m49s94_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_42_01m49s94_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 43,
@@ -26353,7 +26403,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_43_01m50s95_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_43_01m50s95_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 44,
@@ -26962,7 +27013,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_44_01m51s96_gacha_menu_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_44_01m51s96_gacha_menu_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 45,
@@ -27463,7 +27515,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_45_01m55s90_gacha_menu_normal_gear.png",
       "by_goal_keyframe_file": "keyframes/v06_state_45_01m55s90_gacha_menu_normal_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 46,
@@ -28000,7 +28053,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_46_02m12s86_gacha_menu_normal_friendship.png",
       "by_goal_keyframe_file": "keyframes/v06_state_46_02m12s86_gacha_menu_normal_friendship.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 47,
@@ -28591,7 +28645,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_47_02m13s87_gacha_menu_normal_friendship.png",
       "by_goal_keyframe_file": "keyframes/v06_state_47_02m13s87_gacha_menu_normal_friendship.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 48,
@@ -29182,7 +29237,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_48_02m14s88_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v06_state_48_02m14s88_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 1,
@@ -29737,7 +29793,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_01_00m01s42_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v07_state_01_00m01s42_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 2,
@@ -30310,7 +30367,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_02_00m03s76_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v07_state_02_00m03s76_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 3,
@@ -30845,7 +30903,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_03_00m06s61_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_03_00m06s61_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 4,
@@ -31362,7 +31421,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_04_00m09s55_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_04_00m09s55_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 5,
@@ -31413,7 +31473,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_05_00m12s30_gacha_summon_animation.png",
       "by_goal_keyframe_file": "keyframes/v07_state_05_00m12s30_gacha_summon_animation.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 6,
@@ -31637,7 +31698,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_06_00m24s60_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_06_00m24s60_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 7,
@@ -31861,7 +31923,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_07_00m26s83_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_07_00m26s83_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 8,
@@ -32027,7 +32090,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_08_00m27s95_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_08_00m27s95_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 9,
@@ -32174,7 +32238,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_09_00m30s49_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_09_00m30s49_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 10,
@@ -32398,7 +32463,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_10_00m39s74_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_10_00m39s74_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 11,
@@ -32564,7 +32630,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_11_00m41s27_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_11_00m41s27_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 12,
@@ -32711,7 +32778,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_12_00m42s79_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_12_00m42s79_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 13,
@@ -32935,7 +33003,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_13_00m50s62_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_13_00m50s62_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 14,
@@ -33101,7 +33170,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_14_00m52s14_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_14_00m52s14_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 15,
@@ -33248,7 +33318,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_15_00m53s36_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_15_00m53s36_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 16,
@@ -33491,7 +33562,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_16_01m02s71_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_16_01m02s71_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 17,
@@ -33657,7 +33729,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_17_01m05s05_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_17_01m05s05_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 18,
@@ -33804,7 +33877,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_18_01m06s78_popup_gacha_confirm_play_gacha.png",
       "by_goal_keyframe_file": "keyframes/v07_state_18_01m06s78_popup_gacha_confirm_play_gacha.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 19,
@@ -34047,7 +34121,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_19_01m17s75_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_19_01m17s75_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 20,
@@ -34271,7 +34346,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_20_01m19s48_gacha_result_obtained_ranger_gear.png",
       "by_goal_keyframe_file": "keyframes/v07_state_20_01m19s48_gacha_result_obtained_ranger_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 21,
@@ -34808,7 +34884,8 @@
       ],
       "source_keyframe_file": "extracted/07_screen-20261210-072044/keyframes/state_21_01m27s41_gacha_menu.png",
       "by_goal_keyframe_file": "keyframes/v07_state_21_01m27s41_gacha_menu.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     }
   ],
   "transitions": [
@@ -34860,7 +34937,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Lobby / Home Screen] -> lanjut ke [Gacha Menu]"
     },
     {
       "step_id": 65,
@@ -34910,7 +34989,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 66,
@@ -34960,7 +35041,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 67,
@@ -35010,7 +35093,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 1,
@@ -35060,7 +35145,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Lobby / Home Screen] -> lanjut ke [Gacha Menu]"
     },
     {
       "step_id": 2,
@@ -35110,7 +35197,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 3,
@@ -35160,7 +35249,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 4,
@@ -35210,7 +35301,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 5,
@@ -35260,7 +35353,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 6,
@@ -35310,7 +35405,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 7,
@@ -35360,7 +35457,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 8,
@@ -35410,7 +35509,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 9,
@@ -35460,7 +35561,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 10,
@@ -35510,7 +35613,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 11,
@@ -35560,7 +35665,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 12,
@@ -35610,7 +35717,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 13,
@@ -35660,7 +35769,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 14,
@@ -35710,7 +35821,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 15,
@@ -35760,7 +35873,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 16,
@@ -35810,7 +35925,9 @@
       "sequence": 20,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 17,
@@ -35860,7 +35977,9 @@
       "sequence": 21,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 18,
@@ -35910,7 +36029,9 @@
       "sequence": 22,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 19,
@@ -35960,7 +36081,9 @@
       "sequence": 23,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 20,
@@ -36010,7 +36133,9 @@
       "sequence": 24,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 21,
@@ -36060,7 +36185,9 @@
       "sequence": 25,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 22,
@@ -36110,7 +36237,9 @@
       "sequence": 26,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 23,
@@ -36160,7 +36289,9 @@
       "sequence": 27,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 24,
@@ -36210,7 +36341,9 @@
       "sequence": 28,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 25,
@@ -36260,7 +36393,9 @@
       "sequence": 29,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 26,
@@ -36310,7 +36445,9 @@
       "sequence": 30,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha Menu] -> [Gacha Menu (Normal / Friendship)]"
     },
     {
       "step_id": 27,
@@ -36360,7 +36497,9 @@
       "sequence": 31,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha Menu (Normal / Friendship)] -> [Gacha Menu (Gear)]"
     },
     {
       "step_id": 28,
@@ -36410,7 +36549,9 @@
       "sequence": 32,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 29,
@@ -36460,7 +36601,9 @@
       "sequence": 33,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 30,
@@ -36510,7 +36653,9 @@
       "sequence": 34,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 31,
@@ -36560,7 +36705,9 @@
       "sequence": 35,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 32,
@@ -36610,7 +36757,9 @@
       "sequence": 36,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 33,
@@ -36660,7 +36809,9 @@
       "sequence": 37,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 34,
@@ -36710,7 +36861,9 @@
       "sequence": 38,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 35,
@@ -36760,7 +36913,9 @@
       "sequence": 39,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 36,
@@ -36810,7 +36965,9 @@
       "sequence": 40,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 37,
@@ -36860,7 +37017,9 @@
       "sequence": 41,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 38,
@@ -36910,7 +37069,9 @@
       "sequence": 42,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 39,
@@ -36960,7 +37121,9 @@
       "sequence": 43,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Toggle / klik kontrol UI [RANGERS, GEAR] pada [Gacha Menu (Gear)]"
     },
     {
       "step_id": 40,
@@ -37010,7 +37173,9 @@
       "sequence": 44,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 41,
@@ -37060,7 +37225,9 @@
       "sequence": 45,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 42,
@@ -37110,7 +37277,9 @@
       "sequence": 46,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 43,
@@ -37160,7 +37329,9 @@
       "sequence": 47,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Gear) -> Gacha Menu (Gear) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 44,
@@ -37210,7 +37381,9 @@
       "sequence": 48,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha Menu (Gear)] -> [Gacha Menu (Normal Gear)]"
     },
     {
       "step_id": 45,
@@ -37260,7 +37433,9 @@
       "sequence": 49,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha Menu (Normal Gear)] -> [Gacha Menu (Normal / Friendship)]"
     },
     {
       "step_id": 46,
@@ -37310,7 +37485,9 @@
       "sequence": 50,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu (Normal / Friendship) -> Gacha Menu (Normal / Friendship) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 47,
@@ -37360,7 +37537,9 @@
       "sequence": 51,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha Menu (Normal / Friendship)] -> [Gacha Menu]"
     },
     {
       "step_id": 1,
@@ -37410,7 +37589,9 @@
       "sequence": 52,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Gacha Menu -> Gacha Menu (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 2,
@@ -37460,7 +37641,9 @@
       "sequence": 53,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Gacha Menu] -> [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 3,
@@ -37510,7 +37693,9 @@
       "sequence": 54,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 4,
@@ -37560,7 +37745,9 @@
       "sequence": 55,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gacha Confirm (Play Gacha?)] -> lanjut ke [Gacha: Summon Animation]"
     },
     {
       "step_id": 5,
@@ -37610,7 +37797,9 @@
       "sequence": 56,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha: Summon Animation] -> [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 6,
@@ -37660,7 +37849,9 @@
       "sequence": 57,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 7,
@@ -37710,7 +37901,9 @@
       "sequence": 58,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Gacha: Result / Obtained Ranger & Gear] -> [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 8,
@@ -37760,7 +37953,9 @@
       "sequence": 59,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 9,
@@ -37810,7 +38005,9 @@
       "sequence": 60,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gacha Confirm (Play Gacha?)] -> lanjut ke [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 10,
@@ -37860,7 +38057,9 @@
       "sequence": 61,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Gacha: Result / Obtained Ranger & Gear] -> [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 11,
@@ -37910,7 +38109,9 @@
       "sequence": 62,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 12,
@@ -37960,7 +38161,9 @@
       "sequence": 63,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gacha Confirm (Play Gacha?)] -> lanjut ke [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 13,
@@ -38010,7 +38213,9 @@
       "sequence": 64,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Gacha: Result / Obtained Ranger & Gear] -> [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 14,
@@ -38060,7 +38265,9 @@
       "sequence": 65,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 15,
@@ -38110,7 +38317,9 @@
       "sequence": 66,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gacha Confirm (Play Gacha?)] -> lanjut ke [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 16,
@@ -38160,7 +38369,9 @@
       "sequence": 67,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Gacha: Result / Obtained Ranger & Gear] -> [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 17,
@@ -38210,7 +38421,9 @@
       "sequence": 68,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Gacha Confirm (Play Gacha?)]"
     },
     {
       "step_id": 18,
@@ -38260,7 +38473,9 @@
       "sequence": 69,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gacha Confirm (Play Gacha?)] -> lanjut ke [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 19,
@@ -38310,7 +38525,9 @@
       "sequence": 70,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Gacha: Result / Obtained Ranger & Gear]"
     },
     {
       "step_id": 20,
@@ -38360,7 +38577,9 @@
       "sequence": 71,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Gacha: Result / Obtained Ranger & Gear] -> [Gacha Menu]"
     }
   ],
   "templates": {
@@ -38389,7 +38608,8 @@
         "height": 71,
         "file": "tab_rangers.png",
         "by_goal_file": "templates/cropped/tab_rangers.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "tab_gear",
@@ -38414,7 +38634,8 @@
         "height": 74,
         "file": "tab_gear.png",
         "by_goal_file": "templates/cropped/tab_gear.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_skip",
@@ -38439,7 +38660,8 @@
         "height": 97,
         "file": "btn_skip.png",
         "by_goal_file": "templates/cropped/btn_skip.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_once_more",
@@ -38464,7 +38686,8 @@
         "height": 90,
         "file": "btn_once_more.png",
         "by_goal_file": "templates/cropped/btn_once_more.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_go_to_team",
@@ -38489,7 +38712,8 @@
         "height": 88,
         "file": "btn_go_to_team.png",
         "by_goal_file": "templates/cropped/btn_go_to_team.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_history",
@@ -38514,7 +38738,8 @@
         "height": 78,
         "file": "btn_history.png",
         "by_goal_file": "templates/cropped/btn_history.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_cancel",
@@ -38539,7 +38764,8 @@
         "height": 90,
         "file": "btn_cancel.png",
         "by_goal_file": "templates/cropped/btn_cancel.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_ok",
@@ -38564,7 +38790,8 @@
         "height": 98,
         "file": "btn_ok.png",
         "by_goal_file": "templates/cropped/btn_ok.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_shop",
@@ -38589,7 +38816,8 @@
         "height": 69,
         "file": "btn_shop.png",
         "by_goal_file": "templates/cropped/btn_shop.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       }
     ],
     "sprite_atlases": [

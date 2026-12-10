@@ -1293,5 +1293,74 @@ class TestByGoalBuilderAndViewer(unittest.TestCase):
             self.assertEqual(viewer_html.lower().count("</script>"), 1)
 
 
+class TestCoverageAuditMetadata(unittest.TestCase):
+    def test_goals_carry_honest_coverage_and_quality_flags(self) -> None:
+        from build_by_goal import GOAL_SPECS, build_by_goal_structure
+
+        for spec in GOAL_SPECS:
+            self.assertIn(spec["coverage_status"], ("sebagian", "belum lengkap"))
+            self.assertTrue(spec["known_gaps"])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "cropped_templates").mkdir(parents=True)
+            (root / "cropped_templates" / "btn_x2.png").write_bytes(b"x2")
+            (root / "cropped_templates" / "templates_index.json").write_text(
+                json.dumps({"templates": [{
+                    "slug": "btn_x2", "text": "x2", "confidence": 0.556,
+                    "file": "btn_x2.png",
+                }]}),
+                encoding="utf-8",
+            )
+            state = {
+                "screen_type": "Gacha Menu",
+                "keyframe_time": "00:00.50",
+                "duration_sec": 1.0,
+                "visible_buttons": [],
+                "ocr_summary": ["GACHA"],
+            }
+            manifest = {"videos": [{
+                "video_index": 6, "video_file": "g.mp4", "folder": "06_g",
+                "states": [
+                    {**state, "state_id": 1, "keyframe_file": "keyframes/state_01.png"},
+                    {**state, "state_id": 2, "keyframe_file": "keyframes/state_02.png"},
+                ],
+                "transitions": [{
+                    "step_id": 1, "from_state_id": 1, "to_state_id": 2,
+                    "from_screen": "Gacha Menu", "to_screen": "Gacha Menu",
+                    "action_description": "Perubahan panel / scroll pada [Gacha Menu]",
+                    "before_file": "before_after/step_01_before.png",
+                    "after_file": "before_after/step_01_after.png",
+                    "compare_file": "before_after/step_01_compare.jpg",
+                }],
+            }]}
+            summary = build_by_goal_structure(root, manifest)
+            gacha = next(
+                g for g in summary["goal_workflows"] if g["slug"] == "08_gacha"
+            )
+            self.assertEqual(gacha["counts"]["unique_states"], 1)
+            self.assertEqual(gacha["counts"]["duplicate_states"], 1)
+            self.assertEqual(
+                gacha["counts"]["transitions_action_unidentified"], 1
+            )
+            self.assertFalse(gacha["transitions"][0]["action_identified"])
+            self.assertIn("tidak teridentifikasi", gacha["transitions"][0]["derived_action"])
+            common = next(
+                g for g in summary["goal_workflows"]
+                if g["slug"] == "00_common_lobby_and_popups"
+            )
+            x2 = next(
+                t for t in common["templates"]["cropped_templates"]
+                if t["file"] == "btn_x2.png"
+            )
+            self.assertEqual(x2["quality"], "perlu-ukur-ulang")
+            flow = (root / "by_goal" / "08_gacha" / "FLOW.md").read_text(
+                encoding="utf-8"
+            )
+            self.assertIn("Status cakupan", flow)
+            self.assertIn("bukan titik tap", flow)
+            self.assertIn("PNG tidak ada di clone", flow)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

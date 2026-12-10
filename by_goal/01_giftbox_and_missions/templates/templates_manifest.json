@@ -24,7 +24,8 @@
       "height": 76,
       "file": "btn_accept.png",
       "by_goal_file": "templates/cropped/btn_accept.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_accept_all",
@@ -49,7 +50,8 @@
       "height": 84,
       "file": "btn_accept_all.png",
       "by_goal_file": "templates/cropped/btn_accept_all.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_get",
@@ -74,7 +76,8 @@
       "height": 88,
       "file": "btn_get.png",
       "by_goal_file": "templates/cropped/btn_get.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_go",
@@ -99,7 +102,8 @@
       "height": 65,
       "file": "btn_go.png",
       "by_goal_file": "templates/cropped/btn_go.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "nav_giftbox",
@@ -124,7 +128,8 @@
       "height": 146,
       "file": "nav_giftbox.png",
       "by_goal_file": "templates/cropped/nav_giftbox.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "nav_mission",
@@ -149,7 +154,8 @@
       "height": 141,
       "file": "nav_mission.png",
       "by_goal_file": "templates/cropped/nav_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     }
   ],
   "sprite_atlases": [

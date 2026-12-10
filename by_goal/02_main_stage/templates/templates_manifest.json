@@ -24,7 +24,8 @@
       "height": 108,
       "file": "btn_start.png",
       "by_goal_file": "templates/cropped/btn_start.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_next",
@@ -49,7 +50,8 @@
       "height": 106,
       "file": "btn_next.png",
       "by_goal_file": "templates/cropped/btn_next.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_free",
@@ -74,7 +76,8 @@
       "height": 62,
       "file": "btn_free.png",
       "by_goal_file": "templates/cropped/btn_free.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_retry",
@@ -99,7 +102,8 @@
       "height": 95,
       "file": "btn_retry.png",
       "by_goal_file": "templates/cropped/btn_retry.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     }
   ],
   "sprite_atlases": [

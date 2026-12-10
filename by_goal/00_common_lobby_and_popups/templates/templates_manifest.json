@@ -24,7 +24,8 @@
       "height": 89,
       "file": "btn_auto.png",
       "by_goal_file": "templates/cropped/btn_auto.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_x2",
@@ -49,7 +50,8 @@
       "height": 89,
       "file": "btn_x2.png",
       "by_goal_file": "templates/cropped/btn_x2.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_ok",
@@ -74,7 +76,8 @@
       "height": 98,
       "file": "btn_ok.png",
       "by_goal_file": "templates/cropped/btn_ok.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_cancel",
@@ -99,7 +102,8 @@
       "height": 90,
       "file": "btn_cancel.png",
       "by_goal_file": "templates/cropped/btn_cancel.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_retry",
@@ -124,7 +128,8 @@
       "height": 95,
       "file": "btn_retry.png",
       "by_goal_file": "templates/cropped/btn_retry.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_shop",
@@ -149,7 +154,8 @@
       "height": 69,
       "file": "btn_shop.png",
       "by_goal_file": "templates/cropped/btn_shop.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "chk_dont_show_today",
@@ -174,7 +180,8 @@
       "height": 79,
       "file": "chk_dont_show_today.png",
       "by_goal_file": "templates/cropped/chk_dont_show_today.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "nav_home",
@@ -199,7 +206,8 @@
       "height": 158,
       "file": "nav_home.png",
       "by_goal_file": "templates/cropped/nav_home.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "nav_friends",
@@ -224,7 +232,8 @@
       "height": 141,
       "file": "nav_friends.png",
       "by_goal_file": "templates/cropped/nav_friends.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "nav_my_team",
@@ -249,7 +258,8 @@
       "height": 141,
       "file": "nav_my_team.png",
       "by_goal_file": "templates/cropped/nav_my_team.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "nav_upgrade",
@@ -274,7 +284,8 @@
       "height": 141,
       "file": "nav_upgrade.png",
       "by_goal_file": "templates/cropped/nav_upgrade.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "tab_sidekick",
@@ -299,7 +310,8 @@
       "height": 78,
       "file": "tab_sidekick.png",
       "by_goal_file": "templates/cropped/tab_sidekick.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     }
   ],
   "sprite_atlases": [

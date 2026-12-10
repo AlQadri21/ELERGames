@@ -2,13 +2,18 @@
   "slug": "04_advent_stage",
   "title": "Advent Stage",
   "description": "Advent Stage Tutorial/Difficulty -> Map -> Stage Info & Entry -> Select Friend Support -> Battle -> Clear/Roulette.",
+  "coverage_status": "sebagian",
+  "known_gaps": "Satu advent dari Video 05; belum ada battle kalah/fail atau entry terkunci.",
   "source_videos": [
     "05_screen-20261210-071531"
   ],
   "counts": {
     "states": 25,
     "primary_states": 25,
+    "unique_states": 20,
+    "duplicate_states": 5,
     "transitions": 25,
+    "transitions_action_unidentified": 9,
     "cropped_templates": 4,
     "sprites": 158
   },
@@ -98,7 +103,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_08_00m30s15_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_08_00m30s15_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 9,
@@ -223,7 +229,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_09_00m34s54_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_09_00m34s54_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 10,
@@ -329,7 +336,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_10_00m36s07_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_10_00m36s07_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 11,
@@ -879,7 +887,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_11_00m39s14_advent_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v05_state_11_00m39s14_advent_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 12,
@@ -1398,7 +1407,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_12_00m42s92_advent_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v05_state_12_00m42s92_advent_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 13,
@@ -2022,7 +2032,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_13_00m48s24_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_13_00m48s24_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 14,
@@ -2626,7 +2637,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_14_00m58s45_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_14_00m58s45_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 15,
@@ -3230,7 +3242,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_15_00m59s07_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_15_00m59s07_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 16,
@@ -3672,7 +3685,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_16_01m00s70_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_16_01m00s70_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 17,
@@ -3911,7 +3925,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_17_01m06s73_advent_stage_tutorial_difficulty.png",
       "by_goal_keyframe_file": "keyframes/v05_state_17_01m06s73_advent_stage_tutorial_difficulty.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 18,
@@ -4411,7 +4426,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_18_01m12s56_advent_stage_stage_info_entry.png",
       "by_goal_keyframe_file": "keyframes/v05_state_18_01m12s56_advent_stage_stage_info_entry.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 19,
@@ -4876,7 +4892,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_19_01m24s72_advent_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v05_state_19_01m24s72_advent_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 20,
@@ -5341,7 +5358,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_20_01m25s94_advent_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v05_state_20_01m25s94_advent_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 21,
@@ -5805,7 +5823,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_21_01m27s78_advent_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v05_state_21_01m27s78_advent_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 22,
@@ -6251,7 +6270,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_22_01m29s42_advent_stage_select_friend_support.png",
       "by_goal_keyframe_file": "keyframes/v05_state_22_01m29s42_advent_stage_select_friend_support.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 23,
@@ -6512,7 +6532,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_23_01m32s28_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v05_state_23_01m32s28_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -6716,7 +6737,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_24_01m34s84_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v05_state_24_01m34s84_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -6879,7 +6901,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_25_01m49s76_battle_clear_victory.png",
       "by_goal_keyframe_file": "keyframes/v05_state_25_01m49s76_battle_clear_victory.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 26,
@@ -7063,7 +7086,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_26_01m57s62_battle_clear_bonus_roulette.png",
       "by_goal_keyframe_file": "keyframes/v05_state_26_01m57s62_battle_clear_bonus_roulette.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 27,
@@ -7190,7 +7214,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_27_02m01s10_battle_clear_bonus_reward_obtained.png",
       "by_goal_keyframe_file": "keyframes/v05_state_27_02m01s10_battle_clear_bonus_reward_obtained.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 28,
@@ -7279,7 +7304,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_28_02m02s53_battle_clear_bonus_reward_obtained.png",
       "by_goal_keyframe_file": "keyframes/v05_state_28_02m02s53_battle_clear_bonus_reward_obtained.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 29,
@@ -7924,7 +7950,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_29_02m09s58_advent_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v05_state_29_02m09s58_advent_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 30,
@@ -8551,7 +8578,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_30_02m15s41_advent_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v05_state_30_02m15s41_advent_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 31,
@@ -9214,7 +9242,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_31_02m18s17_advent_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v05_state_31_02m18s17_advent_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 32,
@@ -9877,7 +9906,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_32_02m25s22_advent_stage_map.png",
       "by_goal_keyframe_file": "keyframes/v05_state_32_02m25s22_advent_stage_map.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -9929,7 +9959,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Lobby / Home Screen] -> [Advent Stage: Tutorial / Difficulty]"
     },
     {
       "step_id": 8,
@@ -9979,7 +10011,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage: Tutorial / Difficulty -> Advent Stage: Tutorial / Difficulty (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 9,
@@ -10029,7 +10063,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage: Tutorial / Difficulty -> Advent Stage: Tutorial / Difficulty (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 10,
@@ -10079,7 +10115,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Advent Stage: Tutorial / Difficulty] -> [Advent Stage Map]"
     },
     {
       "step_id": 11,
@@ -10129,7 +10167,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Advent Stage Map]"
     },
     {
       "step_id": 12,
@@ -10179,7 +10219,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Advent Stage Map] -> [Advent Stage: Tutorial / Difficulty]"
     },
     {
       "step_id": 13,
@@ -10229,7 +10271,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [Advent Stage: Tutorial / Difficulty]"
     },
     {
       "step_id": 14,
@@ -10279,7 +10323,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage: Tutorial / Difficulty -> Advent Stage: Tutorial / Difficulty (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 15,
@@ -10329,7 +10375,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Advent Stage: Tutorial / Difficulty]"
     },
     {
       "step_id": 16,
@@ -10379,7 +10427,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage: Tutorial / Difficulty -> Advent Stage: Tutorial / Difficulty (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 17,
@@ -10429,7 +10479,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Advent Stage: Tutorial / Difficulty] -> lanjut ke [Advent Stage: Stage Info & Entry]"
     },
     {
       "step_id": 18,
@@ -10479,7 +10531,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Advent Stage: Stage Info & Entry] -> [Advent Stage: Select Friend Support]"
     },
     {
       "step_id": 19,
@@ -10529,7 +10583,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Toggle / klik kontrol UI [START] pada [Advent Stage: Select Friend Support]"
     },
     {
       "step_id": 20,
@@ -10579,7 +10635,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Advent Stage: Select Friend Support]"
     },
     {
       "step_id": 21,
@@ -10629,7 +10687,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage: Select Friend Support -> Advent Stage: Select Friend Support (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 22,
@@ -10679,7 +10739,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Advent Stage: Select Friend Support] -> lanjut ke [Battle Gameplay HUD]"
     },
     {
       "step_id": 23,
@@ -10729,7 +10791,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Battle Gameplay HUD -> Battle Gameplay HUD (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 24,
@@ -10779,7 +10843,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Gameplay HUD] -> [Battle Clear / Victory]"
     },
     {
       "step_id": 25,
@@ -10829,7 +10895,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Clear / Victory] -> [Battle Clear Bonus (Roulette)]"
     },
     {
       "step_id": 26,
@@ -10879,7 +10947,9 @@
       "sequence": 20,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Battle Clear Bonus (Roulette)] -> [Battle Clear Bonus: Reward Obtained]"
     },
     {
       "step_id": 27,
@@ -10929,7 +10999,9 @@
       "sequence": 21,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Battle Clear Bonus: Reward Obtained]"
     },
     {
       "step_id": 28,
@@ -10979,7 +11051,9 @@
       "sequence": 22,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Battle Clear Bonus: Reward Obtained] -> lanjut ke [Advent Stage Map]"
     },
     {
       "step_id": 29,
@@ -11029,7 +11103,9 @@
       "sequence": 23,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage Map -> Advent Stage Map (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 30,
@@ -11079,7 +11155,9 @@
       "sequence": 24,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage Map -> Advent Stage Map (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 31,
@@ -11129,7 +11207,9 @@
       "sequence": 25,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Advent Stage Map -> Advent Stage Map (aksi persis tidak teridentifikasi dari data)"
     }
   ],
   "templates": {
@@ -11158,7 +11238,8 @@
         "height": 79,
         "file": "btn_enter.png",
         "by_goal_file": "templates/cropped/btn_enter.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_start",
@@ -11183,7 +11264,8 @@
         "height": 108,
         "file": "btn_start.png",
         "by_goal_file": "templates/cropped/btn_start.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_next",
@@ -11208,7 +11290,8 @@
         "height": 106,
         "file": "btn_next.png",
         "by_goal_file": "templates/cropped/btn_next.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_free",
@@ -11233,7 +11316,8 @@
         "height": 62,
         "file": "btn_free.png",
         "by_goal_file": "templates/cropped/btn_free.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       }
     ],
     "sprite_atlases": [

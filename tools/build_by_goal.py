@@ -52,6 +52,8 @@ _BATTLE_RESULT_SPRITES = [
 GOAL_SPECS: list[dict[str, Any]] = [
     {
         "slug": COMMON,
+        "coverage_status": "sebagian",
+        "known_gaps": "Tidak ada login guest/terms/nickname/tap-to-start, loading hanya 1 state, tidak ada network error / insufficient resource, kalender 7D belum terverifikasi (attendance hanya 2 state).",
         "title": "Common — Lobby, Popups & Battle HUD Umum",
         "description": (
             "Lobby/Home Screen, Quick Menu, popup login/attendance/notice, "
@@ -83,6 +85,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": GIFTBOX,
+        "coverage_status": "sebagian",
+        "known_gaps": "Hanya dari Video 01; mission yang terekam Comeback/Event, belum ada Daily/Weekly Mission claim yang bersih; Accept All hanya 1 state konfirmasi.",
         "title": "Gift Box & Missions",
         "description": (
             "Gift Box (Accept All, unclaimed-gift alert) dan Daily/Event/"
@@ -102,6 +106,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": MAIN_STAGE,
+        "coverage_status": "sebagian",
+        "known_gaps": "Hanya Stage 1 dari Video 02; belum ada battle kalah/fail, repeat/multiplier penuh, atau feather tidak cukup.",
         "title": "Main Stage",
         "description": (
             "Main Stage Map -> Story/Tutorial -> Team & Item Setup -> "
@@ -120,6 +126,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": SPECIAL_STAGE,
+        "coverage_status": "belum lengkap",
+        "known_gaps": "Hanya tutorial + map (7 state); belum ada entry, team/support, battle, maupun clear. Deskripsi alur penuh belum terbukti data.",
         "title": "Special Stage",
         "description": "Special Stage Tutorial/Map -> Entry -> Team/Support -> Battle -> Clear.",
         "cropped_templates": ["btn_start.png", "btn_next.png", "btn_free.png"],
@@ -133,6 +141,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": ADVENT_STAGE,
+        "coverage_status": "sebagian",
+        "known_gaps": "Satu advent dari Video 05; belum ada battle kalah/fail atau entry terkunci.",
         "title": "Advent Stage",
         "description": (
             "Advent Stage Tutorial/Difficulty -> Map -> Stage Info & Entry -> "
@@ -151,6 +161,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": GUILD_RAID,
+        "coverage_status": "sebagian",
+        "known_gaps": "Hanya raid dari Video 03; belum ada cari/gabung guild, guild mission, atau shop guild.",
         "title": "Guild & Guild Raid",
         "description": (
             "Guild Lobby -> Guardian Intro -> Reward & Team Select -> "
@@ -167,6 +179,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": PVP_ARENA,
+        "coverage_status": "belum lengkap",
+        "known_gaps": "Hanya league intro + ranker info (13 state); belum ada battle PVP sungguhan maupun result PVP murni (battle di Video 04 adalah Friend Battle).",
         "title": "PVP Arena",
         "description": "PVP League Rank/Intro -> Ranker Info -> Battle -> Result (WIN).",
         "cropped_templates": [
@@ -183,6 +197,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": FRIEND_BATTLE,
+        "coverage_status": "sebagian",
+        "known_gaps": "Satu putaran menang dari Video 04; belum ada kalah, refresh lawan, atau help-all.",
         "title": "Friend Battle",
         "description": (
             "Friend Battle Opponent List -> Team & Item Setup -> Guardian "
@@ -201,6 +217,8 @@ GOAL_SPECS: list[dict[str, Any]] = [
     },
     {
         "slug": GACHA,
+        "coverage_status": "sebagian",
+        "known_gaps": "Menu sangat terduplikasi karena scroll (33 Gacha Menu + 17 Gear); summon animation hanya 1 state, belum ada multi-pull dan ruby/tiket tidak cukup.",
         "title": "Gacha",
         "description": (
             "Gabungan Video 06 + 07: Gacha Menu Rangers/Gear/Normal -> "
@@ -380,6 +398,11 @@ def _goal_templates(
         meta = dict(crops_by_file.get(fname, {"file": fname}))
         meta["by_goal_file"] = f"templates/cropped/{fname}"
         meta["asset_available"] = available
+        conf = meta.get("confidence")
+        meta["quality"] = (
+            "perlu-ukur-ulang" if isinstance(conf, (int, float)) and conf < 0.80
+            else "belum-diukur-di-screenshot-nyata"
+        )
         cropped_entries.append(meta)
 
     atlases_by_slug = {
@@ -453,8 +476,12 @@ def _write_flow_md(spec: dict[str, Any], workflow: dict[str, Any], goal_dir: Pat
         "",
         spec["description"],
         "",
+        f"- **Status cakupan: {spec.get('coverage_status', 'belum dinilai')}** "
+        f"— {spec.get('known_gaps', '')}",
         f"- **States:** `{workflow['counts']['states']}` "
-        f"(primary: `{workflow['counts']['primary_states']}`)",
+        f"(primary: `{workflow['counts']['primary_states']}`, "
+        f"unik layar+OCR: `{workflow['counts'].get('unique_states', '-')}`, "
+        f"duplikat: `{workflow['counts'].get('duplicate_states', '-')}`)",
         f"- **Transisi Sebelum -> Sesudah:** `{workflow['counts']['transitions']}`",
         f"- **Cropped templates:** `{workflow['counts']['cropped_templates']}` "
         f"di `templates/cropped/`",
@@ -479,10 +506,15 @@ def _write_flow_md(spec: dict[str, Any], workflow: dict[str, Any], goal_dir: Pat
     for st in workflow["states"]:
         txts = " · ".join(st.get("ocr_summary", [])[:6]).replace("|", "/") or "-"
         kf = st["by_goal_keyframe_file"]
+        kf_cell = (
+            f"[`{Path(kf).name}`]({kf})" if st.get("asset_available")
+            else f"`{Path(kf).name}` (PNG tidak ada di clone)"
+        )
+        dup = " (duplikat)" if st.get("is_duplicate") else ""
         lines.append(
             f"| V{st['source_video_index']:02d} S{st['state_id']:02d} "
-            f"| `{st.get('keyframe_time', '-')}` | **{st['screen_type']}** "
-            f"| `{st['primary_goal']}` | [`{Path(kf).name}`]({kf}) | {txts[:110]} |"
+            f"| `{st.get('keyframe_time', '-')}` | **{st['screen_type']}**{dup} "
+            f"| `{st['primary_goal']}` | {kf_cell} | {txts[:110]} |"
         )
     lines.extend([
         "",
@@ -491,22 +523,35 @@ def _write_flow_md(spec: dict[str, Any], workflow: dict[str, Any], goal_dir: Pat
         "## Transisi Sebelum -> Sesudah",
         "",
     ])
+    lines.append(
+        "> `changed_center_*` adalah pusat area piksel yang berubah, "
+        "**bukan titik tap** yang terverifikasi."
+    )
+    lines.append("")
     for tr in workflow["transitions"]:
+        def _cell(label: str, kind: str) -> str:
+            path = tr[f"by_goal_{kind}_file"]
+            return (
+                f"[`{label}`]({path})" if tr.get(f"{kind}_asset_available")
+                else f"`{label}` (PNG tidak ada di clone)"
+            )
         lines.append(
             f"{tr['sequence']}. **V{tr['source_video_index']:02d} "
             f"Step {tr['step_id']:02d}** "
             f"`[{tr.get('before_time', '-')} -> {tr.get('after_time', '-')}]` "
             f"({tr.get('transition_kind', '-')}) — "
-            f"{str(tr.get('action_description', '')).replace('|', '/')}  \n"
-            f"   - [`Sebelum`]({tr['by_goal_before_file']}) · "
-            f"[`Sesudah`]({tr['by_goal_after_file']}) · "
-            f"[`Kartu Perbandingan`]({tr['by_goal_compare_file']})"
+            f"{str(tr.get('derived_action', tr.get('action_description', ''))).replace('|', '/')}  \n"
+            f"   - {_cell('Sebelum', 'before')} · "
+            f"{_cell('Sesudah', 'after')} · "
+            f"{_cell('Kartu Perbandingan', 'compare')}"
         )
     lines.extend(["", "---", "", "## Templates", ""])
     for entry in workflow["templates"]["cropped_templates"]:
         lines.append(
             f"- [`{entry['file']}`]({entry['by_goal_file']})"
             + (f" — `{entry['text']}`" if entry.get("text") else "")
+            + (f" (conf {entry['confidence']}, {entry.get('quality', '')})"
+               if entry.get("confidence") is not None else "")
         )
     for atlas in workflow["templates"]["sprite_atlases"]:
         lines.append(
@@ -614,11 +659,31 @@ def build_by_goal_structure(
                     goal_dir / tr[f"by_goal_{kind}_file"],
                 )
 
+        seen_keys: set[tuple[Any, ...]] = set()
+        for st in states:
+            key = (st["screen_type"], tuple(st.get("ocr_summary", [])[:3]))
+            st["is_duplicate"] = key in seen_keys
+            seen_keys.add(key)
+        for tr in transitions:
+            desc = str(tr.get("action_description", ""))
+            generic = (
+                "Perubahan panel" in desc or "Perubahan elemen" in desc
+                or not desc
+            )
+            tr["action_identified"] = not generic
+            tr["derived_action"] = (
+                f"{tr.get('from_screen', '?')} -> {tr.get('to_screen', '?')} "
+                f"(aksi persis tidak teridentifikasi dari data)"
+                if generic else desc
+            )
+
         templates = _goal_templates(root, spec, crops_meta, catalog, goal_dir)
         workflow = {
             "slug": slug,
             "title": spec["title"],
             "description": spec["description"],
+            "coverage_status": spec.get("coverage_status"),
+            "known_gaps": spec.get("known_gaps"),
             "source_videos": sorted(
                 {s["source_folder"] for s in states if s["source_folder"]}
                 | {t["source_folder"] for t in transitions if t["source_folder"]}
@@ -628,7 +693,12 @@ def build_by_goal_structure(
                 "primary_states": sum(
                     1 for s in states if s["primary_goal"] == slug
                 ),
+                "unique_states": sum(1 for s in states if not s["is_duplicate"]),
+                "duplicate_states": sum(1 for s in states if s["is_duplicate"]),
                 "transitions": len(transitions),
+                "transitions_action_unidentified": sum(
+                    1 for t in transitions if not t["action_identified"]
+                ),
                 "cropped_templates": templates["counts"]["cropped_templates"],
                 "sprites": templates["counts"]["sprites"],
             },
@@ -654,6 +724,8 @@ def build_by_goal_structure(
                 "slug": g["slug"],
                 "title": g["title"],
                 "description": g["description"],
+                "coverage_status": g.get("coverage_status"),
+                "known_gaps": g.get("known_gaps"),
                 "folder": f"by_goal/{g['slug']}",
                 "flow_md": f"by_goal/{g['slug']}/FLOW.md",
                 "goal_workflow_json": f"by_goal/{g['slug']}/goal_workflow.json",
@@ -678,14 +750,16 @@ def build_by_goal_structure(
             "PVP/Friend Battle) mengikuti konteks fitur sebelumnya dalam "
             "video yang sama.",
             "",
-            "| # | Tujuan Fitur | States | Transisi | Templates | Sprite | Detail |",
-            "|---|---|---|---|---|---|---|",
+            "| # | Tujuan Fitur | Cakupan | States (unik) | Transisi | Templates | Sprite | Detail |",
+            "|---|---|---|---|---|---|---|---|",
         ]
         for g in goals_summary:
             c = g["counts"]
             lines.append(
                 f"| `{g['slug'][:2]}` | **{g['title']}** — {g['description']} "
-                f"| `{c['states']}` | `{c['transitions']}` "
+                f"| {g.get('coverage_status', '-')} "
+                f"| `{c['states']}` ({c.get('unique_states', '-')}) "
+                f"| `{c['transitions']}` "
                 f"| `{c['cropped_templates']}` | `{c['sprites']}` "
                 f"| [`FLOW.md`]({link_prefix}{g['slug']}/FLOW.md) · "
                 f"[`goal_workflow.json`]({link_prefix}{g['slug']}/goal_workflow.json) |"

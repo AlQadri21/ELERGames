@@ -2,13 +2,18 @@
   "slug": "05_guild_raid",
   "title": "Guild & Guild Raid",
   "description": "Guild Lobby -> Guardian Intro -> Reward & Team Select -> Raid Battle -> Time Over / RAID COMPLETE / Level Up chest.",
+  "coverage_status": "sebagian",
+  "known_gaps": "Hanya raid dari Video 03; belum ada cari/gabung guild, guild mission, atau shop guild.",
   "source_videos": [
     "03_screen-20261210-070939"
   ],
   "counts": {
     "states": 37,
     "primary_states": 37,
+    "unique_states": 22,
+    "duplicate_states": 15,
     "transitions": 39,
+    "transitions_action_unidentified": 16,
     "cropped_templates": 4,
     "sprites": 96
   },
@@ -117,7 +122,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_13_00m38s17_guild_story_intro.png",
       "by_goal_keyframe_file": "keyframes/v03_state_13_00m38s17_guild_story_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 14,
@@ -223,7 +229,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_14_00m40s07_guild_story_intro.png",
       "by_goal_keyframe_file": "keyframes/v03_state_14_00m40s07_guild_story_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 15,
@@ -291,7 +298,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_15_00m41s66_guild_story_intro.png",
       "by_goal_keyframe_file": "keyframes/v03_state_15_00m41s66_guild_story_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 17,
@@ -697,7 +705,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_17_00m46s84_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_17_00m46s84_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 18,
@@ -1121,7 +1130,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_18_00m49s06_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_18_00m49s06_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 19,
@@ -1509,7 +1519,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_19_00m52s23_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_19_00m52s23_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 20,
@@ -1897,7 +1908,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_20_00m57s62_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_20_00m57s62_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 21,
@@ -2303,7 +2315,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_21_01m00s37_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_21_01m00s37_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 22,
@@ -2673,7 +2686,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_22_01m03s23_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_22_01m03s23_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 23,
@@ -3066,7 +3080,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_23_01m08s62_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_23_01m08s62_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -3441,7 +3456,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_24_01m11s79_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_24_01m11s79_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -3759,7 +3775,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_25_01m15s18_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_25_01m15s18_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 26,
@@ -4111,7 +4128,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_26_01m22s68_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_26_01m22s68_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 27,
@@ -4522,7 +4540,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_27_01m29s24_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_27_01m29s24_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 28,
@@ -4933,7 +4952,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_28_01m30s29_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_28_01m30s29_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 29,
@@ -5393,7 +5413,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_29_01m38s33_guild_raid_guardian_intro.png",
       "by_goal_keyframe_file": "keyframes/v03_state_29_01m38s33_guild_raid_guardian_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 30,
@@ -5710,7 +5731,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_30_01m43s51_popup_guild_raid_reward_info.png",
       "by_goal_keyframe_file": "keyframes/v03_state_30_01m43s51_popup_guild_raid_reward_info.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 31,
@@ -6299,7 +6321,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_31_01m49s33_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_31_01m49s33_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 32,
@@ -6888,7 +6911,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_32_01m54s08_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_32_01m54s08_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 33,
@@ -7477,7 +7501,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_33_01m58s84_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_33_01m58s84_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 34,
@@ -8066,7 +8091,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_34_02m00s43_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_34_02m00s43_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 35,
@@ -8636,7 +8662,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_35_02m01s49_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_35_02m01s49_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 36,
@@ -8802,7 +8829,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_36_02m39s13_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v03_state_36_02m39s13_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 37,
@@ -9041,7 +9069,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_37_02m43s04_guild_raid_time_over.png",
       "by_goal_keyframe_file": "keyframes/v03_state_37_02m43s04_guild_raid_time_over.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 38,
@@ -9299,7 +9328,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_38_02m46s63_guild_raid_battle_result_raid_comple.png",
       "by_goal_keyframe_file": "keyframes/v03_state_38_02m46s63_guild_raid_battle_result_raid_comple.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 39,
@@ -9557,7 +9587,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_39_02m50s65_guild_raid_battle_result_raid_comple.png",
       "by_goal_keyframe_file": "keyframes/v03_state_39_02m50s65_guild_raid_battle_result_raid_comple.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 40,
@@ -10073,7 +10104,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_40_02m53s29_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_40_02m53s29_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 41,
@@ -10589,7 +10621,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_41_02m56s36_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_41_02m56s36_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 42,
@@ -11049,7 +11082,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_42_03m04s92_guild_raid_guardian_intro.png",
       "by_goal_keyframe_file": "keyframes/v03_state_42_03m04s92_guild_raid_guardian_intro.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 43,
@@ -11347,7 +11381,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_43_03m13s17_popup_guild_raid_reward_info.png",
       "by_goal_keyframe_file": "keyframes/v03_state_43_03m13s17_popup_guild_raid_reward_info.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 44,
@@ -11917,7 +11952,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_44_03m19s09_guild_raid_reward_team_select.png",
       "by_goal_keyframe_file": "keyframes/v03_state_44_03m19s09_guild_raid_reward_team_select.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 45,
@@ -12137,7 +12173,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_45_03m42s67_guild_raid_level_up_chest_reward.png",
       "by_goal_keyframe_file": "keyframes/v03_state_45_03m42s67_guild_raid_level_up_chest_reward.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 46,
@@ -12357,7 +12394,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_46_03m50s50_guild_raid_level_up_chest_reward.png",
       "by_goal_keyframe_file": "keyframes/v03_state_46_03m50s50_guild_raid_level_up_chest_reward.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 47,
@@ -12577,7 +12615,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_47_03m51s98_guild_raid_level_up_chest_reward.png",
       "by_goal_keyframe_file": "keyframes/v03_state_47_03m51s98_guild_raid_level_up_chest_reward.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 48,
@@ -12797,7 +12836,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_48_03m53s56_guild_raid_level_up_chest_reward.png",
       "by_goal_keyframe_file": "keyframes/v03_state_48_03m53s56_guild_raid_level_up_chest_reward.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 49,
@@ -13055,7 +13095,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_49_04m02s87_guild_raid_battle_result_raid_comple.png",
       "by_goal_keyframe_file": "keyframes/v03_state_49_04m02s87_guild_raid_battle_result_raid_comple.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 50,
@@ -13448,7 +13489,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_50_04m20s42_guild_raid_guild_lobby.png",
       "by_goal_keyframe_file": "keyframes/v03_state_50_04m20s42_guild_raid_guild_lobby.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     }
   ],
   "transitions": [
@@ -13500,7 +13542,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Tutorial / NPC Dialog] -> [Guild: Story Intro]"
     },
     {
       "step_id": 13,
@@ -13550,7 +13594,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild: Story Intro -> Guild: Story Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 14,
@@ -13600,7 +13646,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild: Story Intro -> Guild: Story Intro (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 15,
@@ -13650,7 +13698,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Guild: Story Intro] -> [Loading Overlay]"
     },
     {
       "step_id": 16,
@@ -13700,7 +13750,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Loading Overlay] -> [Guild Raid / Guild Lobby]"
     },
     {
       "step_id": 17,
@@ -13750,7 +13802,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 18,
@@ -13800,7 +13854,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 19,
@@ -13850,7 +13906,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 20,
@@ -13900,7 +13958,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 21,
@@ -13950,7 +14010,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 22,
@@ -14000,7 +14062,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 23,
@@ -14050,7 +14114,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Guild Raid / Guild Lobby]"
     },
     {
       "step_id": 24,
@@ -14100,7 +14166,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Guild Raid / Guild Lobby]"
     },
     {
       "step_id": 25,
@@ -14150,7 +14218,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [Guild Raid / Guild Lobby]"
     },
     {
       "step_id": 26,
@@ -14200,7 +14270,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid / Guild Lobby -> Guild Raid / Guild Lobby (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 27,
@@ -14250,7 +14322,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Guild Raid / Guild Lobby]"
     },
     {
       "step_id": 28,
@@ -14300,7 +14374,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Guild Raid / Guild Lobby] -> [Guild Raid: Guardian Intro]"
     },
     {
       "step_id": 29,
@@ -14350,7 +14426,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Guild Raid: Guardian Intro] -> [Popup: Guild Raid Reward Info]"
     },
     {
       "step_id": 30,
@@ -14400,7 +14478,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Guild Raid Reward Info] -> [Guild Raid: Reward & Team Select]"
     },
     {
       "step_id": 31,
@@ -14450,7 +14530,9 @@
       "sequence": 20,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Reward & Team Select -> Guild Raid: Reward & Team Select (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 32,
@@ -14500,7 +14582,9 @@
       "sequence": 21,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Reward & Team Select -> Guild Raid: Reward & Team Select (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 33,
@@ -14550,7 +14634,9 @@
       "sequence": 22,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Reward & Team Select -> Guild Raid: Reward & Team Select (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 34,
@@ -14600,7 +14686,9 @@
       "sequence": 23,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Guild Raid: Reward & Team Select]"
     },
     {
       "step_id": 35,
@@ -14650,7 +14738,9 @@
       "sequence": 24,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Guild Raid: Reward & Team Select] -> lanjut ke [Battle Gameplay HUD]"
     },
     {
       "step_id": 36,
@@ -14700,7 +14790,9 @@
       "sequence": 25,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Gameplay HUD] -> [Guild Raid: Time Over]"
     },
     {
       "step_id": 37,
@@ -14750,7 +14842,9 @@
       "sequence": 26,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Guild Raid: Time Over] -> [Guild Raid: Battle Result (RAID COMPLETE)]"
     },
     {
       "step_id": 38,
@@ -14800,7 +14894,9 @@
       "sequence": 27,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Battle Result (RAID COMPLETE) -> Guild Raid: Battle Result (RAID COMPLETE) (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 39,
@@ -14850,7 +14946,9 @@
       "sequence": 28,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Guild Raid: Battle Result (RAID COMPLETE)] -> [Guild Raid: Reward & Team Select]"
     },
     {
       "step_id": 40,
@@ -14900,7 +14998,9 @@
       "sequence": 29,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Reward & Team Select -> Guild Raid: Reward & Team Select (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 41,
@@ -14950,7 +15050,9 @@
       "sequence": 30,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Guild Raid: Reward & Team Select] -> [Guild Raid: Guardian Intro]"
     },
     {
       "step_id": 42,
@@ -15000,7 +15102,9 @@
       "sequence": 31,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Guild Raid: Guardian Intro] -> [Popup: Guild Raid Reward Info]"
     },
     {
       "step_id": 43,
@@ -15050,7 +15154,9 @@
       "sequence": 32,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Guild Raid Reward Info] -> [Guild Raid: Reward & Team Select]"
     },
     {
       "step_id": 44,
@@ -15100,7 +15206,9 @@
       "sequence": 33,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Guild Raid: Reward & Team Select] -> [Guild Raid: Level Up / Chest Reward]"
     },
     {
       "step_id": 45,
@@ -15150,7 +15258,9 @@
       "sequence": 34,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [Guild Raid: Level Up / Chest Reward]"
     },
     {
       "step_id": 46,
@@ -15200,7 +15310,9 @@
       "sequence": 35,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Level Up / Chest Reward -> Guild Raid: Level Up / Chest Reward (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 47,
@@ -15250,7 +15362,9 @@
       "sequence": 36,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Guild Raid: Level Up / Chest Reward -> Guild Raid: Level Up / Chest Reward (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 48,
@@ -15300,7 +15414,9 @@
       "sequence": 37,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Guild Raid: Level Up / Chest Reward] -> lanjut ke [Guild Raid: Battle Result (RAID COMPLETE)]"
     },
     {
       "step_id": 49,
@@ -15350,7 +15466,9 @@
       "sequence": 38,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Guild Raid: Battle Result (RAID COMPLETE)] -> [Guild Raid / Guild Lobby]"
     },
     {
       "step_id": 50,
@@ -15400,7 +15518,9 @@
       "sequence": 39,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Guild Raid / Guild Lobby] -> lanjut ke [Lobby / Home Screen]"
     }
   ],
   "templates": {
@@ -15429,7 +15549,8 @@
         "height": 75,
         "file": "btn_swap_shop.png",
         "by_goal_file": "templates/cropped/btn_swap_shop.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_auto",
@@ -15454,7 +15575,8 @@
         "height": 89,
         "file": "btn_auto.png",
         "by_goal_file": "templates/cropped/btn_auto.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_x2",
@@ -15479,7 +15601,8 @@
         "height": 89,
         "file": "btn_x2.png",
         "by_goal_file": "templates/cropped/btn_x2.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "nav_mission",
@@ -15504,7 +15627,8 @@
         "height": 141,
         "file": "nav_mission.png",
         "by_goal_file": "templates/cropped/nav_mission.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       }
     ],
     "sprite_atlases": [

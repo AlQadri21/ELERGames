@@ -2,13 +2,18 @@
   "slug": "07_friend_battle",
   "title": "Friend Battle",
   "description": "Friend Battle Opponent List -> Team & Item Setup -> Guardian Setup -> No Trophy Confirm -> Battle -> Result (WIN).",
+  "coverage_status": "sebagian",
+  "known_gaps": "Satu putaran menang dari Video 04; belum ada kalah, refresh lawan, atau help-all.",
   "source_videos": [
     "04_screen-20261210-071247"
   ],
   "counts": {
     "states": 10,
     "primary_states": 10,
+    "unique_states": 7,
+    "duplicate_states": 3,
     "transitions": 11,
+    "transitions_action_unidentified": 3,
     "cropped_templates": 3,
     "sprites": 34
   },
@@ -437,7 +442,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_17_01m05s09_friend_battle_opponent_list.png",
       "by_goal_keyframe_file": "keyframes/v04_state_17_01m05s09_friend_battle_opponent_list.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 18,
@@ -863,7 +869,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_18_01m10s19_friend_battle_opponent_list.png",
       "by_goal_keyframe_file": "keyframes/v04_state_18_01m10s19_friend_battle_opponent_list.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 19,
@@ -1367,7 +1374,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_19_01m12s58_friend_battle_team_item_setup.png",
       "by_goal_keyframe_file": "keyframes/v04_state_19_01m12s58_friend_battle_team_item_setup.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 20,
@@ -1871,7 +1879,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_20_01m16s54_friend_battle_team_item_setup.png",
       "by_goal_keyframe_file": "keyframes/v04_state_20_01m16s54_friend_battle_team_item_setup.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 21,
@@ -2352,7 +2361,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_21_01m20s81_friend_battle_guardian_setup.png",
       "by_goal_keyframe_file": "keyframes/v04_state_21_01m20s81_friend_battle_guardian_setup.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 22,
@@ -2834,7 +2844,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_22_01m26s64_pvp_no_trophy_confirm.png",
       "by_goal_keyframe_file": "keyframes/v04_state_22_01m26s64_pvp_no_trophy_confirm.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 23,
@@ -3243,7 +3254,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_23_01m31s33_friend_battle_guardian_setup.png",
       "by_goal_keyframe_file": "keyframes/v04_state_23_01m31s33_friend_battle_guardian_setup.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -3582,7 +3594,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_24_01m34s66_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v04_state_24_01m34s66_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -3845,7 +3858,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_25_01m38s51_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v04_state_25_01m38s51_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 26,
@@ -4085,7 +4099,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_26_01m53s82_pvp_friend_battle_result_win.png",
       "by_goal_keyframe_file": "keyframes/v04_state_26_01m53s82_pvp_friend_battle_result_win.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -4138,7 +4153,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [PVP Arena: Ranker Info] -> lanjut ke [Friend Battle: Opponent List]"
     },
     {
       "step_id": 17,
@@ -4188,7 +4205,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Friend Battle: Opponent List -> Friend Battle: Opponent List (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 18,
@@ -4238,7 +4257,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Friend Battle: Opponent List] -> [Friend Battle: Team & Item Setup]"
     },
     {
       "step_id": 19,
@@ -4288,7 +4309,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Friend Battle: Team & Item Setup -> Friend Battle: Team & Item Setup (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 20,
@@ -4338,7 +4361,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Friend Battle: Team & Item Setup] -> [Friend Battle: Guardian Setup]"
     },
     {
       "step_id": 21,
@@ -4389,7 +4414,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Friend Battle: Guardian Setup] -> [PVP: No Trophy Confirm]"
     },
     {
       "step_id": 22,
@@ -4440,7 +4467,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [PVP: No Trophy Confirm] -> lanjut ke [Friend Battle: Guardian Setup]"
     },
     {
       "step_id": 23,
@@ -4491,7 +4520,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Friend Battle: Guardian Setup] -> [Battle Gameplay HUD]"
     },
     {
       "step_id": 24,
@@ -4542,7 +4573,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Battle Gameplay HUD -> Battle Gameplay HUD (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 25,
@@ -4593,7 +4626,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Battle Gameplay HUD] -> [PVP / Friend Battle Result (WIN)]"
     },
     {
       "step_id": 26,
@@ -4644,7 +4679,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [PVP / Friend Battle Result (WIN)] -> [PVP Arena: Ranker Info]"
     }
   ],
   "templates": {
@@ -4673,7 +4710,8 @@
         "height": 85,
         "file": "btn_friend_battle.png",
         "by_goal_file": "templates/cropped/btn_friend_battle.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_battle",
@@ -4698,7 +4736,8 @@
         "height": 89,
         "file": "btn_battle.png",
         "by_goal_file": "templates/cropped/btn_battle.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "tab_friends",
@@ -4723,7 +4762,8 @@
         "height": 77,
         "file": "tab_friends.png",
         "by_goal_file": "templates/cropped/tab_friends.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       }
     ],
     "sprite_atlases": [

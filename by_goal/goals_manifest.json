@@ -7,6 +7,8 @@
       "slug": "00_common_lobby_and_popups",
       "title": "Common — Lobby, Popups & Battle HUD Umum",
       "description": "Lobby/Home Screen, Quick Menu, popup login/attendance/notice, loading, dan HUD battle umum (AUTO/x2) yang dipakai semua fitur.",
+      "coverage_status": "sebagian",
+      "known_gaps": "Tidak ada login guest/terms/nickname/tap-to-start, loading hanya 1 state, tidak ada network error / insufficient resource, kalender 7D belum terverifikasi (attendance hanya 2 state).",
       "folder": "by_goal/00_common_lobby_and_popups",
       "flow_md": "by_goal/00_common_lobby_and_popups/FLOW.md",
       "goal_workflow_json": "by_goal/00_common_lobby_and_popups/goal_workflow.json",
@@ -21,7 +23,10 @@
       "counts": {
         "states": 76,
         "primary_states": 69,
+        "unique_states": 56,
+        "duplicate_states": 20,
         "transitions": 55,
+        "transitions_action_unidentified": 28,
         "cropped_templates": 12,
         "sprites": 488
       }
@@ -30,6 +35,8 @@
       "slug": "01_giftbox_and_missions",
       "title": "Gift Box & Missions",
       "description": "Gift Box (Accept All, unclaimed-gift alert) dan Daily/Event/Comeback Mission beserta popup Received Rewards dari klaimnya.",
+      "coverage_status": "sebagian",
+      "known_gaps": "Hanya dari Video 01; mission yang terekam Comeback/Event, belum ada Daily/Weekly Mission claim yang bersih; Accept All hanya 1 state konfirmasi.",
       "folder": "by_goal/01_giftbox_and_missions",
       "flow_md": "by_goal/01_giftbox_and_missions/FLOW.md",
       "goal_workflow_json": "by_goal/01_giftbox_and_missions/goal_workflow.json",
@@ -39,7 +46,10 @@
       "counts": {
         "states": 19,
         "primary_states": 19,
+        "unique_states": 16,
+        "duplicate_states": 3,
         "transitions": 23,
+        "transitions_action_unidentified": 4,
         "cropped_templates": 6,
         "sprites": 38
       }
@@ -48,6 +58,8 @@
       "slug": "02_main_stage",
       "title": "Main Stage",
       "description": "Main Stage Map -> Story/Tutorial -> Team & Item Setup -> Select Friend Support -> Battle -> Clear/Roulette.",
+      "coverage_status": "sebagian",
+      "known_gaps": "Hanya Stage 1 dari Video 02; belum ada battle kalah/fail, repeat/multiplier penuh, atau feather tidak cukup.",
       "folder": "by_goal/02_main_stage",
       "flow_md": "by_goal/02_main_stage/FLOW.md",
       "goal_workflow_json": "by_goal/02_main_stage/goal_workflow.json",
@@ -57,7 +69,10 @@
       "counts": {
         "states": 21,
         "primary_states": 21,
+        "unique_states": 17,
+        "duplicate_states": 4,
         "transitions": 22,
+        "transitions_action_unidentified": 6,
         "cropped_templates": 4,
         "sprites": 137
       }
@@ -66,6 +81,8 @@
       "slug": "03_special_stage",
       "title": "Special Stage",
       "description": "Special Stage Tutorial/Map -> Entry -> Team/Support -> Battle -> Clear.",
+      "coverage_status": "belum lengkap",
+      "known_gaps": "Hanya tutorial + map (7 state); belum ada entry, team/support, battle, maupun clear. Deskripsi alur penuh belum terbukti data.",
       "folder": "by_goal/03_special_stage",
       "flow_md": "by_goal/03_special_stage/FLOW.md",
       "goal_workflow_json": "by_goal/03_special_stage/goal_workflow.json",
@@ -76,7 +93,10 @@
       "counts": {
         "states": 7,
         "primary_states": 7,
+        "unique_states": 6,
+        "duplicate_states": 1,
         "transitions": 8,
+        "transitions_action_unidentified": 4,
         "cropped_templates": 3,
         "sprites": 86
       }
@@ -85,6 +105,8 @@
       "slug": "04_advent_stage",
       "title": "Advent Stage",
       "description": "Advent Stage Tutorial/Difficulty -> Map -> Stage Info & Entry -> Select Friend Support -> Battle -> Clear/Roulette.",
+      "coverage_status": "sebagian",
+      "known_gaps": "Satu advent dari Video 05; belum ada battle kalah/fail atau entry terkunci.",
       "folder": "by_goal/04_advent_stage",
       "flow_md": "by_goal/04_advent_stage/FLOW.md",
       "goal_workflow_json": "by_goal/04_advent_stage/goal_workflow.json",
@@ -94,7 +116,10 @@
       "counts": {
         "states": 25,
         "primary_states": 25,
+        "unique_states": 20,
+        "duplicate_states": 5,
         "transitions": 25,
+        "transitions_action_unidentified": 9,
         "cropped_templates": 4,
         "sprites": 158
       }
@@ -103,6 +128,8 @@
       "slug": "05_guild_raid",
       "title": "Guild & Guild Raid",
       "description": "Guild Lobby -> Guardian Intro -> Reward & Team Select -> Raid Battle -> Time Over / RAID COMPLETE / Level Up chest.",
+      "coverage_status": "sebagian",
+      "known_gaps": "Hanya raid dari Video 03; belum ada cari/gabung guild, guild mission, atau shop guild.",
       "folder": "by_goal/05_guild_raid",
       "flow_md": "by_goal/05_guild_raid/FLOW.md",
       "goal_workflow_json": "by_goal/05_guild_raid/goal_workflow.json",
@@ -112,7 +139,10 @@
       "counts": {
         "states": 37,
         "primary_states": 37,
+        "unique_states": 22,
+        "duplicate_states": 15,
         "transitions": 39,
+        "transitions_action_unidentified": 16,
         "cropped_templates": 4,
         "sprites": 96
       }
@@ -121,6 +151,8 @@
       "slug": "06_pvp_arena",
       "title": "PVP Arena",
       "description": "PVP League Rank/Intro -> Ranker Info -> Battle -> Result (WIN).",
+      "coverage_status": "belum lengkap",
+      "known_gaps": "Hanya league intro + ranker info (13 state); belum ada battle PVP sungguhan maupun result PVP murni (battle di Video 04 adalah Friend Battle).",
       "folder": "by_goal/06_pvp_arena",
       "flow_md": "by_goal/06_pvp_arena/FLOW.md",
       "goal_workflow_json": "by_goal/06_pvp_arena/goal_workflow.json",
@@ -130,7 +162,10 @@
       "counts": {
         "states": 17,
         "primary_states": 13,
+        "unique_states": 8,
+        "duplicate_states": 9,
         "transitions": 19,
+        "transitions_action_unidentified": 7,
         "cropped_templates": 4,
         "sprites": 37
       }
@@ -139,6 +174,8 @@
       "slug": "07_friend_battle",
       "title": "Friend Battle",
       "description": "Friend Battle Opponent List -> Team & Item Setup -> Guardian Setup -> No Trophy Confirm -> Battle -> Result (WIN).",
+      "coverage_status": "sebagian",
+      "known_gaps": "Satu putaran menang dari Video 04; belum ada kalah, refresh lawan, atau help-all.",
       "folder": "by_goal/07_friend_battle",
       "flow_md": "by_goal/07_friend_battle/FLOW.md",
       "goal_workflow_json": "by_goal/07_friend_battle/goal_workflow.json",
@@ -148,7 +185,10 @@
       "counts": {
         "states": 10,
         "primary_states": 10,
+        "unique_states": 7,
+        "duplicate_states": 3,
         "transitions": 11,
+        "transitions_action_unidentified": 3,
         "cropped_templates": 3,
         "sprites": 34
       }
@@ -157,6 +197,8 @@
       "slug": "08_gacha",
       "title": "Gacha",
       "description": "Gabungan Video 06 + 07: Gacha Menu Rangers/Gear/Normal -> Confirm (Play Gacha?) -> Summon Animation (Skip) -> Result.",
+      "coverage_status": "sebagian",
+      "known_gaps": "Menu sangat terduplikasi karena scroll (33 Gacha Menu + 17 Gear); summon animation hanya 1 state, belum ada multi-pull dan ruby/tiket tidak cukup.",
       "folder": "by_goal/08_gacha",
       "flow_md": "by_goal/08_gacha/FLOW.md",
       "goal_workflow_json": "by_goal/08_gacha/goal_workflow.json",
@@ -168,7 +210,10 @@
       "counts": {
         "states": 72,
         "primary_states": 72,
+        "unique_states": 13,
+        "duplicate_states": 59,
         "transitions": 71,
+        "transitions_action_unidentified": 44,
         "cropped_templates": 9,
         "sprites": 50
       }

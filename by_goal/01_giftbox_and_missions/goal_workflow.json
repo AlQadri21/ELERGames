@@ -2,13 +2,18 @@
   "slug": "01_giftbox_and_missions",
   "title": "Gift Box & Missions",
   "description": "Gift Box (Accept All, unclaimed-gift alert) dan Daily/Event/Comeback Mission beserta popup Received Rewards dari klaimnya.",
+  "coverage_status": "sebagian",
+  "known_gaps": "Hanya dari Video 01; mission yang terekam Comeback/Event, belum ada Daily/Weekly Mission claim yang bersih; Accept All hanya 1 state konfirmasi.",
   "source_videos": [
     "01_screen-20261210-070210"
   ],
   "counts": {
     "states": 19,
     "primary_states": 19,
+    "unique_states": 16,
+    "duplicate_states": 3,
     "transitions": 23,
+    "transitions_action_unidentified": 4,
     "cropped_templates": 6,
     "sprites": 38
   },
@@ -707,7 +712,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_27_01m13s12_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_27_01m13s12_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 28,
@@ -1385,7 +1391,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_28_01m14s56_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_28_01m14s56_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 42,
@@ -1973,7 +1980,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_42_02m12s29_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_42_02m12s29_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 43,
@@ -2616,7 +2624,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_43_02m20s48_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_43_02m20s48_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 44,
@@ -3222,7 +3231,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_44_02m24s98_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_44_02m24s98_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 45,
@@ -3612,7 +3622,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_45_02m25s71_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_45_02m25s71_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 46,
@@ -4255,7 +4266,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_46_02m27s60_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_46_02m27s60_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 47,
@@ -4916,7 +4928,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_47_02m31s65_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_47_02m31s65_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 48,
@@ -5558,7 +5571,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_48_02m32s82_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_48_02m32s82_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 49,
@@ -5856,7 +5870,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_49_02m34s71_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_49_02m34s71_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 50,
@@ -6498,7 +6513,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_50_02m36s33_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_50_02m36s33_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 51,
@@ -6852,7 +6868,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_51_02m37s95_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_51_02m37s95_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 52,
@@ -7476,7 +7493,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_52_02m41s55_popup_comeback_event_mission.png",
       "by_goal_keyframe_file": "keyframes/v01_state_52_02m41s55_popup_comeback_event_mission.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 54,
@@ -7828,7 +7846,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_54_02m48s13_popup_gift_box.png",
       "by_goal_keyframe_file": "keyframes/v01_state_54_02m48s13_popup_gift_box.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 56,
@@ -8273,7 +8292,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_56_02m54s34_popup_gift_box_confirm_accept_all.png",
       "by_goal_keyframe_file": "keyframes/v01_state_56_02m54s34_popup_gift_box_confirm_accept_all.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 57,
@@ -8991,7 +9011,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_57_02m55s33_popup_gift_box.png",
       "by_goal_keyframe_file": "keyframes/v01_state_57_02m55s33_popup_gift_box.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 58,
@@ -9453,7 +9474,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_58_02m58s57_popup_unclaimed_gift_alert.png",
       "by_goal_keyframe_file": "keyframes/v01_state_58_02m58s57_popup_unclaimed_gift_alert.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 59,
@@ -10188,7 +10210,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_59_02m59s02_popup_gift_box.png",
       "by_goal_keyframe_file": "keyframes/v01_state_59_02m59s02_popup_gift_box.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 60,
@@ -10905,7 +10928,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_60_03m03s89_popup_gift_box.png",
       "by_goal_keyframe_file": "keyframes/v01_state_60_03m03s89_popup_gift_box.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -10957,7 +10981,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Event Notice Banner] -> [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 27,
@@ -11007,7 +11033,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Comeback / Event Mission -> Popup: Comeback / Event Mission (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 28,
@@ -11057,7 +11085,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Comeback / Event Mission] -> [Popup: In-Game News / Notice Board]"
     },
     {
       "step_id": 41,
@@ -11107,7 +11137,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Lobby / Home Screen] -> [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 42,
@@ -11157,7 +11189,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Comeback / Event Mission -> Popup: Comeback / Event Mission (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 43,
@@ -11207,7 +11241,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 44,
@@ -11257,7 +11293,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Popup: Comeback / Event Mission] -> [Popup: Received Rewards]"
     },
     {
       "step_id": 45,
@@ -11307,7 +11345,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Received Rewards] -> lanjut ke [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 46,
@@ -11357,7 +11397,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Comeback / Event Mission -> Popup: Comeback / Event Mission (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 47,
@@ -11407,7 +11449,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Toggle / klik kontrol UI [GET, GO] pada [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 48,
@@ -11457,7 +11501,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Popup: Comeback / Event Mission] -> [Popup: Received Rewards]"
     },
     {
       "step_id": 49,
@@ -11507,7 +11553,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Received Rewards] -> lanjut ke [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 50,
@@ -11557,7 +11605,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Popup: Comeback / Event Mission] -> [Popup: Received Rewards]"
     },
     {
       "step_id": 51,
@@ -11607,7 +11657,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Received Rewards] -> lanjut ke [Popup: Comeback / Event Mission]"
     },
     {
       "step_id": 52,
@@ -11657,7 +11709,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Comeback / Event Mission] -> lanjut ke [Lobby / Home Screen]"
     },
     {
       "step_id": 53,
@@ -11707,7 +11761,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Lobby / Home Screen] -> [Popup: Gift Box]"
     },
     {
       "step_id": 54,
@@ -11757,7 +11813,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Gift Box] -> [Lobby / Home Screen]"
     },
     {
       "step_id": 55,
@@ -11807,7 +11865,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Lobby / Home Screen] -> [Popup: Gift Box Confirm (Accept All?)]"
     },
     {
       "step_id": 56,
@@ -11857,7 +11917,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gift Box Confirm (Accept All?)] -> lanjut ke [Popup: Gift Box]"
     },
     {
       "step_id": 57,
@@ -11907,7 +11969,9 @@
       "sequence": 20,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Popup: Gift Box] -> [Popup: Unclaimed Gift Alert]"
     },
     {
       "step_id": 58,
@@ -11957,7 +12021,9 @@
       "sequence": 21,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Unclaimed Gift Alert] -> lanjut ke [Popup: Gift Box]"
     },
     {
       "step_id": 59,
@@ -12007,7 +12073,9 @@
       "sequence": 22,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Gift Box -> Popup: Gift Box (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 60,
@@ -12057,7 +12125,9 @@
       "sequence": 23,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Gift Box] -> lanjut ke [Lobby / Home Screen]"
     }
   ],
   "templates": {
@@ -12086,7 +12156,8 @@
         "height": 76,
         "file": "btn_accept.png",
         "by_goal_file": "templates/cropped/btn_accept.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_accept_all",
@@ -12111,7 +12182,8 @@
         "height": 84,
         "file": "btn_accept_all.png",
         "by_goal_file": "templates/cropped/btn_accept_all.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_get",
@@ -12136,7 +12208,8 @@
         "height": 88,
         "file": "btn_get.png",
         "by_goal_file": "templates/cropped/btn_get.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_go",
@@ -12161,7 +12234,8 @@
         "height": 65,
         "file": "btn_go.png",
         "by_goal_file": "templates/cropped/btn_go.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "nav_giftbox",
@@ -12186,7 +12260,8 @@
         "height": 146,
         "file": "nav_giftbox.png",
         "by_goal_file": "templates/cropped/nav_giftbox.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "nav_mission",
@@ -12211,7 +12286,8 @@
         "height": 141,
         "file": "nav_mission.png",
         "by_goal_file": "templates/cropped/nav_mission.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       }
     ],
     "sprite_atlases": [

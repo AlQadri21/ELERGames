@@ -2,6 +2,8 @@
   "slug": "00_common_lobby_and_popups",
   "title": "Common — Lobby, Popups & Battle HUD Umum",
   "description": "Lobby/Home Screen, Quick Menu, popup login/attendance/notice, loading, dan HUD battle umum (AUTO/x2) yang dipakai semua fitur.",
+  "coverage_status": "sebagian",
+  "known_gaps": "Tidak ada login guest/terms/nickname/tap-to-start, loading hanya 1 state, tidak ada network error / insufficient resource, kalender 7D belum terverifikasi (attendance hanya 2 state).",
   "source_videos": [
     "01_screen-20261210-070210",
     "02_screen-20261210-070442",
@@ -13,7 +15,10 @@
   "counts": {
     "states": 76,
     "primary_states": 69,
+    "unique_states": 56,
+    "duplicate_states": 20,
     "transitions": 55,
+    "transitions_action_unidentified": 28,
     "cropped_templates": 12,
     "sprites": 488
   },
@@ -674,7 +679,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_01_00m01s44_popup_attendance_event.png",
       "by_goal_keyframe_file": "keyframes/v01_state_01_00m01s44_popup_attendance_event.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 2,
@@ -1352,7 +1358,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_02_00m07s56_popup_login_event_bonus.png",
       "by_goal_keyframe_file": "keyframes/v01_state_02_00m07s56_popup_login_event_bonus.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 3,
@@ -2048,7 +2055,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_03_00m10s18_popup_login_event_bonus.png",
       "by_goal_keyframe_file": "keyframes/v01_state_03_00m10s18_popup_login_event_bonus.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 4,
@@ -2156,7 +2164,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_04_00m11s53_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_04_00m11s53_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 5,
@@ -2816,7 +2825,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_05_00m14s14_popup_login_event_bonus.png",
       "by_goal_keyframe_file": "keyframes/v01_state_05_00m14s14_popup_login_event_bonus.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 6,
@@ -2924,7 +2934,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_06_00m17s65_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_06_00m17s65_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 7,
@@ -3032,7 +3043,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_07_00m20s44_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_07_00m20s44_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 8,
@@ -3140,7 +3152,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_08_00m22s15_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_08_00m22s15_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 9,
@@ -3621,7 +3634,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_09_00m28s91_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_09_00m28s91_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 10,
@@ -4099,7 +4113,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_10_00m32s51_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_10_00m32s51_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 11,
@@ -4207,7 +4222,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_11_00m35s30_popup_received_rewards.png",
       "by_goal_keyframe_file": "keyframes/v01_state_11_00m35s30_popup_received_rewards.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 12,
@@ -4814,7 +4830,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_12_00m40s79_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_12_00m40s79_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 13,
@@ -5421,7 +5438,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_13_00m43s50_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_13_00m43s50_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 14,
@@ -5938,7 +5956,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_14_00m44s85_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_14_00m44s85_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 15,
@@ -6418,7 +6437,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_15_00m46s47_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_15_00m46s47_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 16,
@@ -6916,7 +6936,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_16_00m52s68_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_16_00m52s68_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 17,
@@ -7522,7 +7543,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_17_00m53s40_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_17_00m53s40_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 18,
@@ -8128,7 +8150,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_18_00m55s20_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_18_00m55s20_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 19,
@@ -8663,7 +8686,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_19_00m57s45_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_19_00m57s45_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 20,
@@ -9198,7 +9222,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_20_01m00s43_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_20_01m00s43_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 21,
@@ -9894,7 +9919,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_21_01m01s78_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_21_01m01s78_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 22,
@@ -10608,7 +10634,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_22_01m03s67_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_22_01m03s67_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 23,
@@ -11322,7 +11349,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_23_01m05s92_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_23_01m05s92_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -11893,7 +11921,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_24_01m07s54_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_24_01m07s54_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -12464,7 +12493,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_25_01m09s70_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_25_01m09s70_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 26,
@@ -13035,7 +13065,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_26_01m10s51_popup_event_notice_banner.png",
       "by_goal_keyframe_file": "keyframes/v01_state_26_01m10s51_popup_event_notice_banner.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 29,
@@ -13749,7 +13780,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_29_01m17s63_popup_in_game_news_notice_board.png",
       "by_goal_keyframe_file": "keyframes/v01_state_29_01m17s63_popup_in_game_news_notice_board.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 30,
@@ -14419,7 +14451,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_30_01m27s71_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_30_01m27s71_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 31,
@@ -14881,7 +14914,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_31_01m31s94_popup_attendance_event.png",
       "by_goal_keyframe_file": "keyframes/v01_state_31_01m31s94_popup_attendance_event.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 38,
@@ -15514,7 +15548,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_38_02m01s21_overlay_quick_menu_dropdown.png",
       "by_goal_keyframe_file": "keyframes/v01_state_38_02m01s21_overlay_quick_menu_dropdown.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 39,
@@ -16147,7 +16182,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_39_02m03s01_overlay_quick_menu_dropdown.png",
       "by_goal_keyframe_file": "keyframes/v01_state_39_02m03s01_overlay_quick_menu_dropdown.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 40,
@@ -16757,7 +16793,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_40_02m05s62_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_40_02m05s62_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 41,
@@ -17330,7 +17367,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_41_02m06s70_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_41_02m06s70_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 53,
@@ -17977,7 +18015,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_53_02m47s68_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_53_02m47s68_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 55,
@@ -18607,7 +18646,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_55_02m50s20_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_55_02m50s20_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 61,
@@ -19218,7 +19258,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_61_03m05s69_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_61_03m05s69_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 62,
@@ -19828,7 +19869,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_62_03m10s28_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_62_03m10s28_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 63,
@@ -20437,7 +20479,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_63_03m13s16_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_63_03m13s16_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 64,
@@ -21047,7 +21090,8 @@
       ],
       "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_64_03m25s59_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v01_state_64_03m25s59_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 1,
@@ -21658,7 +21702,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_01_00m03s86_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v02_state_01_00m03s86_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 15,
@@ -21939,7 +21984,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_15_01m01s19_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v02_state_15_01m01s19_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 16,
@@ -22182,7 +22228,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_16_01m04s53_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v02_state_16_01m04s53_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 23,
@@ -22797,7 +22844,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_23_01m54s97_overlay_quick_menu_dropdown.png",
       "by_goal_keyframe_file": "keyframes/v02_state_23_01m54s97_overlay_quick_menu_dropdown.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -23412,7 +23460,8 @@
       ],
       "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_24_01m56s74_overlay_quick_menu_dropdown.png",
       "by_goal_keyframe_file": "keyframes/v02_state_24_01m56s74_overlay_quick_menu_dropdown.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 1,
@@ -24044,7 +24093,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_01_00m08s67_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_01_00m08s67_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 2,
@@ -24695,7 +24745,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_02_00m11s00_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_02_00m11s00_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 3,
@@ -25328,7 +25379,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_03_00m12s16_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_03_00m12s16_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 4,
@@ -25979,7 +26031,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_04_00m17s02_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_04_00m17s02_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 5,
@@ -26630,7 +26683,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_05_00m18s08_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_05_00m18s08_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 6,
@@ -27281,7 +27335,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_06_00m20s51_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_06_00m20s51_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 7,
@@ -27932,7 +27987,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_07_00m21s99_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_07_00m21s99_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 8,
@@ -28583,7 +28639,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_08_00m23s68_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_08_00m23s68_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 9,
@@ -29252,7 +29309,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_09_00m25s06_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_09_00m25s06_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 10,
@@ -29903,7 +29961,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_10_00m26s64_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_10_00m26s64_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 11,
@@ -29971,7 +30030,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_11_00m30s45_tutorial_npc_dialog.png",
       "by_goal_keyframe_file": "keyframes/v03_state_11_00m30s45_tutorial_npc_dialog.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 12,
@@ -30077,7 +30137,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_12_00m32s57_tutorial_npc_dialog.png",
       "by_goal_keyframe_file": "keyframes/v03_state_12_00m32s57_tutorial_npc_dialog.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 16,
@@ -30105,7 +30166,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_16_00m43s03_loading_overlay.png",
       "by_goal_keyframe_file": "keyframes/v03_state_16_00m43s03_loading_overlay.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 36,
@@ -30271,7 +30333,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_36_02m39s13_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v03_state_36_02m39s13_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 51,
@@ -30901,7 +30964,8 @@
       ],
       "source_keyframe_file": "extracted/03_screen-20261210-070939/keyframes/state_51_04m24s33_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v03_state_51_04m24s33_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 1,
@@ -31494,7 +31558,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_01_00m08s44_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v04_state_01_00m08s44_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 2,
@@ -32108,7 +32173,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_02_00m12s91_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v04_state_02_00m12s91_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 3,
@@ -32721,7 +32787,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_03_00m16s14_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v04_state_03_00m16s14_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 4,
@@ -33335,7 +33402,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_04_00m17s60_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v04_state_04_00m17s60_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 5,
@@ -33967,7 +34035,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_05_00m18s74_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v04_state_05_00m18s74_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 24,
@@ -34306,7 +34375,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_24_01m34s66_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v04_state_24_01m34s66_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 25,
@@ -34569,7 +34639,8 @@
       ],
       "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_25_01m38s51_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v04_state_25_01m38s51_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 1,
@@ -35165,7 +35236,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_01_00m13s69_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_01_00m13s69_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 2,
@@ -35779,7 +35851,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_02_00m20s13_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_02_00m20s13_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 3,
@@ -36412,7 +36485,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_03_00m21s15_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_03_00m21s15_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 4,
@@ -37044,7 +37118,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_04_00m22s69_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_04_00m22s69_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 5,
@@ -37676,7 +37751,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_05_00m24s32_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_05_00m24s32_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 6,
@@ -38309,7 +38385,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_06_00m26s47_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_06_00m26s47_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": true
     },
     {
       "state_id": 7,
@@ -38942,7 +39019,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_07_00m27s18_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v05_state_07_00m27s18_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 23,
@@ -39203,7 +39281,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_23_01m32s28_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v05_state_23_01m32s28_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 24,
@@ -39407,7 +39486,8 @@
       ],
       "source_keyframe_file": "extracted/05_screen-20261210-071531/keyframes/state_24_01m34s84_battle_gameplay_hud.png",
       "by_goal_keyframe_file": "keyframes/v05_state_24_01m34s84_battle_gameplay_hud.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     },
     {
       "state_id": 1,
@@ -40020,7 +40100,8 @@
       ],
       "source_keyframe_file": "extracted/06_screen-20261210-071903/keyframes/state_01_00m00s30_lobby_home_screen.png",
       "by_goal_keyframe_file": "keyframes/v06_state_01_00m00s30_lobby_home_screen.png",
-      "asset_available": true
+      "asset_available": true,
+      "is_duplicate": false
     }
   ],
   "transitions": [
@@ -40072,7 +40153,9 @@
       "sequence": 1,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Attendance Event] -> [Popup: Login / Event Bonus]"
     },
     {
       "step_id": 2,
@@ -40122,7 +40205,9 @@
       "sequence": 2,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Popup: Login / Event Bonus]"
     },
     {
       "step_id": 3,
@@ -40172,7 +40257,9 @@
       "sequence": 3,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Popup: Login / Event Bonus] -> [Popup: Received Rewards]"
     },
     {
       "step_id": 4,
@@ -40222,7 +40309,9 @@
       "sequence": 4,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Received Rewards] -> lanjut ke [Popup: Login / Event Bonus]"
     },
     {
       "step_id": 5,
@@ -40272,7 +40361,9 @@
       "sequence": 5,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Popup: Login / Event Bonus] -> [Popup: Received Rewards]"
     },
     {
       "step_id": 6,
@@ -40322,7 +40413,9 @@
       "sequence": 6,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Dismiss lapisan popup pada [Popup: Received Rewards]"
     },
     {
       "step_id": 7,
@@ -40372,7 +40465,9 @@
       "sequence": 7,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [Popup: Received Rewards]"
     },
     {
       "step_id": 8,
@@ -40422,7 +40517,9 @@
       "sequence": 8,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: Received Rewards] -> lanjut ke [Popup: Event Notice Banner]"
     },
     {
       "step_id": 9,
@@ -40472,7 +40569,9 @@
       "sequence": 9,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 10,
@@ -40522,7 +40621,9 @@
       "sequence": 10,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Event Notice Banner] -> [Popup: Received Rewards]"
     },
     {
       "step_id": 11,
@@ -40572,7 +40673,9 @@
       "sequence": 11,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Popup: Received Rewards] -> [Popup: Event Notice Banner]"
     },
     {
       "step_id": 12,
@@ -40622,7 +40725,9 @@
       "sequence": 12,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 13,
@@ -40672,7 +40777,9 @@
       "sequence": 13,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 14,
@@ -40722,7 +40829,9 @@
       "sequence": 14,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 15,
@@ -40772,7 +40881,9 @@
       "sequence": 15,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 16,
@@ -40822,7 +40933,9 @@
       "sequence": 16,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 17,
@@ -40872,7 +40985,9 @@
       "sequence": 17,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 18,
@@ -40922,7 +41037,9 @@
       "sequence": 18,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 19,
@@ -40972,7 +41089,9 @@
       "sequence": 19,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 20,
@@ -41022,7 +41141,9 @@
       "sequence": 20,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 21,
@@ -41072,7 +41193,9 @@
       "sequence": 21,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 22,
@@ -41122,7 +41245,9 @@
       "sequence": 22,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 23,
@@ -41172,7 +41297,9 @@
       "sequence": 23,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 24,
@@ -41222,7 +41349,9 @@
       "sequence": 24,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Popup: Event Notice Banner -> Popup: Event Notice Banner (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 25,
@@ -41272,7 +41401,9 @@
       "sequence": 25,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Centang checkbox [Don't show today.] pada [Popup: Event Notice Banner]"
     },
     {
       "step_id": 29,
@@ -41322,7 +41453,9 @@
       "sequence": 26,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Popup: In-Game News / Notice Board] -> lanjut ke [Lobby / Home Screen]"
     },
     {
       "step_id": 30,
@@ -41372,7 +41505,9 @@
       "sequence": 27,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup terbuka: [Lobby / Home Screen] -> [Popup: Attendance Event]"
     },
     {
       "step_id": 38,
@@ -41422,7 +41557,9 @@
       "sequence": 28,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Overlay: Quick Menu Dropdown]"
     },
     {
       "step_id": 39,
@@ -41472,7 +41609,9 @@
       "sequence": 29,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Tutup/dismiss popup [Overlay: Quick Menu Dropdown] -> lanjut ke [Lobby / Home Screen]"
     },
     {
       "step_id": 40,
@@ -41522,7 +41661,9 @@
       "sequence": 30,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 61,
@@ -41572,7 +41713,9 @@
       "sequence": 31,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 62,
@@ -41622,7 +41765,9 @@
       "sequence": 32,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 63,
@@ -41672,7 +41817,9 @@
       "sequence": 33,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Lobby / Home Screen]"
     },
     {
       "step_id": 23,
@@ -41722,7 +41869,9 @@
       "sequence": 34,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Overlay: Quick Menu Dropdown]"
     },
     {
       "step_id": 1,
@@ -41772,7 +41921,9 @@
       "sequence": 35,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 2,
@@ -41822,7 +41973,9 @@
       "sequence": 36,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 3,
@@ -41872,7 +42025,9 @@
       "sequence": 37,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 4,
@@ -41922,7 +42077,9 @@
       "sequence": 38,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 5,
@@ -41972,7 +42129,9 @@
       "sequence": 39,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 6,
@@ -42022,7 +42181,9 @@
       "sequence": 40,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 7,
@@ -42072,7 +42233,9 @@
       "sequence": 41,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 8,
@@ -42122,7 +42285,9 @@
       "sequence": 42,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 9,
@@ -42172,7 +42337,9 @@
       "sequence": 43,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 10,
@@ -42222,7 +42389,9 @@
       "sequence": 44,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Navigasi / aksi dari [Lobby / Home Screen] -> [Tutorial / NPC Dialog]"
     },
     {
       "step_id": 11,
@@ -42272,7 +42441,9 @@
       "sequence": 45,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Popup / dialog baru muncul pada [Tutorial / NPC Dialog]"
     },
     {
       "step_id": 1,
@@ -42322,7 +42493,9 @@
       "sequence": 46,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 2,
@@ -42372,7 +42545,9 @@
       "sequence": 47,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 3,
@@ -42422,7 +42597,9 @@
       "sequence": 48,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Lobby / Home Screen]"
     },
     {
       "step_id": 4,
@@ -42472,7 +42649,9 @@
       "sequence": 49,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 1,
@@ -42522,7 +42701,9 @@
       "sequence": 50,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 2,
@@ -42572,7 +42753,9 @@
       "sequence": 51,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 3,
@@ -42622,7 +42805,9 @@
       "sequence": 52,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 4,
@@ -42672,7 +42857,9 @@
       "sequence": 53,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 5,
@@ -42722,7 +42909,9 @@
       "sequence": 54,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": false,
+      "derived_action": "Lobby / Home Screen -> Lobby / Home Screen (aksi persis tidak teridentifikasi dari data)"
     },
     {
       "step_id": 6,
@@ -42772,7 +42961,9 @@
       "sequence": 55,
       "before_asset_available": true,
       "after_asset_available": true,
-      "compare_asset_available": true
+      "compare_asset_available": true,
+      "action_identified": true,
+      "derived_action": "Klik konfirmasi -> loading / menunggu respons server pada [Lobby / Home Screen]"
     }
   ],
   "templates": {
@@ -42801,7 +42992,8 @@
         "height": 89,
         "file": "btn_auto.png",
         "by_goal_file": "templates/cropped/btn_auto.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_x2",
@@ -42826,7 +43018,8 @@
         "height": 89,
         "file": "btn_x2.png",
         "by_goal_file": "templates/cropped/btn_x2.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_ok",
@@ -42851,7 +43044,8 @@
         "height": 98,
         "file": "btn_ok.png",
         "by_goal_file": "templates/cropped/btn_ok.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "btn_cancel",
@@ -42876,7 +43070,8 @@
         "height": 90,
         "file": "btn_cancel.png",
         "by_goal_file": "templates/cropped/btn_cancel.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_retry",
@@ -42901,7 +43096,8 @@
         "height": 95,
         "file": "btn_retry.png",
         "by_goal_file": "templates/cropped/btn_retry.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "btn_shop",
@@ -42926,7 +43122,8 @@
         "height": 69,
         "file": "btn_shop.png",
         "by_goal_file": "templates/cropped/btn_shop.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "chk_dont_show_today",
@@ -42951,7 +43148,8 @@
         "height": 79,
         "file": "chk_dont_show_today.png",
         "by_goal_file": "templates/cropped/chk_dont_show_today.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "nav_home",
@@ -42976,7 +43174,8 @@
         "height": 158,
         "file": "nav_home.png",
         "by_goal_file": "templates/cropped/nav_home.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "perlu-ukur-ulang"
       },
       {
         "slug": "nav_friends",
@@ -43001,7 +43200,8 @@
         "height": 141,
         "file": "nav_friends.png",
         "by_goal_file": "templates/cropped/nav_friends.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "nav_my_team",
@@ -43026,7 +43226,8 @@
         "height": 141,
         "file": "nav_my_team.png",
         "by_goal_file": "templates/cropped/nav_my_team.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "nav_upgrade",
@@ -43051,7 +43252,8 @@
         "height": 141,
         "file": "nav_upgrade.png",
         "by_goal_file": "templates/cropped/nav_upgrade.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       },
       {
         "slug": "tab_sidekick",
@@ -43076,7 +43278,8 @@
         "height": 78,
         "file": "tab_sidekick.png",
         "by_goal_file": "templates/cropped/tab_sidekick.png",
-        "asset_available": true
+        "asset_available": true,
+        "quality": "belum-diukur-di-screenshot-nyata"
       }
     ],
     "sprite_atlases": [

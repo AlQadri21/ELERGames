@@ -24,7 +24,8 @@
       "height": 71,
       "file": "tab_rangers.png",
       "by_goal_file": "templates/cropped/tab_rangers.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "tab_gear",
@@ -49,7 +50,8 @@
       "height": 74,
       "file": "tab_gear.png",
       "by_goal_file": "templates/cropped/tab_gear.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_skip",
@@ -74,7 +76,8 @@
       "height": 97,
       "file": "btn_skip.png",
       "by_goal_file": "templates/cropped/btn_skip.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_once_more",
@@ -99,7 +102,8 @@
       "height": 90,
       "file": "btn_once_more.png",
       "by_goal_file": "templates/cropped/btn_once_more.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_go_to_team",
@@ -124,7 +128,8 @@
       "height": 88,
       "file": "btn_go_to_team.png",
       "by_goal_file": "templates/cropped/btn_go_to_team.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_history",
@@ -149,7 +154,8 @@
       "height": 78,
       "file": "btn_history.png",
       "by_goal_file": "templates/cropped/btn_history.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_cancel",
@@ -174,7 +180,8 @@
       "height": 90,
       "file": "btn_cancel.png",
       "by_goal_file": "templates/cropped/btn_cancel.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_ok",
@@ -199,7 +206,8 @@
       "height": 98,
       "file": "btn_ok.png",
       "by_goal_file": "templates/cropped/btn_ok.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     },
     {
       "slug": "btn_shop",
@@ -224,7 +232,8 @@
       "height": 69,
       "file": "btn_shop.png",
       "by_goal_file": "templates/cropped/btn_shop.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "perlu-ukur-ulang"
     }
   ],
   "sprite_atlases": [

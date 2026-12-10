@@ -24,7 +24,8 @@
       "height": 89,
       "file": "btn_battle.png",
       "by_goal_file": "templates/cropped/btn_battle.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_defenders",
@@ -49,7 +50,8 @@
       "height": 80,
       "file": "btn_defenders.png",
       "by_goal_file": "templates/cropped/btn_defenders.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "btn_record",
@@ -74,7 +76,8 @@
       "height": 81,
       "file": "btn_record.png",
       "by_goal_file": "templates/cropped/btn_record.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     },
     {
       "slug": "tab_friends",
@@ -99,7 +102,8 @@
       "height": 77,
       "file": "tab_friends.png",
       "by_goal_file": "templates/cropped/tab_friends.png",
-      "asset_available": true
+      "asset_available": true,
+      "quality": "belum-diukur-di-screenshot-nyata"
     }
   ],
   "sprite_atlases": [
