@@ -1,0 +1,787 @@
+{
+  "total_templates": 34,
+  "templates": [
+    {
+      "slug": "btn_accept",
+      "text": "ACCEPT",
+      "confidence": 0.848,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1602,
+        474,
+        1820,
+        550
+      ],
+      "center_2340": [
+        1711,
+        512
+      ],
+      "center_1920": [
+        1407,
+        512
+      ],
+      "width": 218,
+      "height": 76,
+      "file": "btn_accept.png"
+    },
+    {
+      "slug": "btn_accept_all",
+      "text": "ACCEPT ALL",
+      "confidence": 0.892,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1484,
+        884,
+        1814,
+        968
+      ],
+      "center_2340": [
+        1649,
+        926
+      ],
+      "center_1920": [
+        1352,
+        926
+      ],
+      "width": 330,
+      "height": 84,
+      "file": "btn_accept_all.png"
+    },
+    {
+      "slug": "btn_auto",
+      "text": "AUTO",
+      "confidence": 0.795,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        603,
+        927,
+        748,
+        1016
+      ],
+      "center_2340": [
+        675,
+        971
+      ],
+      "center_1920": [
+        486,
+        971
+      ],
+      "width": 145,
+      "height": 89,
+      "file": "btn_auto.png"
+    },
+    {
+      "slug": "btn_battle",
+      "text": "BATTLE",
+      "confidence": 0.853,
+      "source_video": "04_screen-20261210-071247",
+      "bbox_2340": [
+        1550,
+        876,
+        1824,
+        965
+      ],
+      "center_2340": [
+        1687,
+        920
+      ],
+      "center_1920": [
+        1386,
+        920
+      ],
+      "width": 274,
+      "height": 89,
+      "file": "btn_battle.png"
+    },
+    {
+      "slug": "btn_cancel",
+      "text": "CANCEL",
+      "confidence": 0.853,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        930,
+        768,
+        1187,
+        858
+      ],
+      "center_2340": [
+        1058,
+        813
+      ],
+      "center_1920": [
+        827,
+        813
+      ],
+      "width": 257,
+      "height": 90,
+      "file": "btn_cancel.png"
+    },
+    {
+      "slug": "btn_defenders",
+      "text": "DEFENDERS",
+      "confidence": 0.896,
+      "source_video": "04_screen-20261210-071247",
+      "bbox_2340": [
+        1443,
+        654,
+        1692,
+        734
+      ],
+      "center_2340": [
+        1567,
+        694
+      ],
+      "center_1920": [
+        1279,
+        694
+      ],
+      "width": 249,
+      "height": 80,
+      "file": "btn_defenders.png"
+    },
+    {
+      "slug": "btn_enter",
+      "text": "ENTER",
+      "confidence": 0.831,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        2070,
+        740,
+        2278,
+        819
+      ],
+      "center_2340": [
+        2174,
+        779
+      ],
+      "center_1920": [
+        1819,
+        779
+      ],
+      "width": 208,
+      "height": 79,
+      "file": "btn_enter.png"
+    },
+    {
+      "slug": "btn_free",
+      "text": "FREE",
+      "confidence": 0.795,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        536,
+        968,
+        669,
+        1030
+      ],
+      "center_2340": [
+        602,
+        999
+      ],
+      "center_1920": [
+        421,
+        999
+      ],
+      "width": 133,
+      "height": 62,
+      "file": "btn_free.png"
+    },
+    {
+      "slug": "btn_friend_battle",
+      "text": "FRIENDBATTLE",
+      "confidence": 0.875,
+      "source_video": "04_screen-20261210-071247",
+      "bbox_2340": [
+        1478,
+        763,
+        1896,
+        848
+      ],
+      "center_2340": [
+        1687,
+        805
+      ],
+      "center_1920": [
+        1386,
+        805
+      ],
+      "width": 418,
+      "height": 85,
+      "file": "btn_friend_battle.png"
+    },
+    {
+      "slug": "btn_get",
+      "text": "GET",
+      "confidence": 0.745,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1334,
+        578,
+        1516,
+        666
+      ],
+      "center_2340": [
+        1425,
+        622
+      ],
+      "center_1920": [
+        1153,
+        622
+      ],
+      "width": 182,
+      "height": 88,
+      "file": "btn_get.png"
+    },
+    {
+      "slug": "btn_go",
+      "text": "GO",
+      "confidence": 0.607,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1346,
+        754,
+        1505,
+        819
+      ],
+      "center_2340": [
+        1425,
+        786
+      ],
+      "center_1920": [
+        1153,
+        786
+      ],
+      "width": 159,
+      "height": 65,
+      "file": "btn_go.png"
+    },
+    {
+      "slug": "btn_go_to_team",
+      "text": "Go to Team",
+      "confidence": 0.821,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        1377,
+        838,
+        1706,
+        926
+      ],
+      "center_2340": [
+        1541,
+        882
+      ],
+      "center_1920": [
+        1256,
+        882
+      ],
+      "width": 329,
+      "height": 88,
+      "file": "btn_go_to_team.png"
+    },
+    {
+      "slug": "btn_history",
+      "text": "HISTORY",
+      "confidence": 0.871,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        1756,
+        984,
+        1955,
+        1062
+      ],
+      "center_2340": [
+        1855,
+        1023
+      ],
+      "center_1920": [
+        1535,
+        1023
+      ],
+      "width": 199,
+      "height": 78,
+      "file": "btn_history.png"
+    },
+    {
+      "slug": "btn_next",
+      "text": "NEXT",
+      "confidence": 0.797,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        1082,
+        896,
+        1328,
+        1002
+      ],
+      "center_2340": [
+        1205,
+        949
+      ],
+      "center_1920": [
+        957,
+        949
+      ],
+      "width": 246,
+      "height": 106,
+      "file": "btn_next.png"
+    },
+    {
+      "slug": "btn_ok",
+      "text": "OK",
+      "confidence": 0.647,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        764,
+        828,
+        964,
+        926
+      ],
+      "center_2340": [
+        864,
+        877
+      ],
+      "center_1920": [
+        654,
+        877
+      ],
+      "width": 200,
+      "height": 98,
+      "file": "btn_ok.png"
+    },
+    {
+      "slug": "btn_once_more",
+      "text": "ONCEMORE",
+      "confidence": 0.878,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        1053,
+        830,
+        1374,
+        920
+      ],
+      "center_2340": [
+        1213,
+        875
+      ],
+      "center_1920": [
+        964,
+        875
+      ],
+      "width": 321,
+      "height": 90,
+      "file": "btn_once_more.png"
+    },
+    {
+      "slug": "btn_record",
+      "text": "RECORD",
+      "confidence": 0.851,
+      "source_video": "04_screen-20261210-071247",
+      "bbox_2340": [
+        1586,
+        516,
+        1788,
+        597
+      ],
+      "center_2340": [
+        1687,
+        556
+      ],
+      "center_1920": [
+        1386,
+        556
+      ],
+      "width": 202,
+      "height": 81,
+      "file": "btn_record.png"
+    },
+    {
+      "slug": "btn_retry",
+      "text": "RETRY",
+      "confidence": 0.831,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        781,
+        870,
+        1026,
+        965
+      ],
+      "center_2340": [
+        903,
+        917
+      ],
+      "center_1920": [
+        689,
+        917
+      ],
+      "width": 245,
+      "height": 95,
+      "file": "btn_retry.png"
+    },
+    {
+      "slug": "btn_shop",
+      "text": "SHOP",
+      "confidence": 0.799,
+      "source_video": "06_screen-20261210-071903",
+      "bbox_2340": [
+        1834,
+        23,
+        1967,
+        92
+      ],
+      "center_2340": [
+        1900,
+        57
+      ],
+      "center_1920": [
+        1575,
+        57
+      ],
+      "width": 133,
+      "height": 69,
+      "file": "btn_shop.png"
+    },
+    {
+      "slug": "btn_skip",
+      "text": "Skip >",
+      "confidence": 0.774,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        2038,
+        939,
+        2235,
+        1036
+      ],
+      "center_2340": [
+        2136,
+        987
+      ],
+      "center_1920": [
+        1785,
+        987
+      ],
+      "width": 197,
+      "height": 97,
+      "file": "btn_skip.png"
+    },
+    {
+      "slug": "btn_start",
+      "text": "START",
+      "confidence": 0.825,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        1598,
+        898,
+        1906,
+        1006
+      ],
+      "center_2340": [
+        1752,
+        952
+      ],
+      "center_1920": [
+        1444,
+        952
+      ],
+      "width": 308,
+      "height": 108,
+      "file": "btn_start.png"
+    },
+    {
+      "slug": "btn_swap_shop",
+      "text": "SWAPSHOP",
+      "confidence": 0.874,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        639,
+        816,
+        902,
+        891
+      ],
+      "center_2340": [
+        770,
+        853
+      ],
+      "center_1920": [
+        571,
+        853
+      ],
+      "width": 263,
+      "height": 75,
+      "file": "btn_swap_shop.png"
+    },
+    {
+      "slug": "btn_x2",
+      "text": "x2",
+      "confidence": 0.556,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        758,
+        929,
+        877,
+        1018
+      ],
+      "center_2340": [
+        817,
+        973
+      ],
+      "center_1920": [
+        612,
+        973
+      ],
+      "width": 119,
+      "height": 89,
+      "file": "btn_x2.png"
+    },
+    {
+      "slug": "chk_dont_show_today",
+      "text": "Don't show today.",
+      "confidence": 0.923,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        449,
+        954,
+        966,
+        1033
+      ],
+      "center_2340": [
+        707,
+        993
+      ],
+      "center_1920": [
+        515,
+        993
+      ],
+      "width": 517,
+      "height": 79,
+      "file": "chk_dont_show_today.png"
+    },
+    {
+      "slug": "nav_friends",
+      "text": "FRIENDS",
+      "confidence": 0.869,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1318,
+        893,
+        1476,
+        1034
+      ],
+      "center_2340": [
+        1397,
+        963
+      ],
+      "center_1920": [
+        1128,
+        963
+      ],
+      "width": 158,
+      "height": 141,
+      "file": "nav_friends.png"
+    },
+    {
+      "slug": "nav_giftbox",
+      "text": "GIFTBOX",
+      "confidence": 0.854,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1694,
+        894,
+        1870,
+        1040
+      ],
+      "center_2340": [
+        1782,
+        967
+      ],
+      "center_1920": [
+        1470,
+        967
+      ],
+      "width": 176,
+      "height": 146,
+      "file": "nav_giftbox.png"
+    },
+    {
+      "slug": "nav_home",
+      "text": "HOME",
+      "confidence": 0.794,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        2097,
+        142,
+        2257,
+        300
+      ],
+      "center_2340": [
+        2177,
+        221
+      ],
+      "center_1920": [
+        1821,
+        221
+      ],
+      "width": 160,
+      "height": 158,
+      "file": "nav_home.png"
+    },
+    {
+      "slug": "nav_mission",
+      "text": "MISSION",
+      "confidence": 0.865,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        1506,
+        893,
+        1668,
+        1034
+      ],
+      "center_2340": [
+        1587,
+        963
+      ],
+      "center_1920": [
+        1297,
+        963
+      ],
+      "width": 162,
+      "height": 141,
+      "file": "nav_mission.png"
+    },
+    {
+      "slug": "nav_my_team",
+      "text": "MYTEAM",
+      "confidence": 0.854,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        542,
+        893,
+        712,
+        1034
+      ],
+      "center_2340": [
+        627,
+        963
+      ],
+      "center_1920": [
+        444,
+        963
+      ],
+      "width": 170,
+      "height": 141,
+      "file": "nav_my_team.png"
+    },
+    {
+      "slug": "nav_upgrade",
+      "text": "UPGRADE",
+      "confidence": 0.869,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        734,
+        893,
+        902,
+        1034
+      ],
+      "center_2340": [
+        818,
+        963
+      ],
+      "center_1920": [
+        613,
+        963
+      ],
+      "width": 168,
+      "height": 141,
+      "file": "nav_upgrade.png"
+    },
+    {
+      "slug": "tab_friends",
+      "text": "FRIENDS",
+      "confidence": 0.871,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        655,
+        176,
+        898,
+        253
+      ],
+      "center_2340": [
+        776,
+        214
+      ],
+      "center_1920": [
+        576,
+        214
+      ],
+      "width": 243,
+      "height": 77,
+      "file": "tab_friends.png"
+    },
+    {
+      "slug": "tab_gear",
+      "text": "GEAR",
+      "confidence": 0.793,
+      "source_video": "06_screen-20261210-071903",
+      "bbox_2340": [
+        1778,
+        132,
+        1942,
+        206
+      ],
+      "center_2340": [
+        1860,
+        169
+      ],
+      "center_1920": [
+        1540,
+        169
+      ],
+      "width": 164,
+      "height": 74,
+      "file": "tab_gear.png"
+    },
+    {
+      "slug": "tab_rangers",
+      "text": "RANGERS",
+      "confidence": 0.867,
+      "source_video": "06_screen-20261210-071903",
+      "bbox_2340": [
+        1530,
+        134,
+        1748,
+        205
+      ],
+      "center_2340": [
+        1639,
+        169
+      ],
+      "center_1920": [
+        1343,
+        169
+      ],
+      "width": 218,
+      "height": 71,
+      "file": "tab_rangers.png"
+    },
+    {
+      "slug": "tab_sidekick",
+      "text": "SIDEKICK",
+      "confidence": 0.877,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        1227,
+        174,
+        1486,
+        252
+      ],
+      "center_2340": [
+        1356,
+        213
+      ],
+      "center_1920": [
+        1092,
+        213
+      ],
+      "width": 259,
+      "height": 78,
+      "file": "tab_sidekick.png"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>ml_popup_mission_title_en.png</key>
+            <dict>
+                <key>aliases</key>
+                <array/>
+                <key>spriteOffset</key>
+                <string>{0,0}</string>
+                <key>spriteSize</key>
+                <string>{174,40}</string>
+                <key>spriteSourceSize</key>
+                <string>{174,40}</string>
+                <key>textureRect</key>
+                <string>{{5,5},{174,40}}</string>
+                <key>textureRotated</key>
+                <false/>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>pixelFormat</key>
+            <string>RGBA8888</string>
+            <key>premultiplyAlpha</key>
+            <false/>
+            <key>realTextureFileName</key>
+            <string>ml_event_mission_ver2_en.png</string>
+            <key>size</key>
+            <string>{184,50}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:46c8278f45fb636ce398dc0c46caa77a:d35bdbf9952e1d39ad23082999cd2a76:934db54ce2dde0ab3fedc7f2025b2f88$</string>
+            <key>textureFileName</key>
+            <string>ml_event_mission_ver2_en.png</string>
+        </dict>
+    </dict>
+</plist>

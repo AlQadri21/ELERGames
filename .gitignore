@@ -1,0 +1,30 @@
+# Raw screen-recording videos (~7.26 GB total; exceeds GitHub 100 MB file limit)
+*.mp4
+*.mkv
+*.mov
+*.avi
+
+# Heavy raw full-screen lossless PNG dumps (~1.98 GB; preserved locally on disk).
+# Note: All 266 visual before/after cards (*_compare.jpg), all 7 workflow.json + WORKFLOW.md,
+# all 34 lossless cropped_templates/*.png, and all 977 lossless RGBA game_resources/ ARE tracked!
+extracted/*/keyframes/*.png
+extracted/*/before_after/*_before.png
+extracted/*/before_after/*_after.png
+by_goal/*/keyframes/*.png
+by_goal/*/before_after/*_before.png
+by_goal/*/before_after/*_after.png
+
+# Python & OS caches / temp artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+__tmp_*
+.DS_Store
+Thumbs.db
+
+# Never commit LINE Rangers credential/session files
+_LINE_COCOS_PREF_KEY.xml
+trident.preferences.xml
+Cocos2dxPrefsFile.xml
+*.bak
+account/
