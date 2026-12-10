@@ -1,0 +1,333 @@
+{
+  "goal": "04_advent_stage",
+  "cropped_templates": [
+    {
+      "slug": "btn_enter",
+      "text": "ENTER",
+      "confidence": 0.831,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        2070,
+        740,
+        2278,
+        819
+      ],
+      "center_2340": [
+        2174,
+        779
+      ],
+      "center_1920": [
+        1819,
+        779
+      ],
+      "width": 208,
+      "height": 79,
+      "file": "btn_enter.png",
+      "by_goal_file": "templates/cropped/btn_enter.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_start",
+      "text": "START",
+      "confidence": 0.825,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        1598,
+        898,
+        1906,
+        1006
+      ],
+      "center_2340": [
+        1752,
+        952
+      ],
+      "center_1920": [
+        1444,
+        952
+      ],
+      "width": 308,
+      "height": 108,
+      "file": "btn_start.png",
+      "by_goal_file": "templates/cropped/btn_start.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_next",
+      "text": "NEXT",
+      "confidence": 0.797,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        1082,
+        896,
+        1328,
+        1002
+      ],
+      "center_2340": [
+        1205,
+        949
+      ],
+      "center_1920": [
+        957,
+        949
+      ],
+      "width": 246,
+      "height": 106,
+      "file": "btn_next.png",
+      "by_goal_file": "templates/cropped/btn_next.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_free",
+      "text": "FREE",
+      "confidence": 0.795,
+      "source_video": "02_screen-20261210-070442",
+      "bbox_2340": [
+        536,
+        968,
+        669,
+        1030
+      ],
+      "center_2340": [
+        602,
+        999
+      ],
+      "center_1920": [
+        421,
+        999
+      ],
+      "width": 133,
+      "height": 62,
+      "file": "btn_free.png",
+      "by_goal_file": "templates/cropped/btn_free.png",
+      "asset_available": true
+    }
+  ],
+  "sprite_atlases": [
+    {
+      "atlas": "advent_entry/advent_entry",
+      "slug": "advent_entry__advent_entry",
+      "by_goal_dir": "templates/sprites/advent_entry__advent_entry",
+      "sprite_count": 36,
+      "sprites": [
+        "advent_ability_btn_bg.png",
+        "advent_ability_icon_frame.png",
+        "advent_ability_icon_frame_mask.png",
+        "advent_entry_bg.png",
+        "advent_entry_column.png",
+        "advent_entry_event_bg.png",
+        "advent_entry_friend_info_bg.png",
+        "advent_entry_friend_off_bg.png",
+        "advent_entry_friend_on_bg.png",
+        "advent_entry_friend_pvp1st_off_bg.png",
+        "advent_entry_friend_pvp1st_on_bg.png",
+        "advent_entry_friend_tab_bg.png",
+        "advent_entry_friend_tab_bg01.png",
+        "advent_entry_friend_tab_on.png",
+        "advent_entry_friend_tab_on01.png",
+        "advent_entry_popup_ability_bg.png",
+        "advent_entry_popup_h_scroll.png",
+        "advent_entry_sorting_list_off.png",
+        "advent_entry_sorting_list_on.png",
+        "advent_entry_sorting_tab.png",
+        "advent_entry_sorting_tab_arrow.png",
+        "advent_entry_tab_off_bg.png",
+        "advent_entry_tab_on_bg.png",
+        "advent_entry_team_ability_bg.png",
+        "advent_entry_team_list_bg.png",
+        "advent_gimmick_img_ink.png",
+        "advent_gimmick_img_poisongas.png",
+        "advent_gimmick_img_reaper.png",
+        "advent_gimmick_img_sirensong.png",
+        "advent_gimmick_img_sleep.png",
+        "advent_gimmick_light_ink.png",
+        "advent_gimmick_light_poisongas.png",
+        "advent_gimmick_light_reaper.png",
+        "advent_gimmick_light_sirensong.png",
+        "advent_gimmick_light_sleep.png",
+        "advent_tutorial_ability_bg.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "advent_select/advent",
+      "slug": "advent_select__advent",
+      "by_goal_dir": "templates/sprites/advent_select__advent",
+      "sprite_count": 26,
+      "sprites": [
+        "advent_leonard_point_bg.png",
+        "advent_main_bg.png",
+        "advent_main_bg_grass01.png",
+        "advent_main_bg_grass02.png",
+        "advent_main_bg_light.png",
+        "advent_main_bg_sight.png",
+        "advent_main_event_bg.png",
+        "advent_main_gra.png",
+        "advent_main_temple.png",
+        "advent_popup_level_bg.png",
+        "advent_popup_level_btn_bg.png",
+        "advent_popup_level_easy.png",
+        "advent_popup_level_hard.png",
+        "advent_popup_level_normal.png",
+        "advent_popup_level_very_easy.png",
+        "advent_popup_level_very_hard.png",
+        "advent_popup_none_img.png",
+        "advent_schedule_icon.png",
+        "battle_tip_arrow.png",
+        "com_icon_leonard_point_dim3.png",
+        "entry_btn.png",
+        "entry_btn_check.png",
+        "entry_detail_default01.png",
+        "entry_detail_frame.png",
+        "ga_bg_info.png",
+        "pvp_01main_dot.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "advent_select/ml_advent_en",
+      "slug": "advent_select__ml_advent_en",
+      "by_goal_dir": "templates/sprites/advent_select__ml_advent_en",
+      "sprite_count": 39,
+      "sprites": [
+        "advent_main_gra.png",
+        "ml_advent_btn_enter_en.png",
+        "ml_advent_main_event_en.png",
+        "ml_advent_main_info_en.png",
+        "ml_advent_main_temple_title_aa001_en.png",
+        "ml_advent_main_temple_title_aa002_en.png",
+        "ml_advent_main_temple_title_aa003_en.png",
+        "ml_advent_main_temple_title_aa004_en.png",
+        "ml_advent_main_temple_title_aa005_en.png",
+        "ml_advent_main_temple_title_aa006_en.png",
+        "ml_advent_main_temple_title_aa007_en.png",
+        "ml_advent_main_temple_title_aa008_en.png",
+        "ml_advent_main_temple_title_aa009_en.png",
+        "ml_advent_main_temple_title_aa010_en.png",
+        "ml_advent_main_temple_title_aa011_en.png",
+        "ml_advent_main_temple_title_aa012_en.png",
+        "ml_advent_main_temple_title_aa013_en.png",
+        "ml_advent_main_temple_title_aa014_en.png",
+        "ml_advent_main_temple_title_aa015_en.png",
+        "ml_advent_main_temple_title_aa016_en.png",
+        "ml_advent_main_temple_title_aa017_en.png",
+        "ml_advent_main_temple_title_aa018_en.png",
+        "ml_advent_main_temple_title_aa019_en.png",
+        "ml_advent_main_temple_title_aa020_en.png",
+        "ml_advent_main_temple_title_aa021_en.png",
+        "ml_advent_main_temple_title_aa022_en.png",
+        "ml_advent_main_temple_title_aa023_en.png",
+        "ml_advent_main_temple_title_aa024_en.png",
+        "ml_advent_main_temple_title_aa025_en.png",
+        "ml_advent_main_temple_title_aa026_en.png",
+        "ml_advent_main_temple_title_aa027_en.png",
+        "ml_advent_main_temple_title_aa028_en.png",
+        "ml_advent_main_title_en.png",
+        "ml_advent_popup_level_easy_en.png",
+        "ml_advent_popup_level_hard_en.png",
+        "ml_advent_popup_level_normal_en.png",
+        "ml_advent_popup_level_very_easy_en.png",
+        "ml_advent_popup_level_very_hard_en.png",
+        "ml_advent_popup_schedule_en.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/battle/battle_clear",
+      "slug": "hd__battle__battle_clear",
+      "by_goal_dir": "templates/sprites/hd__battle__battle_clear",
+      "sprite_count": 16,
+      "sprites": [
+        "battle_boost_icon.png",
+        "battle_boost_light.png",
+        "battle_clear_bg.png",
+        "battle_clear_bg_bottom.png",
+        "battle_clear_bg_shadow.png",
+        "battle_clear_bg_top_gra.png",
+        "battle_clear_carpet.png",
+        "battle_clear_popup_bg_column.png",
+        "battle_clear_popup_coin.png",
+        "battle_img_cooltime.png",
+        "battle_img_cooltime_bg.png",
+        "fx_progress-bar_glow.png",
+        "particle_1.png",
+        "particle_2.png",
+        "particle_3.png",
+        "particle_4.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/battle/battle_clearbonus",
+      "slug": "hd__battle__battle_clearbonus",
+      "by_goal_dir": "templates/sprites/hd__battle__battle_clearbonus",
+      "sprite_count": 10,
+      "sprites": [
+        "battle_clearpopup_slot_event_bg.png",
+        "battle_clearpopup_slot_key.png",
+        "battle_clearpopup_slot_light00.png",
+        "battle_clearpopup_slot_light01.png",
+        "battle_clearpopup_slot_shadow.png",
+        "battle_clearpopup_slot_type_shadow.png",
+        "fx_roulette_a_shadow.png",
+        "ro_rangers.png",
+        "shop_coin_img03.png",
+        "shop_coin_img06.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/battle/battle_fail",
+      "slug": "hd__battle__battle_fail",
+      "by_goal_dir": "templates/sprites/hd__battle__battle_fail",
+      "sprite_count": 11,
+      "sprites": [
+        "battle_clear_bg_shadow.png",
+        "battle_clear_bg_top_gra.png",
+        "battle_clear_popup_bg_column.png",
+        "battle_img_cooltime.png",
+        "battle_img_cooltime_bg.png",
+        "battle_lose_bg.png",
+        "battle_lose_bg_bottom.png",
+        "battle_lose_flag.png",
+        "battle_tip_arrow.png",
+        "battle_tip_btn.png",
+        "particle_4.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/battle/battle_result_ml",
+      "slug": "hd__battle__battle_result_ml",
+      "by_goal_dir": "templates/sprites/hd__battle__battle_result_ml",
+      "sprite_count": 20,
+      "sprites": [
+        "ml_battle_clear_exp_de.png",
+        "ml_battle_clear_exp_en.png",
+        "ml_battle_clear_exp_ja.png",
+        "ml_battle_clear_exp_th.png",
+        "ml_battle_clear_exp_tw.png",
+        "ml_battle_clear_flag_de.png",
+        "ml_battle_clear_flag_en.png",
+        "ml_battle_clear_flag_ja.png",
+        "ml_battle_clear_flag_th.png",
+        "ml_battle_clear_flag_tw.png",
+        "ml_battle_lose_failed_de.png",
+        "ml_battle_lose_failed_en.png",
+        "ml_battle_lose_failed_ja.png",
+        "ml_battle_lose_failed_th.png",
+        "ml_battle_lose_failed_tw.png",
+        "ml_battle_lose_flag_de.png",
+        "ml_battle_lose_flag_en.png",
+        "ml_battle_lose_flag_ja.png",
+        "ml_battle_lose_flag_th.png",
+        "ml_battle_lose_flag_tw.png"
+      ],
+      "asset_available": true
+    }
+  ],
+  "standalone_sprites": [],
+  "counts": {
+    "cropped_templates": 4,
+    "sprites": 158
+  }
+}

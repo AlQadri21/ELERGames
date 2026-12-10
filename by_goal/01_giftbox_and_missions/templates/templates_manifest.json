@@ -1,0 +1,236 @@
+{
+  "goal": "01_giftbox_and_missions",
+  "cropped_templates": [
+    {
+      "slug": "btn_accept",
+      "text": "ACCEPT",
+      "confidence": 0.848,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1602,
+        474,
+        1820,
+        550
+      ],
+      "center_2340": [
+        1711,
+        512
+      ],
+      "center_1920": [
+        1407,
+        512
+      ],
+      "width": 218,
+      "height": 76,
+      "file": "btn_accept.png",
+      "by_goal_file": "templates/cropped/btn_accept.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_accept_all",
+      "text": "ACCEPT ALL",
+      "confidence": 0.892,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1484,
+        884,
+        1814,
+        968
+      ],
+      "center_2340": [
+        1649,
+        926
+      ],
+      "center_1920": [
+        1352,
+        926
+      ],
+      "width": 330,
+      "height": 84,
+      "file": "btn_accept_all.png",
+      "by_goal_file": "templates/cropped/btn_accept_all.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_get",
+      "text": "GET",
+      "confidence": 0.745,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1334,
+        578,
+        1516,
+        666
+      ],
+      "center_2340": [
+        1425,
+        622
+      ],
+      "center_1920": [
+        1153,
+        622
+      ],
+      "width": 182,
+      "height": 88,
+      "file": "btn_get.png",
+      "by_goal_file": "templates/cropped/btn_get.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_go",
+      "text": "GO",
+      "confidence": 0.607,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1346,
+        754,
+        1505,
+        819
+      ],
+      "center_2340": [
+        1425,
+        786
+      ],
+      "center_1920": [
+        1153,
+        786
+      ],
+      "width": 159,
+      "height": 65,
+      "file": "btn_go.png",
+      "by_goal_file": "templates/cropped/btn_go.png",
+      "asset_available": true
+    },
+    {
+      "slug": "nav_giftbox",
+      "text": "GIFTBOX",
+      "confidence": 0.854,
+      "source_video": "01_screen-20261210-070210",
+      "bbox_2340": [
+        1694,
+        894,
+        1870,
+        1040
+      ],
+      "center_2340": [
+        1782,
+        967
+      ],
+      "center_1920": [
+        1470,
+        967
+      ],
+      "width": 176,
+      "height": 146,
+      "file": "nav_giftbox.png",
+      "by_goal_file": "templates/cropped/nav_giftbox.png",
+      "asset_available": true
+    },
+    {
+      "slug": "nav_mission",
+      "text": "MISSION",
+      "confidence": 0.865,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        1506,
+        893,
+        1668,
+        1034
+      ],
+      "center_2340": [
+        1587,
+        963
+      ],
+      "center_1920": [
+        1297,
+        963
+      ],
+      "width": 162,
+      "height": 141,
+      "file": "nav_mission.png",
+      "by_goal_file": "templates/cropped/nav_mission.png",
+      "asset_available": true
+    }
+  ],
+  "sprite_atlases": [
+    {
+      "atlas": "rewardbox/rewardbox",
+      "slug": "rewardbox__rewardbox",
+      "by_goal_dir": "templates/sprites/rewardbox__rewardbox",
+      "sprite_count": 27,
+      "sprites": [
+        "guild_list_list_bg.png",
+        "guild_raid_reward_bg01.png",
+        "guild_raid_reward_bg02.png",
+        "guild_raid_reward_bg03.png",
+        "guild_raid_reward_cha.png",
+        "guild_raid_reward_contribution_bg.png",
+        "guild_raid_reward_contribution_bg01.png",
+        "guild_raid_reward_item_first_line.png",
+        "guild_raid_reward_item_last_line.png",
+        "guild_raid_reward_item_num_00.png",
+        "guild_raid_reward_item_num_01.png",
+        "guild_raid_reward_item_num_02.png",
+        "guild_raid_reward_item_num_03.png",
+        "guild_raid_reward_item_num_04.png",
+        "guild_raid_reward_item_num_05.png",
+        "guild_raid_reward_item_num_06.png",
+        "guild_raid_reward_item_num_07.png",
+        "guild_raid_reward_item_num_08.png",
+        "guild_raid_reward_item_num_09.png",
+        "guild_raid_reward_item_num_swungdash.png",
+        "guild_raid_reward_item_top_line.png",
+        "guild_raid_reward_item_x.png",
+        "guild_raid_reward_list_bg.png",
+        "guild_raid_reward_list_bg01.png",
+        "guild_raid_rewardinfo_bg.png",
+        "guild_raid_rewardinfo_trophy.png",
+        "unit_detail_info_btn.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "rewardbox/ml_rewardbox_en",
+      "slug": "rewardbox__ml_rewardbox_en",
+      "by_goal_dir": "templates/sprites/rewardbox__ml_rewardbox_en",
+      "sprite_count": 8,
+      "sprites": [
+        "ml_guild_raid_guild_exp_en.png",
+        "ml_guild_raid_reward_item_first_en.png",
+        "ml_guild_raid_reward_item_last_en.png",
+        "ml_guild_raid_reward_item_top_en.png",
+        "ml_guild_raid_reward_title_en.png",
+        "ml_guild_raid_rewardinfo_en.png",
+        "ml_guild_raid_title_reward_box_en.png",
+        "ml_intro_myhome_event_en.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "event_mission_ver2/event_mission_ver2",
+      "slug": "event_mission_ver2__event_mission_ver2",
+      "by_goal_dir": "templates/sprites/event_mission_ver2__event_mission_ver2",
+      "sprite_count": 2,
+      "sprites": [
+        "popup_mission_btn_none.png",
+        "popup_mission_timer.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "event_mission_ver2/ml_event_mission_ver2_en",
+      "slug": "event_mission_ver2__ml_event_mission_ver2_en",
+      "by_goal_dir": "templates/sprites/event_mission_ver2__ml_event_mission_ver2_en",
+      "sprite_count": 1,
+      "sprites": [
+        "ml_popup_mission_title_en.png"
+      ],
+      "asset_available": true
+    }
+  ],
+  "standalone_sprites": [],
+  "counts": {
+    "cropped_templates": 6,
+    "sprites": 38
+  }
+}

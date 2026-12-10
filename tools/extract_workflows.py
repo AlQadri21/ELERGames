@@ -454,6 +454,12 @@ class PaddleOcrAnalyzer:
     def __init__(self) -> None:
         from rapidocr_onnxruntime import RapidOCR
         self.engine = RapidOCR()
+        # rapidocr-onnxruntime renamed text_detector/text_recognizer to
+        # text_det/text_rec; support both so the pipeline runs on either.
+        if not hasattr(self.engine, "text_detector") and hasattr(self.engine, "text_det"):
+            self.engine.text_detector = self.engine.text_det
+        if not hasattr(self.engine, "text_recognizer") and hasattr(self.engine, "text_rec"):
+            self.engine.text_recognizer = self.engine.text_rec
 
     def analyze_frame(
         self,

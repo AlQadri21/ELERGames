@@ -1,0 +1,177 @@
+{
+  "goal_count": 9,
+  "total_states": 273,
+  "total_transitions": 266,
+  "goals": [
+    {
+      "slug": "00_common_lobby_and_popups",
+      "title": "Common — Lobby, Popups & Battle HUD Umum",
+      "description": "Lobby/Home Screen, Quick Menu, popup login/attendance/notice, loading, dan HUD battle umum (AUTO/x2) yang dipakai semua fitur.",
+      "folder": "by_goal/00_common_lobby_and_popups",
+      "flow_md": "by_goal/00_common_lobby_and_popups/FLOW.md",
+      "goal_workflow_json": "by_goal/00_common_lobby_and_popups/goal_workflow.json",
+      "source_videos": [
+        "01_screen-20261210-070210",
+        "02_screen-20261210-070442",
+        "03_screen-20261210-070939",
+        "04_screen-20261210-071247",
+        "05_screen-20261210-071531",
+        "06_screen-20261210-071903"
+      ],
+      "counts": {
+        "states": 76,
+        "primary_states": 69,
+        "transitions": 55,
+        "cropped_templates": 12,
+        "sprites": 488
+      }
+    },
+    {
+      "slug": "01_giftbox_and_missions",
+      "title": "Gift Box & Missions",
+      "description": "Gift Box (Accept All, unclaimed-gift alert) dan Daily/Event/Comeback Mission beserta popup Received Rewards dari klaimnya.",
+      "folder": "by_goal/01_giftbox_and_missions",
+      "flow_md": "by_goal/01_giftbox_and_missions/FLOW.md",
+      "goal_workflow_json": "by_goal/01_giftbox_and_missions/goal_workflow.json",
+      "source_videos": [
+        "01_screen-20261210-070210"
+      ],
+      "counts": {
+        "states": 19,
+        "primary_states": 19,
+        "transitions": 23,
+        "cropped_templates": 6,
+        "sprites": 38
+      }
+    },
+    {
+      "slug": "02_main_stage",
+      "title": "Main Stage",
+      "description": "Main Stage Map -> Story/Tutorial -> Team & Item Setup -> Select Friend Support -> Battle -> Clear/Roulette.",
+      "folder": "by_goal/02_main_stage",
+      "flow_md": "by_goal/02_main_stage/FLOW.md",
+      "goal_workflow_json": "by_goal/02_main_stage/goal_workflow.json",
+      "source_videos": [
+        "02_screen-20261210-070442"
+      ],
+      "counts": {
+        "states": 21,
+        "primary_states": 21,
+        "transitions": 22,
+        "cropped_templates": 4,
+        "sprites": 137
+      }
+    },
+    {
+      "slug": "03_special_stage",
+      "title": "Special Stage",
+      "description": "Special Stage Tutorial/Map -> Entry -> Team/Support -> Battle -> Clear.",
+      "folder": "by_goal/03_special_stage",
+      "flow_md": "by_goal/03_special_stage/FLOW.md",
+      "goal_workflow_json": "by_goal/03_special_stage/goal_workflow.json",
+      "source_videos": [
+        "01_screen-20261210-070210",
+        "02_screen-20261210-070442"
+      ],
+      "counts": {
+        "states": 7,
+        "primary_states": 7,
+        "transitions": 8,
+        "cropped_templates": 3,
+        "sprites": 86
+      }
+    },
+    {
+      "slug": "04_advent_stage",
+      "title": "Advent Stage",
+      "description": "Advent Stage Tutorial/Difficulty -> Map -> Stage Info & Entry -> Select Friend Support -> Battle -> Clear/Roulette.",
+      "folder": "by_goal/04_advent_stage",
+      "flow_md": "by_goal/04_advent_stage/FLOW.md",
+      "goal_workflow_json": "by_goal/04_advent_stage/goal_workflow.json",
+      "source_videos": [
+        "05_screen-20261210-071531"
+      ],
+      "counts": {
+        "states": 25,
+        "primary_states": 25,
+        "transitions": 25,
+        "cropped_templates": 4,
+        "sprites": 158
+      }
+    },
+    {
+      "slug": "05_guild_raid",
+      "title": "Guild & Guild Raid",
+      "description": "Guild Lobby -> Guardian Intro -> Reward & Team Select -> Raid Battle -> Time Over / RAID COMPLETE / Level Up chest.",
+      "folder": "by_goal/05_guild_raid",
+      "flow_md": "by_goal/05_guild_raid/FLOW.md",
+      "goal_workflow_json": "by_goal/05_guild_raid/goal_workflow.json",
+      "source_videos": [
+        "03_screen-20261210-070939"
+      ],
+      "counts": {
+        "states": 37,
+        "primary_states": 37,
+        "transitions": 39,
+        "cropped_templates": 4,
+        "sprites": 96
+      }
+    },
+    {
+      "slug": "06_pvp_arena",
+      "title": "PVP Arena",
+      "description": "PVP League Rank/Intro -> Ranker Info -> Battle -> Result (WIN).",
+      "folder": "by_goal/06_pvp_arena",
+      "flow_md": "by_goal/06_pvp_arena/FLOW.md",
+      "goal_workflow_json": "by_goal/06_pvp_arena/goal_workflow.json",
+      "source_videos": [
+        "04_screen-20261210-071247"
+      ],
+      "counts": {
+        "states": 17,
+        "primary_states": 13,
+        "transitions": 19,
+        "cropped_templates": 4,
+        "sprites": 37
+      }
+    },
+    {
+      "slug": "07_friend_battle",
+      "title": "Friend Battle",
+      "description": "Friend Battle Opponent List -> Team & Item Setup -> Guardian Setup -> No Trophy Confirm -> Battle -> Result (WIN).",
+      "folder": "by_goal/07_friend_battle",
+      "flow_md": "by_goal/07_friend_battle/FLOW.md",
+      "goal_workflow_json": "by_goal/07_friend_battle/goal_workflow.json",
+      "source_videos": [
+        "04_screen-20261210-071247"
+      ],
+      "counts": {
+        "states": 10,
+        "primary_states": 10,
+        "transitions": 11,
+        "cropped_templates": 3,
+        "sprites": 34
+      }
+    },
+    {
+      "slug": "08_gacha",
+      "title": "Gacha",
+      "description": "Gabungan Video 06 + 07: Gacha Menu Rangers/Gear/Normal -> Confirm (Play Gacha?) -> Summon Animation (Skip) -> Result.",
+      "folder": "by_goal/08_gacha",
+      "flow_md": "by_goal/08_gacha/FLOW.md",
+      "goal_workflow_json": "by_goal/08_gacha/goal_workflow.json",
+      "source_videos": [
+        "01_screen-20261210-070210",
+        "06_screen-20261210-071903",
+        "07_screen-20261210-072044"
+      ],
+      "counts": {
+        "states": 72,
+        "primary_states": 72,
+        "transitions": 71,
+        "cropped_templates": 9,
+        "sprites": 50
+      }
+    }
+  ]
+}

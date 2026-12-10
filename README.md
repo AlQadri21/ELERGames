@@ -11,7 +11,8 @@ Repositori ini disiapkan agar **AI coding agent berikutnya** (Claude Code, Codex
 - **[`ALUR_KERJA_7_VIDEO.md`](./ALUR_KERJA_7_VIDEO.md)** — Katalog master alur kerja langkah demi langkah untuk seluruh 7 video (`273` state UI bersih & `266` transisi `SEBELUM -> SESUDAH`), lengkap dengan tabel geometri layar (`2340x1080` -> active Cocos2d-x `2:1` canvas `2160x1080` di `x=128..2287` -> konversi `1920x1080`).
 - **[`PADDLEOCR_DAN_RANGER_KIWI_GUIDE.md`](./PADDLEOCR_DAN_RANGER_KIWI_GUIDE.md)** — Panduan teknis krusial penggunaan **PaddleOCR** (termasuk breaking change `PP-OCRv5` `inference.json`, tuning `use_cls=False` & `det_db_unclip_ratio=1.8`, serta integrasi native Android `arm64-v8a` via RapidOCR ONNX/NCNN) dan strategi *alpha-masked template matching* memakai sprite resmi.
 - **[`manifest.json`](./manifest.json)** — Dataset JSON terstruktur berisi seluruh metadata 7 video, 273 state, seluruh hasil pembacaan bounding-box PaddleOCR `1440px` (`ocr_full_res: true`), deteksi `has_loading_spinner` (`192x192`), tombol terlihat, serta 266 transisi.
-- **[`INDEX_VIEWER.html`](./INDEX_VIEWER.html)** — Dashboard visual interaktif offline (teruji E2E di Headless Chrome).
+- **[`INDEX_VIEWER.html`](./INDEX_VIEWER.html)** — Dashboard visual interaktif offline dengan mode filter **Per Video Asli** dan **Per Tujuan Fitur (by_goal)**.
+- **[`by_goal/`](./by_goal/)** + **[`ALUR_PER_TUJUAN_BY_GOAL.md`](./ALUR_PER_TUJUAN_BY_GOAL.md)** — Pengelompokan ulang per tujuan fitur (Opsi A, `extracted/01..07` tetap utuh): 9 folder `00_common_lobby_and_popups` s/d `08_gacha`, masing-masing berisi `FLOW.md`, `goal_workflow.json`, `keyframes/`, `before_after/`, dan `templates/` (`cropped/` + `sprites/` + `templates_manifest.json`), plus `by_goal/goals_manifest.json`. Pemetaan layar kontekstual bersifat *sequence-aware*; PNG layar penuh yang di-ignore git dicatat sebagai `asset_available: false` bila belum ada di disk.
 - **[`cropped_templates/`](./cropped_templates/)** — **34 file PNG lossless** tombol, checkbox, tab, dan ikon navigasi (`btn_accept_all.png`, `btn_start.png`, `btn_battle.png`, `btn_skip.png`, `btn_once_more.png`, `chk_dont_show_today.png`, `nav_giftbox.png`, `tab_rangers.png`, dll.) beserta koordinat di [`templates_index.json`](./cropped_templates/templates_index.json).
 - **[`game_resources/`](./game_resources/)** — **977 sprite UI resmi (`RGBA PNG` transparan)** hasil unpack Cocos2d-x TexturePacker `.plist` dari `ranger-kiwi.com/res` + font resmi [`fonts/linebold.ttf`](./game_resources/fonts/linebold.ttf) + [`catalog.json`](./game_resources/catalog.json).
 - **[`extracted/01..07/`](./extracted/)** — Masing-masing folder video memuat:
@@ -21,14 +22,15 @@ Repositori ini disiapkan agar **AI coding agent berikutnya** (Claude Code, Codex
 - **[`tools/`](./tools/)** — Skrip pipeline Python:
   - [`extract_workflows.py`](./tools/extract_workflows.py) — Deteksi state/transisi video, sanitasi frame Android SystemUI, PaddleOCR analyzer, deteksi loading spinner `192x192`, deduplikasi animasi idle, dan auto-crop 34 template.
   - [`harvest_game_resources.py`](./tools/harvest_game_resources.py) — Pengunduh & unpacker sprite Cocos2d-x `.plist` (format 2 & 3 termasuk rotasi frame) dari `ranger-kiwi.com/res`.
-  - [`build_viewer_and_docs.py`](./tools/build_viewer_and_docs.py) — Generator `ALUR_KERJA_7_VIDEO.md`, per-video `WORKFLOW.md`, dan `INDEX_VIEWER.html`.
-  - [`test_pipeline.py`](./tools/test_pipeline.py) — Suite pengujian `unittest` (23 tes pipeline inti + **checkpoint TDD baru `TestByGoalBuilderAndViewer`**).
+  - [`build_by_goal.py`](./tools/build_by_goal.py) — Builder pengelompokan `by_goal/` 9 tujuan fitur (`GOAL_SPECS`, `assign_video_states_and_transitions`, `build_by_goal_structure`).
+  - [`build_viewer_and_docs.py`](./tools/build_viewer_and_docs.py) — Generator `ALUR_KERJA_7_VIDEO.md`, per-video `WORKFLOW.md`, `by_goal/`, dan `INDEX_VIEWER.html` (mode Per Video Asli + Per Tujuan Fitur).
+  - [`test_pipeline.py`](./tools/test_pipeline.py) — Suite pengujian `unittest` (25 tes, termasuk `TestByGoalBuilderAndViewer`; seluruhnya lulus `OK`).
 
 ---
 
-## 2. Tugas Berikutnya untuk AI Selanjutnya (Melanjutkan Checkpoint 50% `by_goal/`)
+## 2. Pengelompokan Per Tujuan Fitur (`by_goal/`) — Selesai (Opsi A)
 
-Saat sesi sebelumnya dihentikan pada checkpoint **50%** untuk menghemat kuota token, pengguna telah memilih **Opsi A**: mempertahankan `extracted/01..07` tetap utuh dan membangun pengelompokan **Per Tujuan Fitur (`by_goal/`)** ke dalam 9 modul berikut:
+Pengguna memilih **Opsi A**: mempertahankan `extracted/01..07` tetap utuh dan membangun pengelompokan **Per Tujuan Fitur (`by_goal/`)** ke dalam 9 modul berikut. Sisa pekerjaan checkpoint 50% sudah diimplementasikan dan terverifikasi:
 
 ```text
 by_goal/
@@ -43,14 +45,12 @@ by_goal/
 └── 08_gacha/                     # Gabungan Video 06 + 07 (Rangers/Gear/Normal -> Confirm -> Skip -> Result)
 ```
 
-### Apa yang Sudah Siap di Checkpoint 50%:
-1. Spesifikasi *unit test* lengkap **`TestByGoalBuilderAndViewer`** sudah ditulis di bagian bawah [`tools/test_pipeline.py`](./tools/test_pipeline.py) (baris `1048+`), mencakup:
-   - Pemetaan *sequence-aware* untuk layar kontekstual seperti `Popup: Received Rewards`, `Battle Gameplay HUD`, `Battle Clear / Victory`, `Stage: Select Friend Support`, dan pemisahan `06_pvp_arena` vs `07_friend_battle` di Video 04.
-   - Struktur output per folder tujuan (`goal_workflow.json`, `FLOW.md`, `keyframes/`, `before_after/`, `templates/cropped/`, `templates/sprites/`) dan master indeks `ALUR_PER_TUJUAN.md` + `by_goal/goals_manifest.json`.
-   - Dukungan filter/mode **`by_goal` ("Per Tujuan Fitur")** di `INDEX_VIEWER.html` melalui `build_viewer_and_docs.py`.
+### Regenerasi & Verifikasi
 
-### Langkah Eksekusi Sisa 50% untuk AI Berikutnya:
-1. Baca `TestByGoalBuilderAndViewer` di [`tools/test_pipeline.py`](./tools/test_pipeline.py) untuk melihat kontrak fungsi `GOAL_SPECS`, `assign_video_states_and_transitions`, dan `build_by_goal_structure`.
-2. Implementasikan `tools/build_by_goal.py` (pastikan tahan dijalankan baik ketika PNG layar penuh tersedia di disk lokal maupun ketika hanya `*_compare.jpg` + `manifest.json` yang tersedia dari hasil `git clone`).
-3. Perbarui [`tools/build_viewer_and_docs.py`](./tools/build_viewer_and_docs.py) agar `INDEX_VIEWER.html` dapat memfilter berdasarkan **9 Tujuan Fitur (`by_goal`)** selain berdasarkan **7 Video Asli**.
-4. Jalankan `python -m unittest tools/test_pipeline.py -v` hingga seluruh tes (23 tes lama + tes `TestByGoalBuilderAndViewer`) lulus `OK`, lalu jalankan `build_by_goal.py` & `build_viewer_and_docs.py`.
+```bash
+python tools/build_by_goal.py          # bangun ulang by_goal/ + ALUR_PER_TUJUAN_BY_GOAL.md
+python tools/build_viewer_and_docs.py  # sekalian ALUR_KERJA_7_VIDEO.md + INDEX_VIEWER.html
+cd tools && python -m unittest test_pipeline -v   # 25 tes, OK
+```
+
+Catatan: `PaddleOcrAnalyzer` kini mendukung kedua nama API RapidOCR (`text_detector`/`text_recognizer` dan `text_det`/`text_rec` pada `rapidocr-onnxruntime` yang lebih baru).

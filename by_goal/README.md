@@ -1,0 +1,17 @@
+# Alur Kerja Per Tujuan Fitur (`by_goal/`)
+
+Pengelompokan ulang 7 video ekstraksi LINE Rangers menjadi 9 modul per tujuan fitur (Opsi A). Folder `extracted/01..07` tetap utuh; layar kontekstual (Received Rewards, Battle HUD/Clear, Select Friend Support, PVP No-Trophy Confirm, hasil PVP/Friend Battle) mengikuti konteks fitur sebelumnya dalam video yang sama.
+
+| # | Tujuan Fitur | States | Transisi | Templates | Sprite | Detail |
+|---|---|---|---|---|---|---|
+| `00` | **Common — Lobby, Popups & Battle HUD Umum** — Lobby/Home Screen, Quick Menu, popup login/attendance/notice, loading, dan HUD battle umum (AUTO/x2) yang dipakai semua fitur. | `76` | `55` | `12` | `488` | [`FLOW.md`](00_common_lobby_and_popups/FLOW.md) · [`goal_workflow.json`](00_common_lobby_and_popups/goal_workflow.json) |
+| `01` | **Gift Box & Missions** — Gift Box (Accept All, unclaimed-gift alert) dan Daily/Event/Comeback Mission beserta popup Received Rewards dari klaimnya. | `19` | `23` | `6` | `38` | [`FLOW.md`](01_giftbox_and_missions/FLOW.md) · [`goal_workflow.json`](01_giftbox_and_missions/goal_workflow.json) |
+| `02` | **Main Stage** — Main Stage Map -> Story/Tutorial -> Team & Item Setup -> Select Friend Support -> Battle -> Clear/Roulette. | `21` | `22` | `4` | `137` | [`FLOW.md`](02_main_stage/FLOW.md) · [`goal_workflow.json`](02_main_stage/goal_workflow.json) |
+| `03` | **Special Stage** — Special Stage Tutorial/Map -> Entry -> Team/Support -> Battle -> Clear. | `7` | `8` | `3` | `86` | [`FLOW.md`](03_special_stage/FLOW.md) · [`goal_workflow.json`](03_special_stage/goal_workflow.json) |
+| `04` | **Advent Stage** — Advent Stage Tutorial/Difficulty -> Map -> Stage Info & Entry -> Select Friend Support -> Battle -> Clear/Roulette. | `25` | `25` | `4` | `158` | [`FLOW.md`](04_advent_stage/FLOW.md) · [`goal_workflow.json`](04_advent_stage/goal_workflow.json) |
+| `05` | **Guild & Guild Raid** — Guild Lobby -> Guardian Intro -> Reward & Team Select -> Raid Battle -> Time Over / RAID COMPLETE / Level Up chest. | `37` | `39` | `4` | `96` | [`FLOW.md`](05_guild_raid/FLOW.md) · [`goal_workflow.json`](05_guild_raid/goal_workflow.json) |
+| `06` | **PVP Arena** — PVP League Rank/Intro -> Ranker Info -> Battle -> Result (WIN). | `17` | `19` | `4` | `37` | [`FLOW.md`](06_pvp_arena/FLOW.md) · [`goal_workflow.json`](06_pvp_arena/goal_workflow.json) |
+| `07` | **Friend Battle** — Friend Battle Opponent List -> Team & Item Setup -> Guardian Setup -> No Trophy Confirm -> Battle -> Result (WIN). | `10` | `11` | `3` | `34` | [`FLOW.md`](07_friend_battle/FLOW.md) · [`goal_workflow.json`](07_friend_battle/goal_workflow.json) |
+| `08` | **Gacha** — Gabungan Video 06 + 07: Gacha Menu Rangers/Gear/Normal -> Confirm (Play Gacha?) -> Summon Animation (Skip) -> Result. | `72` | `71` | `9` | `50` | [`FLOW.md`](08_gacha/FLOW.md) · [`goal_workflow.json`](08_gacha/goal_workflow.json) |
+
+Regenerasi: `python tools/build_by_goal.py` (atau `python tools/build_viewer_and_docs.py` untuk sekalian memperbarui `INDEX_VIEWER.html`).

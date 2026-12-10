@@ -1,0 +1,226 @@
+{
+  "goal": "05_guild_raid",
+  "cropped_templates": [
+    {
+      "slug": "btn_swap_shop",
+      "text": "SWAPSHOP",
+      "confidence": 0.874,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        639,
+        816,
+        902,
+        891
+      ],
+      "center_2340": [
+        770,
+        853
+      ],
+      "center_1920": [
+        571,
+        853
+      ],
+      "width": 263,
+      "height": 75,
+      "file": "btn_swap_shop.png",
+      "by_goal_file": "templates/cropped/btn_swap_shop.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_auto",
+      "text": "AUTO",
+      "confidence": 0.795,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        603,
+        927,
+        748,
+        1016
+      ],
+      "center_2340": [
+        675,
+        971
+      ],
+      "center_1920": [
+        486,
+        971
+      ],
+      "width": 145,
+      "height": 89,
+      "file": "btn_auto.png",
+      "by_goal_file": "templates/cropped/btn_auto.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_x2",
+      "text": "x2",
+      "confidence": 0.556,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        758,
+        929,
+        877,
+        1018
+      ],
+      "center_2340": [
+        817,
+        973
+      ],
+      "center_1920": [
+        612,
+        973
+      ],
+      "width": 119,
+      "height": 89,
+      "file": "btn_x2.png",
+      "by_goal_file": "templates/cropped/btn_x2.png",
+      "asset_available": true
+    },
+    {
+      "slug": "nav_mission",
+      "text": "MISSION",
+      "confidence": 0.865,
+      "source_video": "03_screen-20261210-070939",
+      "bbox_2340": [
+        1506,
+        893,
+        1668,
+        1034
+      ],
+      "center_2340": [
+        1587,
+        963
+      ],
+      "center_1920": [
+        1297,
+        963
+      ],
+      "width": 162,
+      "height": 141,
+      "file": "nav_mission.png",
+      "by_goal_file": "templates/cropped/nav_mission.png",
+      "asset_available": true
+    }
+  ],
+  "sprite_atlases": [
+    {
+      "atlas": "guild_atnd/guild_atnd",
+      "slug": "guild_atnd__guild_atnd",
+      "by_goal_dir": "templates/sprites/guild_atnd__guild_atnd",
+      "sprite_count": 44,
+      "sprites": [
+        "guild_attendance_daily_reward_bar.png",
+        "guild_attendance_daily_reward_img.png",
+        "guild_attendance_dot.png",
+        "guild_attendance_invite_icon_02.png",
+        "guild_attendance_invite_icon_03.png",
+        "guild_attendance_non_num0.png",
+        "guild_attendance_non_num1.png",
+        "guild_attendance_non_num2.png",
+        "guild_attendance_non_num3.png",
+        "guild_attendance_non_num4.png",
+        "guild_attendance_non_num5.png",
+        "guild_attendance_non_num6.png",
+        "guild_attendance_non_num7.png",
+        "guild_attendance_non_num8.png",
+        "guild_attendance_non_num9.png",
+        "guild_attendance_num0.png",
+        "guild_attendance_num1.png",
+        "guild_attendance_num2.png",
+        "guild_attendance_num3.png",
+        "guild_attendance_num4.png",
+        "guild_attendance_num5.png",
+        "guild_attendance_num6.png",
+        "guild_attendance_num7.png",
+        "guild_attendance_num8.png",
+        "guild_attendance_num9.png",
+        "guild_attendance_reward_bg.png",
+        "guild_daily_reward_bg.png",
+        "ml_guild_attendance_accept_en.png",
+        "ml_guild_attendance_accept_ja.png",
+        "ml_guild_attendance_accept_th.png",
+        "ml_guild_attendance_accept_tw.png",
+        "ml_guild_attendance_en.png",
+        "ml_guild_attendance_ja.png",
+        "ml_guild_attendance_non_accept_en.png",
+        "ml_guild_attendance_non_accept_ja.png",
+        "ml_guild_attendance_non_accept_th.png",
+        "ml_guild_attendance_non_accept_tw.png",
+        "ml_guild_attendance_th.png",
+        "ml_guild_attendance_tw.png",
+        "ml_txt_complete03_en.png",
+        "ml_txt_complete03_ja.png",
+        "ml_txt_complete03_th.png",
+        "ml_txt_complete03_tw.png",
+        "ml_txt_complete03_vn.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "guild_mission/guild_mission",
+      "slug": "guild_mission__guild_mission",
+      "by_goal_dir": "templates/sprites/guild_mission__guild_mission",
+      "sprite_count": 52,
+      "sprites": [
+        "eventraid_popup_tab_bg.png",
+        "eventraid_popup_tab_on01.png",
+        "eventraid_popup_tab_on02.png",
+        "gacha_main_timer.png",
+        "guild_mission_bottom_bg.png",
+        "guild_mission_check.png",
+        "guild_mission_clear_bg.png",
+        "guild_mission_frame_bg.png",
+        "guild_mission_frame_mask.png",
+        "guild_mission_gauge_bar01.png",
+        "guild_mission_gauge_bg.png",
+        "guild_mission_gauge_num_percent.png",
+        "guild_mission_leather_bg.png",
+        "guild_mission_none_img.png",
+        "guild_mission_sorting_line_bg.png",
+        "guild_mission_sorting_title_bg.png",
+        "guild_mission_timer_bg.png",
+        "guild_popup_tab_bg.png",
+        "guild_popup_tab_on.png",
+        "intro_myhome_complete.png",
+        "ml_guild_mission_achievement_off_en.png",
+        "ml_guild_mission_achievement_on_en.png",
+        "ml_guild_mission_btn_get_en.png",
+        "ml_guild_mission_btn_get_ja.png",
+        "ml_guild_mission_btn_get_th.png",
+        "ml_guild_mission_btn_get_tw.png",
+        "ml_guild_mission_daily_off_en.png",
+        "ml_guild_mission_daily_off_ja.png",
+        "ml_guild_mission_daily_off_th.png",
+        "ml_guild_mission_daily_off_tw.png",
+        "ml_guild_mission_daily_on_en.png",
+        "ml_guild_mission_daily_on_ja.png",
+        "ml_guild_mission_daily_on_th.png",
+        "ml_guild_mission_daily_on_tw.png",
+        "ml_guild_mission_title_en.png",
+        "ml_guild_mission_title_ja.png",
+        "ml_guild_mission_title_th.png",
+        "ml_guild_mission_title_tw.png",
+        "ml_guild_mission_weekly_off_en.png",
+        "ml_guild_mission_weekly_off_ja.png",
+        "ml_guild_mission_weekly_off_th.png",
+        "ml_guild_mission_weekly_off_tw.png",
+        "ml_guild_mission_weekly_on_en.png",
+        "ml_guild_mission_weekly_on_ja.png",
+        "ml_guild_mission_weekly_on_th.png",
+        "ml_guild_mission_weekly_on_tw.png",
+        "ml_txt_complete06_en.png",
+        "ml_txt_complete06_ja.png",
+        "ml_txt_complete06_th.png",
+        "ml_txt_complete06_tw.png",
+        "ml_txt_complete06_vn.png",
+        "popup_weeklyfest_timer.png"
+      ],
+      "asset_available": true
+    }
+  ],
+  "standalone_sprites": [],
+  "counts": {
+    "cropped_templates": 4,
+    "sprites": 96
+  }
+}

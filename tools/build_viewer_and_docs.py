@@ -8,7 +8,11 @@ Generates:
   - extracted/<video>/WORKFLOW.md (per-video detailed step-by-step workflow)
   - ALUR_KERJA_7_VIDEO.md (master workflow & automation blueprint across all 7 videos)
   - PADDLEOCR_DAN_RANGER_KIWI_GUIDE.md (critical PaddleOCR PP-OCRv4/v5 + ranger-kiwi.com/res engineering guide)
-  - INDEX_VIEWER.html (self-contained offline visual viewer for Before/After pairs, Keyframes, OCR, & Sprites)
+  - by_goal/<00..08>/ (per-goal regrouping, via build_by_goal.py) +
+    ALUR_PER_TUJUAN_BY_GOAL.md
+  - INDEX_VIEWER.html (self-contained offline visual viewer for Before/After
+    pairs, Keyframes, OCR, & Sprites, filterable Per Video Asli or
+    Per Tujuan Fitur (by_goal))
 """
 
 from __future__ import annotations
@@ -17,6 +21,8 @@ import html
 import json
 from pathlib import Path
 from typing import Any
+
+from build_by_goal import build_by_goal_structure
 
 
 def infer_video_theme(vid: dict[str, Any]) -> str:
@@ -306,7 +312,77 @@ Untuk keandalan maksimal tanpa *blind tap* (sesuai aturan `AGENTS.md`):
     (root / "PADDLEOCR_DAN_RANGER_KIWI_GUIDE.md").write_text(content.strip() + "\n", encoding="utf-8")
 
 
-def write_interactive_viewer_html(root: Path, manifest: dict[str, Any], catalog: dict[str, Any]) -> None:
+def _compact_goals(
+    root: Path, goals_summary: dict[str, Any] | None
+) -> list[dict[str, Any]]:
+    """Goal collections shaped like compact videos for the viewer JS."""
+    workflows: list[dict[str, Any]] = []
+    if goals_summary and goals_summary.get("goal_workflows"):
+        workflows = goals_summary["goal_workflows"]
+    else:
+        # Fall back to whatever a previous build_by_goal.py run left on disk.
+        for wf_path in sorted((root / "by_goal").glob("*/goal_workflow.json")):
+            try:
+                workflows.append(json.loads(wf_path.read_text(encoding="utf-8")))
+            except (OSError, json.JSONDecodeError):
+                continue
+    compact = []
+    for g in workflows:
+        slug = g["slug"]
+        compact.append({
+            "slug": slug,
+            "title": g.get("title", slug),
+            "description": g.get("description", ""),
+            "display_title": f"{slug} — {g.get('title', slug)}",
+            "counts": g.get("counts", {}),
+            "states": [
+                {
+                    "state_id": s["state_id"],
+                    "screen_type": s["screen_type"],
+                    "keyframe_time": s.get("keyframe_time", "-"),
+                    "duration_sec": s.get("duration_sec", 0),
+                    "sharpness": s.get("sharpness", 0),
+                    "keyframe_file": f"by_goal/{slug}/{s['by_goal_keyframe_file']}",
+                    "visible_buttons": s.get("visible_buttons", []),
+                    "ocr_summary": s.get("ocr_summary", []),
+                    "source_label": (
+                        f"V{s.get('source_video_index', 0):02d} "
+                        f"S{s['state_id']:02d}"
+                    ),
+                }
+                for s in g.get("states", [])
+            ],
+            "transitions": [
+                {
+                    "step_id": t["step_id"],
+                    "transition_kind": t.get("transition_kind", "-"),
+                    "before_time": t.get("before_time", "-"),
+                    "after_time": t.get("after_time", "-"),
+                    "from_screen": t.get("from_screen", ""),
+                    "to_screen": t.get("to_screen", ""),
+                    "action_description": t.get("action_description", ""),
+                    "changed_center_2340": t.get("changed_center_2340", [0, 0]),
+                    "changed_center_1920": t.get("changed_center_1920", [0, 0]),
+                    "before_file": f"by_goal/{slug}/{t['by_goal_before_file']}",
+                    "after_file": f"by_goal/{slug}/{t['by_goal_after_file']}",
+                    "compare_file": f"by_goal/{slug}/{t['by_goal_compare_file']}",
+                    "source_label": (
+                        f"V{t.get('source_video_index', 0):02d} "
+                        f"Step {t['step_id']:02d}"
+                    ),
+                }
+                for t in g.get("transitions", [])
+            ],
+        })
+    return compact
+
+
+def write_interactive_viewer_html(
+    root: Path,
+    manifest: dict[str, Any],
+    catalog: dict[str, Any],
+    goals_summary: dict[str, Any] | None = None,
+) -> None:
     # Compact JSON payloads embedded directly so INDEX_VIEWER.html works 100% offline via file:// without CORS errors!
     compact_videos = []
     for v in manifest["videos"]:
@@ -314,6 +390,7 @@ def write_interactive_viewer_html(root: Path, manifest: dict[str, Any], catalog:
         compact_videos.append({
             "video_index": v["video_index"],
             "video_file": v["video_file"],
+            "display_title": f"Video #{v['video_index']}: {v['video_file']}",
             "folder": v["folder"],
             "theme": theme,
             "duration_formatted": v["duration_formatted"],
@@ -397,13 +474,16 @@ def write_interactive_viewer_html(root: Path, manifest: dict[str, Any], catalog:
         crops = sorted((root / "cropped_templates").glob("*.png"))
         crop_list = [{"name": p.name, "text": p.stem, "path": f"cropped_templates/{p.name}"} for p in crops]
 
+    compact_goals = _compact_goals(root, goals_summary)
     data_js = json.dumps(
         {
             "videos": compact_videos,
+            "goals": compact_goals,
             "sprites": sprite_samples,
             "crops": crop_list,
             "totals": {
                 "videos": manifest["video_count"],
+                "goals": len(compact_goals),
                 "states": manifest["total_distinct_states"],
                 "transitions": manifest["total_before_after_transitions"],
                 "crops": len(crop_list),
@@ -552,7 +632,12 @@ def write_interactive_viewer_html(root: Path, manifest: dict[str, Any], catalog:
 </header>
 <div class="layout">
   <aside>
-    <div class="nav-title">Daftar 7 Video Rekaman</div>
+    <div class="nav-title">Mode Filter</div>
+    <div class="tabs" id="browseModeTabs" style="margin-bottom:12px;">
+      <button class="tab active" data-browse="video" onclick="selectBrowseMode('video')">Per Video Asli</button>
+      <button class="tab" data-browse="by_goal" onclick="selectBrowseMode('by_goal')">Per Tujuan Fitur (by_goal)</button>
+    </div>
+    <div class="nav-title" id="collectionTitle">Daftar 7 Video Rekaman</div>
     <div id="videoList"></div>
     <div class="nav-title" style="margin-top:18px;">Aset Global</div>
     <button class="vid-btn" id="btnCrops" onclick="selectGlobal('crops')">
@@ -582,7 +667,9 @@ def write_interactive_viewer_html(root: Path, manifest: dict[str, Any], catalog:
 </div>
 <script>
 const DATA = {data_js};
+let browseMode = 'video'; // 'video' (Per Video Asli) | 'by_goal' (Per Tujuan Fitur)
 let currentVideoIdx = 0;
+let currentGoalIdx = 0;
 let globalView = null; // null | 'crops' | 'sprites'
 let currentMode = 'transitions';
 
@@ -612,6 +699,7 @@ function init() {{
   const t = DATA.totals;
   document.getElementById('kpis').innerHTML = `
     <div class="kpi"><strong>${{t.videos}}</strong>Video</div>
+    <div class="kpi"><strong>${{t.goals || (DATA.goals || []).length}}</strong>Tujuan Fitur (by_goal)</div>
     <div class="kpi"><strong>${{t.states}}</strong>Keyframes Bersih</div>
     <div class="kpi"><strong>${{t.transitions}}</strong>Pasang Sebelum/Sesudah</div>
     <div class="kpi"><strong>${{t.crops || DATA.crops.length}}</strong>Cropped Buttons</div>
@@ -623,21 +711,48 @@ function init() {{
 
 function renderSidebar() {{
   const el = document.getElementById('videoList');
-  el.innerHTML = DATA.videos.map((v, idx) => `
-    <button class="vid-btn ${{globalView === null && currentVideoIdx === idx ? 'active' : ''}}" onclick="selectVideo(${{idx}})">
-      <div class="vt"><span>#${{String(v.video_index).padStart(2,'0')}} · ${{esc(v.video_file.replace('screen-20261210-',''))}}</span><span>${{esc(v.duration_formatted)}}</span></div>
-      <div class="vs">${{esc(v.theme)}}</div>
-      <div class="vm">${{v.distinct_states_count}} states · ${{v.transitions_count}} sebelum/sesudah</div>
-    </button>
-  `).join('');
+  document.querySelectorAll('#browseModeTabs .tab').forEach(b => b.classList.toggle('active', b.dataset.browse === browseMode));
+  if (browseMode === 'by_goal') {{
+    document.getElementById('collectionTitle').textContent = 'Daftar 9 Tujuan Fitur (by_goal)';
+    el.innerHTML = (DATA.goals || []).map((g, idx) => `
+      <button class="vid-btn ${{globalView === null && currentGoalIdx === idx ? 'active' : ''}}" onclick="selectGoal(${{idx}})">
+        <div class="vt"><span>${{esc(g.slug)}}</span></div>
+        <div class="vs">${{esc(g.title)}}</div>
+        <div class="vm">${{g.states.length}} states · ${{g.transitions.length}} sebelum/sesudah</div>
+      </button>
+    `).join('');
+  }} else {{
+    document.getElementById('collectionTitle').textContent = 'Daftar 7 Video Rekaman';
+    el.innerHTML = DATA.videos.map((v, idx) => `
+      <button class="vid-btn ${{globalView === null && currentVideoIdx === idx ? 'active' : ''}}" onclick="selectVideo(${{idx}})">
+        <div class="vt"><span>#${{String(v.video_index).padStart(2,'0')}} · ${{esc(v.video_file.replace('screen-20261210-',''))}}</span><span>${{esc(v.duration_formatted)}}</span></div>
+        <div class="vs">${{esc(v.theme)}}</div>
+        <div class="vm">${{v.distinct_states_count}} states · ${{v.transitions_count}} sebelum/sesudah</div>
+      </button>
+    `).join('');
+  }}
   document.getElementById('btnCrops').classList.toggle('active', globalView === 'crops');
   document.getElementById('btnSprites').classList.toggle('active', globalView === 'sprites');
   document.getElementById('modeTabs').style.display = globalView === null ? 'flex' : 'none';
 }}
 
+function selectBrowseMode(mode) {{
+  browseMode = mode;
+  globalView = null;
+  renderSidebar();
+  render();
+}}
+
 function selectVideo(idx) {{
   globalView = null;
   currentVideoIdx = idx;
+  renderSidebar();
+  render();
+}}
+
+function selectGoal(idx) {{
+  globalView = null;
+  currentGoalIdx = idx;
   renderSidebar();
   render();
 }}
@@ -682,16 +797,16 @@ function render() {{
     return;
   }}
 
-  const v = DATA.videos[currentVideoIdx];
+  const v = browseMode === 'by_goal' ? (DATA.goals || [])[currentGoalIdx] : DATA.videos[currentVideoIdx];
   if (!v) return;
 
   if (currentMode === 'keyframes') {{
     const states = v.states.filter(s => !q || s.screen_type.toLowerCase().includes(q) || s.ocr_summary.join(' ').toLowerCase().includes(q) || s.visible_buttons.join(' ').toLowerCase().includes(q));
-    box.innerHTML = `<h2 style="margin-top:0">Video #${{v.video_index}}: ${{esc(v.video_file)}} — ${{states.length}} Keyframes Terbaik (Lossless PNG)</h2>
+    box.innerHTML = `<h2 style="margin-top:0">${{esc(v.display_title)}} — ${{states.length}} Keyframes Terbaik (Lossless PNG)</h2>
       <div class="kf-grid">${{states.map(s => `
         <div class="step-card" style="margin-bottom:0">
           <div class="step-head">
-            <strong>S${{String(s.state_id).padStart(2,'0')}} · ${{esc(s.screen_type)}}</strong>
+            <strong>${{esc(s.source_label || ('S' + String(s.state_id).padStart(2,'0')))}} · ${{esc(s.screen_type)}}</strong>
             <span class="badge">${{esc(s.keyframe_time)}} (${{s.duration_sec}}s)</span>
           </div>
           <div class="img-box">
@@ -707,11 +822,11 @@ function render() {{
 
   const trans = v.transitions.filter(t => !q || t.action_description.toLowerCase().includes(q) || t.from_screen.toLowerCase().includes(q) || t.to_screen.toLowerCase().includes(q) || t.transition_kind.toLowerCase().includes(q));
   if (currentMode === 'compare') {{
-    box.innerHTML = `<h2 style="margin-top:0">Video #${{v.video_index}}: ${{esc(v.video_file)}} — ${{trans.length}} Kartu Storyboard</h2>` +
+    box.innerHTML = `<h2 style="margin-top:0">${{esc(v.display_title)}} — ${{trans.length}} Kartu Storyboard</h2>` +
       trans.map(t => `
         <div class="step-card">
           <div class="step-head">
-            <div><strong>Step ${{String(t.step_id).padStart(2,'0')}}</strong> · ${{esc(t.action_description)}}</div>
+            <div><strong>${{esc(t.source_label || ('Step ' + String(t.step_id).padStart(2,'0')))}}</strong> · ${{esc(t.action_description)}}</div>
             <span class="badge">${{esc(t.transition_kind)}} · 2340:(${{t.changed_center_2340[0]}},${{t.changed_center_2340[1]}}) | 1920:(${{t.changed_center_1920[0]}},${{t.changed_center_1920[1]}})</span>
           </div>
           <div class="img-box"><img src="${{esc(t.compare_file)}}" loading="lazy" data-lb-src="${{esc(t.compare_file)}}" data-lb-cap="${{esc('Step ' + t.step_id + ': ' + t.action_description)}}"/></div>
@@ -719,13 +834,13 @@ function render() {{
     return;
   }}
 
-  box.innerHTML = `<h2 style="margin-top:0">Video #${{v.video_index}}: ${{esc(v.video_file)}} — ${{trans.length}} Pasang Foto Sebelum & Sesudah (Lossless PNG)</h2>` +
+  box.innerHTML = `<h2 style="margin-top:0">${{esc(v.display_title)}} — ${{trans.length}} Pasang Foto Sebelum & Sesudah (Lossless PNG)</h2>` +
     trans.map(t => {{
       const cls = t.transition_kind.includes('POPUP') ? 'popup' : (t.transition_kind.includes('TOGGLE') ? 'toggle' : '');
       return `
       <div class="step-card">
         <div class="step-head">
-          <div><strong>Step ${{String(t.step_id).padStart(2,'0')}}</strong> — ${{esc(t.action_description)}}</div>
+          <div><strong>${{esc(t.source_label || ('Step ' + String(t.step_id).padStart(2,'0')))}}</strong> — ${{esc(t.action_description)}}</div>
           <span class="badge ${{cls}}">${{esc(t.transition_kind)}} · Fokus (${{t.changed_center_2340[0]}}, ${{t.changed_center_2340[1]}})</span>
         </div>
         <div class="pair-grid">
@@ -757,14 +872,21 @@ def build_all(root: Path) -> None:
 
     write_master_workflow_md(root, manifest, catalog)
     write_paddleocr_and_kiwi_guide(root, catalog)
-    write_interactive_viewer_html(root, manifest, catalog)
+    goals_summary = build_by_goal_structure(root, manifest)
+    write_interactive_viewer_html(root, manifest, catalog, goals_summary)
     print(
         f"Documentation & Viewer built successfully: "
         f"{manifest['video_count']} videos, "
         f"{manifest['total_distinct_states']} keyframes, "
-        f"{manifest['total_before_after_transitions']} before/after pairs."
+        f"{manifest['total_before_after_transitions']} before/after pairs, "
+        f"{goals_summary['goal_count']} by_goal goals."
     )
 
 
 if __name__ == "__main__":
-    build_all(Path(r"C:\Bots\Template Line Rangers"))
+    import sys
+
+    build_all(
+        Path(sys.argv[1]) if len(sys.argv) > 1
+        else Path(__file__).resolve().parent.parent
+    )

@@ -1,0 +1,4807 @@
+{
+  "slug": "07_friend_battle",
+  "title": "Friend Battle",
+  "description": "Friend Battle Opponent List -> Team & Item Setup -> Guardian Setup -> No Trophy Confirm -> Battle -> Result (WIN).",
+  "source_videos": [
+    "04_screen-20261210-071247"
+  ],
+  "counts": {
+    "states": 10,
+    "primary_states": 10,
+    "transitions": 11,
+    "cropped_templates": 3,
+    "sprites": 34
+  },
+  "states": [
+    {
+      "state_id": 17,
+      "screen_type": "Friend Battle: Opponent List",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 63.84,
+      "end_sec": 66.02,
+      "duration_sec": 2.18,
+      "keyframe_sec": 65.09,
+      "keyframe_time": "01:05.09",
+      "keyframe_frame_no": 3750,
+      "sharpness": 2955.5,
+      "keyframe_file": "keyframes/state_17_01m05s09_friend_battle_opponent_list.png",
+      "visible_buttons": [
+        "NEXT (1205,950)"
+      ],
+      "ocr_summary": [
+        "FRIEND BATTLE",
+        "10/10",
+        "max",
+        "140",
+        "50,503,236",
+        "644.160",
+        "EVENT",
+        "Level",
+        "Lv.40",
+        "Lv.30",
+        "Lv.20",
+        "Lv.15",
+        "Select",
+        "thefriend",
+        "you wish",
+        "JAMES"
+      ],
+      "ocr": [
+        {
+          "text": "FRIEND BATTLE",
+          "confidence": 0.878,
+          "bbox_2340": [
+            262,
+            30,
+            692,
+            84
+          ],
+          "center_2340": [
+            477,
+            57
+          ],
+          "center_1920": [
+            310,
+            57
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.751,
+          "bbox_2340": [
+            1108,
+            36,
+            1208,
+            76
+          ],
+          "center_2340": [
+            1158,
+            56
+          ],
+          "center_1920": [
+            916,
+            56
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.674,
+          "bbox_2340": [
+            1236,
+            45,
+            1294,
+            72
+          ],
+          "center_2340": [
+            1265,
+            58
+          ],
+          "center_1920": [
+            1011,
+            58
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.748,
+          "bbox_2340": [
+            1484,
+            39,
+            1546,
+            74
+          ],
+          "center_2340": [
+            1515,
+            56
+          ],
+          "center_1920": [
+            1233,
+            56
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.887,
+          "bbox_2340": [
+            1720,
+            42,
+            1858,
+            72
+          ],
+          "center_2340": [
+            1789,
+            57
+          ],
+          "center_1920": [
+            1476,
+            57
+          ]
+        },
+        {
+          "text": "644.160",
+          "confidence": 0.682,
+          "bbox_2340": [
+            2038,
+            42,
+            2140,
+            72
+          ],
+          "center_2340": [
+            2089,
+            57
+          ],
+          "center_1920": [
+            1743,
+            57
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.819,
+          "bbox_2340": [
+            1360,
+            81,
+            1454,
+            111
+          ],
+          "center_2340": [
+            1407,
+            96
+          ],
+          "center_1920": [
+            1137,
+            96
+          ]
+        },
+        {
+          "text": "Level",
+          "confidence": 0.739,
+          "bbox_2340": [
+            1668,
+            190,
+            1762,
+            226
+          ],
+          "center_2340": [
+            1715,
+            208
+          ],
+          "center_1920": [
+            1411,
+            208
+          ]
+        },
+        {
+          "text": "Lv.40",
+          "confidence": 0.813,
+          "bbox_2340": [
+            770,
+            362,
+            914,
+            417
+          ],
+          "center_2340": [
+            842,
+            389
+          ],
+          "center_1920": [
+            635,
+            389
+          ]
+        },
+        {
+          "text": "Lv.30",
+          "confidence": 0.749,
+          "bbox_2340": [
+            1166,
+            366,
+            1296,
+            412
+          ],
+          "center_2340": [
+            1231,
+            389
+          ],
+          "center_1920": [
+            980,
+            389
+          ]
+        },
+        {
+          "text": "Lv.20",
+          "confidence": 0.805,
+          "bbox_2340": [
+            1553,
+            366,
+            1686,
+            412
+          ],
+          "center_2340": [
+            1619,
+            389
+          ],
+          "center_1920": [
+            1325,
+            389
+          ]
+        },
+        {
+          "text": "Lv.15",
+          "confidence": 0.806,
+          "bbox_2340": [
+            1942,
+            362,
+            2074,
+            417
+          ],
+          "center_2340": [
+            2008,
+            389
+          ],
+          "center_1920": [
+            1671,
+            389
+          ]
+        },
+        {
+          "text": "Select",
+          "confidence": 0.786,
+          "bbox_2340": [
+            384,
+            542,
+            512,
+            580
+          ],
+          "center_2340": [
+            448,
+            561
+          ],
+          "center_1920": [
+            284,
+            561
+          ]
+        },
+        {
+          "text": "thefriend",
+          "confidence": 0.896,
+          "bbox_2340": [
+            358,
+            582,
+            548,
+            618
+          ],
+          "center_2340": [
+            453,
+            600
+          ],
+          "center_1920": [
+            289,
+            600
+          ]
+        },
+        {
+          "text": "you wish",
+          "confidence": 0.846,
+          "bbox_2340": [
+            359,
+            618,
+            534,
+            662
+          ],
+          "center_2340": [
+            446,
+            640
+          ],
+          "center_1920": [
+            283,
+            640
+          ]
+        },
+        {
+          "text": "JAMES",
+          "confidence": 0.805,
+          "bbox_2340": [
+            764,
+            642,
+            922,
+            682
+          ],
+          "center_2340": [
+            843,
+            662
+          ],
+          "center_1920": [
+            636,
+            662
+          ]
+        },
+        {
+          "text": "CONY",
+          "confidence": 0.796,
+          "bbox_2340": [
+            1164,
+            642,
+            1298,
+            684
+          ],
+          "center_2340": [
+            1231,
+            663
+          ],
+          "center_1920": [
+            980,
+            663
+          ]
+        },
+        {
+          "text": "JESSICA",
+          "confidence": 0.85,
+          "bbox_2340": [
+            1524,
+            642,
+            1715,
+            682
+          ],
+          "center_2340": [
+            1619,
+            662
+          ],
+          "center_1920": [
+            1325,
+            662
+          ]
+        },
+        {
+          "text": "MOON",
+          "confidence": 0.793,
+          "bbox_2340": [
+            1934,
+            642,
+            2081,
+            684
+          ],
+          "center_2340": [
+            2007,
+            663
+          ],
+          "center_1920": [
+            1670,
+            663
+          ]
+        },
+        {
+          "text": "to battle.",
+          "confidence": 0.798,
+          "bbox_2340": [
+            362,
+            658,
+            539,
+            698
+          ],
+          "center_2340": [
+            450,
+            678
+          ],
+          "center_1920": [
+            286,
+            678
+          ]
+        },
+        {
+          "text": "NEXT",
+          "confidence": 0.796,
+          "bbox_2340": [
+            1121,
+            920,
+            1289,
+            981
+          ],
+          "center_2340": [
+            1205,
+            950
+          ],
+          "center_1920": [
+            957,
+            950
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_17_01m05s09_friend_battle_opponent_list.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_17_01m05s09_friend_battle_opponent_list.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 18,
+      "screen_type": "Friend Battle: Opponent List",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 66.23,
+      "end_sec": 70.92,
+      "duration_sec": 4.69,
+      "keyframe_sec": 70.19,
+      "keyframe_time": "01:10.19",
+      "keyframe_frame_no": 4044,
+      "sharpness": 3012.8,
+      "keyframe_file": "keyframes/state_18_01m10s19_friend_battle_opponent_list.png",
+      "visible_buttons": [
+        "NEXT (1205,950)"
+      ],
+      "ocr_summary": [
+        "FRIEND BATTLE",
+        "10/10",
+        "max",
+        "140",
+        "50,503,236",
+        "644,160",
+        "EVENT",
+        "Level",
+        "Lv.40",
+        "Lv.30",
+        "Lv.20",
+        "Lv.15",
+        "Select",
+        "the friend",
+        "you wish",
+        "JAMES"
+      ],
+      "ocr": [
+        {
+          "text": "FRIEND BATTLE",
+          "confidence": 0.868,
+          "bbox_2340": [
+            258,
+            26,
+            694,
+            87
+          ],
+          "center_2340": [
+            476,
+            56
+          ],
+          "center_1920": [
+            309,
+            56
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.793,
+          "bbox_2340": [
+            1108,
+            36,
+            1208,
+            76
+          ],
+          "center_2340": [
+            1158,
+            56
+          ],
+          "center_1920": [
+            916,
+            56
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.678,
+          "bbox_2340": [
+            1236,
+            45,
+            1294,
+            72
+          ],
+          "center_2340": [
+            1265,
+            58
+          ],
+          "center_1920": [
+            1011,
+            58
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.747,
+          "bbox_2340": [
+            1484,
+            39,
+            1546,
+            74
+          ],
+          "center_2340": [
+            1515,
+            56
+          ],
+          "center_1920": [
+            1233,
+            56
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.898,
+          "bbox_2340": [
+            1720,
+            42,
+            1858,
+            72
+          ],
+          "center_2340": [
+            1789,
+            57
+          ],
+          "center_1920": [
+            1476,
+            57
+          ]
+        },
+        {
+          "text": "644,160",
+          "confidence": 0.688,
+          "bbox_2340": [
+            2038,
+            42,
+            2140,
+            72
+          ],
+          "center_2340": [
+            2089,
+            57
+          ],
+          "center_1920": [
+            1743,
+            57
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.818,
+          "bbox_2340": [
+            1360,
+            81,
+            1454,
+            111
+          ],
+          "center_2340": [
+            1407,
+            96
+          ],
+          "center_1920": [
+            1137,
+            96
+          ]
+        },
+        {
+          "text": "Level",
+          "confidence": 0.739,
+          "bbox_2340": [
+            1668,
+            190,
+            1762,
+            226
+          ],
+          "center_2340": [
+            1715,
+            208
+          ],
+          "center_1920": [
+            1411,
+            208
+          ]
+        },
+        {
+          "text": "Lv.40",
+          "confidence": 0.692,
+          "bbox_2340": [
+            770,
+            364,
+            912,
+            414
+          ],
+          "center_2340": [
+            841,
+            389
+          ],
+          "center_1920": [
+            634,
+            389
+          ]
+        },
+        {
+          "text": "Lv.30",
+          "confidence": 0.744,
+          "bbox_2340": [
+            1166,
+            366,
+            1296,
+            412
+          ],
+          "center_2340": [
+            1231,
+            389
+          ],
+          "center_1920": [
+            980,
+            389
+          ]
+        },
+        {
+          "text": "Lv.20",
+          "confidence": 0.8,
+          "bbox_2340": [
+            1553,
+            364,
+            1686,
+            411
+          ],
+          "center_2340": [
+            1619,
+            387
+          ],
+          "center_1920": [
+            1325,
+            387
+          ]
+        },
+        {
+          "text": "Lv.15",
+          "confidence": 0.802,
+          "bbox_2340": [
+            1942,
+            362,
+            2074,
+            417
+          ],
+          "center_2340": [
+            2008,
+            389
+          ],
+          "center_1920": [
+            1671,
+            389
+          ]
+        },
+        {
+          "text": "Select",
+          "confidence": 0.849,
+          "bbox_2340": [
+            384,
+            542,
+            512,
+            580
+          ],
+          "center_2340": [
+            448,
+            561
+          ],
+          "center_1920": [
+            284,
+            561
+          ]
+        },
+        {
+          "text": "the friend",
+          "confidence": 0.861,
+          "bbox_2340": [
+            358,
+            582,
+            548,
+            618
+          ],
+          "center_2340": [
+            453,
+            600
+          ],
+          "center_1920": [
+            289,
+            600
+          ]
+        },
+        {
+          "text": "you wish",
+          "confidence": 0.847,
+          "bbox_2340": [
+            359,
+            618,
+            534,
+            662
+          ],
+          "center_2340": [
+            446,
+            640
+          ],
+          "center_1920": [
+            283,
+            640
+          ]
+        },
+        {
+          "text": "JAMES",
+          "confidence": 0.736,
+          "bbox_2340": [
+            764,
+            642,
+            922,
+            684
+          ],
+          "center_2340": [
+            843,
+            663
+          ],
+          "center_1920": [
+            636,
+            663
+          ]
+        },
+        {
+          "text": "CONY",
+          "confidence": 0.794,
+          "bbox_2340": [
+            1164,
+            642,
+            1298,
+            684
+          ],
+          "center_2340": [
+            1231,
+            663
+          ],
+          "center_1920": [
+            980,
+            663
+          ]
+        },
+        {
+          "text": "JESSICA",
+          "confidence": 0.813,
+          "bbox_2340": [
+            1524,
+            642,
+            1715,
+            682
+          ],
+          "center_2340": [
+            1619,
+            662
+          ],
+          "center_1920": [
+            1325,
+            662
+          ]
+        },
+        {
+          "text": "MOON",
+          "confidence": 0.793,
+          "bbox_2340": [
+            1934,
+            642,
+            2081,
+            684
+          ],
+          "center_2340": [
+            2007,
+            663
+          ],
+          "center_1920": [
+            1670,
+            663
+          ]
+        },
+        {
+          "text": "to battle.",
+          "confidence": 0.814,
+          "bbox_2340": [
+            362,
+            658,
+            539,
+            698
+          ],
+          "center_2340": [
+            450,
+            678
+          ],
+          "center_1920": [
+            286,
+            678
+          ]
+        },
+        {
+          "text": "NEXT",
+          "confidence": 0.796,
+          "bbox_2340": [
+            1121,
+            920,
+            1289,
+            981
+          ],
+          "center_2340": [
+            1205,
+            950
+          ],
+          "center_1920": [
+            957,
+            950
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_18_01m10s19_friend_battle_opponent_list.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_18_01m10s19_friend_battle_opponent_list.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 19,
+      "screen_type": "Friend Battle: Team & Item Setup",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 71.33,
+      "end_sec": 75.71,
+      "duration_sec": 4.38,
+      "keyframe_sec": 72.58,
+      "keyframe_time": "01:12.58",
+      "keyframe_frame_no": 4182,
+      "sharpness": 4286.2,
+      "keyframe_file": "keyframes/state_19_01m12s58_friend_battle_team_item_setup.png",
+      "visible_buttons": [
+        "MYTEAM (572,372)",
+        "Free (585,799)",
+        "Free (975,799)",
+        "Free (1364,799)",
+        "Free (1752,800)",
+        "AUTO (675,953)",
+        "NEXT (1205,950)"
+      ],
+      "ocr_summary": [
+        "FRIENDBATTLE",
+        "10/10",
+        "max",
+        "140",
+        "R",
+        "50,503,236",
+        "644,160",
+        "EVENT",
+        "Select a team and items you want to use for the battle.",
+        "Team1",
+        "MYTEAM",
+        "V.240",
+        "-V.240",
+        "Lv.140",
+        "LV140",
+        "LV.140"
+      ],
+      "ocr": [
+        {
+          "text": "FRIENDBATTLE",
+          "confidence": 0.899,
+          "bbox_2340": [
+            263,
+            30,
+            692,
+            84
+          ],
+          "center_2340": [
+            477,
+            57
+          ],
+          "center_1920": [
+            310,
+            57
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.717,
+          "bbox_2340": [
+            1108,
+            38,
+            1210,
+            76
+          ],
+          "center_2340": [
+            1159,
+            57
+          ],
+          "center_1920": [
+            916,
+            57
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.679,
+          "bbox_2340": [
+            1236,
+            45,
+            1294,
+            72
+          ],
+          "center_2340": [
+            1265,
+            58
+          ],
+          "center_1920": [
+            1011,
+            58
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.666,
+          "bbox_2340": [
+            1482,
+            39,
+            1546,
+            74
+          ],
+          "center_2340": [
+            1514,
+            56
+          ],
+          "center_1920": [
+            1232,
+            56
+          ]
+        },
+        {
+          "text": "R",
+          "confidence": 0.487,
+          "bbox_2340": [
+            1649,
+            48,
+            1673,
+            66
+          ],
+          "center_2340": [
+            1661,
+            57
+          ],
+          "center_1920": [
+            1363,
+            57
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.897,
+          "bbox_2340": [
+            1720,
+            42,
+            1858,
+            72
+          ],
+          "center_2340": [
+            1789,
+            57
+          ],
+          "center_1920": [
+            1476,
+            57
+          ]
+        },
+        {
+          "text": "644,160",
+          "confidence": 0.77,
+          "bbox_2340": [
+            2036,
+            42,
+            2140,
+            72
+          ],
+          "center_2340": [
+            2088,
+            57
+          ],
+          "center_1920": [
+            1742,
+            57
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.819,
+          "bbox_2340": [
+            1360,
+            81,
+            1454,
+            111
+          ],
+          "center_2340": [
+            1407,
+            96
+          ],
+          "center_1920": [
+            1137,
+            96
+          ]
+        },
+        {
+          "text": "Select a team and items you want to use for the battle.",
+          "confidence": 0.894,
+          "bbox_2340": [
+            500,
+            178,
+            1913,
+            230
+          ],
+          "center_2340": [
+            1206,
+            204
+          ],
+          "center_1920": [
+            958,
+            204
+          ]
+        },
+        {
+          "text": "Team1",
+          "confidence": 0.81,
+          "bbox_2340": [
+            1056,
+            320,
+            1181,
+            360
+          ],
+          "center_2340": [
+            1118,
+            340
+          ],
+          "center_1920": [
+            880,
+            340
+          ]
+        },
+        {
+          "text": "MYTEAM",
+          "confidence": 0.846,
+          "bbox_2340": [
+            500,
+            356,
+            644,
+            388
+          ],
+          "center_2340": [
+            572,
+            372
+          ],
+          "center_1920": [
+            395,
+            372
+          ]
+        },
+        {
+          "text": "V.240",
+          "confidence": 0.63,
+          "bbox_2340": [
+            500,
+            519,
+            590,
+            550
+          ],
+          "center_2340": [
+            545,
+            534
+          ],
+          "center_1920": [
+            371,
+            534
+          ]
+        },
+        {
+          "text": "-V.240",
+          "confidence": 0.519,
+          "bbox_2340": [
+            644,
+            519,
+            737,
+            550
+          ],
+          "center_2340": [
+            690,
+            534
+          ],
+          "center_1920": [
+            500,
+            534
+          ]
+        },
+        {
+          "text": "Lv.140",
+          "confidence": 0.674,
+          "bbox_2340": [
+            790,
+            518,
+            884,
+            554
+          ],
+          "center_2340": [
+            837,
+            536
+          ],
+          "center_1920": [
+            630,
+            536
+          ]
+        },
+        {
+          "text": "LV140",
+          "confidence": 0.629,
+          "bbox_2340": [
+            938,
+            516,
+            1036,
+            554
+          ],
+          "center_2340": [
+            987,
+            535
+          ],
+          "center_1920": [
+            764,
+            535
+          ]
+        },
+        {
+          "text": "LV.140",
+          "confidence": 0.711,
+          "bbox_2340": [
+            1084,
+            518,
+            1184,
+            552
+          ],
+          "center_2340": [
+            1134,
+            535
+          ],
+          "center_1920": [
+            894,
+            535
+          ]
+        },
+        {
+          "text": "Lv.135",
+          "confidence": 0.775,
+          "bbox_2340": [
+            1390,
+            519,
+            1478,
+            550
+          ],
+          "center_2340": [
+            1434,
+            534
+          ],
+          "center_1920": [
+            1161,
+            534
+          ]
+        },
+        {
+          "text": "Lv.120",
+          "confidence": 0.807,
+          "bbox_2340": [
+            1538,
+            519,
+            1630,
+            550
+          ],
+          "center_2340": [
+            1584,
+            534
+          ],
+          "center_1920": [
+            1294,
+            534
+          ]
+        },
+        {
+          "text": "LV.97",
+          "confidence": 0.697,
+          "bbox_2340": [
+            1842,
+            522,
+            1914,
+            548
+          ],
+          "center_2340": [
+            1878,
+            535
+          ],
+          "center_1920": [
+            1556,
+            535
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.73,
+          "bbox_2340": [
+            528,
+            772,
+            642,
+            826
+          ],
+          "center_2340": [
+            585,
+            799
+          ],
+          "center_1920": [
+            406,
+            799
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.794,
+          "bbox_2340": [
+            918,
+            774,
+            1032,
+            825
+          ],
+          "center_2340": [
+            975,
+            799
+          ],
+          "center_1920": [
+            753,
+            799
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.795,
+          "bbox_2340": [
+            1307,
+            772,
+            1421,
+            826
+          ],
+          "center_2340": [
+            1364,
+            799
+          ],
+          "center_1920": [
+            1099,
+            799
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.793,
+          "bbox_2340": [
+            1694,
+            774,
+            1810,
+            826
+          ],
+          "center_2340": [
+            1752,
+            800
+          ],
+          "center_1920": [
+            1444,
+            800
+          ]
+        },
+        {
+          "text": "AUTO",
+          "confidence": 0.793,
+          "bbox_2340": [
+            629,
+            932,
+            722,
+            974
+          ],
+          "center_2340": [
+            675,
+            953
+          ],
+          "center_1920": [
+            486,
+            953
+          ]
+        },
+        {
+          "text": "NEXT",
+          "confidence": 0.796,
+          "bbox_2340": [
+            1121,
+            920,
+            1289,
+            981
+          ],
+          "center_2340": [
+            1205,
+            950
+          ],
+          "center_1920": [
+            957,
+            950
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_19_01m12s58_friend_battle_team_item_setup.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_19_01m12s58_friend_battle_team_item_setup.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 20,
+      "screen_type": "Friend Battle: Team & Item Setup",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 76.02,
+      "end_sec": 77.89,
+      "duration_sec": 1.87,
+      "keyframe_sec": 76.54,
+      "keyframe_time": "01:16.54",
+      "keyframe_frame_no": 4410,
+      "sharpness": 4301.0,
+      "keyframe_file": "keyframes/state_20_01m16s54_friend_battle_team_item_setup.png",
+      "visible_buttons": [
+        "MYTEAM (572,372)",
+        "Free (586,799)",
+        "Free (975,799)",
+        "Free (1364,799)",
+        "Free (1752,800)",
+        "AUTO (674,953)",
+        "NEXT (1205,950)"
+      ],
+      "ocr_summary": [
+        "FRIENDBATTLE",
+        "10/10",
+        "max",
+        "140",
+        "50,503,236",
+        "644,160",
+        "EVENT",
+        "Select a team and items you want to use for the battle.",
+        "Team1",
+        "MYTEAM",
+        "V.240",
+        "-V.240",
+        "Lv.140",
+        "LV140",
+        "LV.140",
+        "v.215"
+      ],
+      "ocr": [
+        {
+          "text": "FRIENDBATTLE",
+          "confidence": 0.899,
+          "bbox_2340": [
+            263,
+            30,
+            692,
+            84
+          ],
+          "center_2340": [
+            477,
+            57
+          ],
+          "center_1920": [
+            310,
+            57
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.717,
+          "bbox_2340": [
+            1108,
+            38,
+            1210,
+            76
+          ],
+          "center_2340": [
+            1159,
+            57
+          ],
+          "center_1920": [
+            916,
+            57
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.657,
+          "bbox_2340": [
+            1236,
+            45,
+            1294,
+            72
+          ],
+          "center_2340": [
+            1265,
+            58
+          ],
+          "center_1920": [
+            1011,
+            58
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.666,
+          "bbox_2340": [
+            1482,
+            39,
+            1546,
+            74
+          ],
+          "center_2340": [
+            1514,
+            56
+          ],
+          "center_1920": [
+            1232,
+            56
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.866,
+          "bbox_2340": [
+            1718,
+            40,
+            1856,
+            70
+          ],
+          "center_2340": [
+            1787,
+            55
+          ],
+          "center_1920": [
+            1475,
+            55
+          ]
+        },
+        {
+          "text": "644,160",
+          "confidence": 0.772,
+          "bbox_2340": [
+            2036,
+            42,
+            2140,
+            72
+          ],
+          "center_2340": [
+            2088,
+            57
+          ],
+          "center_1920": [
+            1742,
+            57
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.819,
+          "bbox_2340": [
+            1360,
+            81,
+            1454,
+            111
+          ],
+          "center_2340": [
+            1407,
+            96
+          ],
+          "center_1920": [
+            1137,
+            96
+          ]
+        },
+        {
+          "text": "Select a team and items you want to use for the battle.",
+          "confidence": 0.894,
+          "bbox_2340": [
+            500,
+            178,
+            1913,
+            230
+          ],
+          "center_2340": [
+            1206,
+            204
+          ],
+          "center_1920": [
+            958,
+            204
+          ]
+        },
+        {
+          "text": "Team1",
+          "confidence": 0.81,
+          "bbox_2340": [
+            1056,
+            320,
+            1181,
+            360
+          ],
+          "center_2340": [
+            1118,
+            340
+          ],
+          "center_1920": [
+            880,
+            340
+          ]
+        },
+        {
+          "text": "MYTEAM",
+          "confidence": 0.845,
+          "bbox_2340": [
+            500,
+            356,
+            644,
+            388
+          ],
+          "center_2340": [
+            572,
+            372
+          ],
+          "center_1920": [
+            395,
+            372
+          ]
+        },
+        {
+          "text": "V.240",
+          "confidence": 0.629,
+          "bbox_2340": [
+            500,
+            519,
+            590,
+            550
+          ],
+          "center_2340": [
+            545,
+            534
+          ],
+          "center_1920": [
+            371,
+            534
+          ]
+        },
+        {
+          "text": "-V.240",
+          "confidence": 0.518,
+          "bbox_2340": [
+            644,
+            519,
+            737,
+            550
+          ],
+          "center_2340": [
+            690,
+            534
+          ],
+          "center_1920": [
+            500,
+            534
+          ]
+        },
+        {
+          "text": "Lv.140",
+          "confidence": 0.675,
+          "bbox_2340": [
+            790,
+            518,
+            884,
+            554
+          ],
+          "center_2340": [
+            837,
+            536
+          ],
+          "center_1920": [
+            630,
+            536
+          ]
+        },
+        {
+          "text": "LV140",
+          "confidence": 0.627,
+          "bbox_2340": [
+            938,
+            516,
+            1036,
+            554
+          ],
+          "center_2340": [
+            987,
+            535
+          ],
+          "center_1920": [
+            764,
+            535
+          ]
+        },
+        {
+          "text": "LV.140",
+          "confidence": 0.712,
+          "bbox_2340": [
+            1084,
+            518,
+            1184,
+            552
+          ],
+          "center_2340": [
+            1134,
+            535
+          ],
+          "center_1920": [
+            894,
+            535
+          ]
+        },
+        {
+          "text": "v.215",
+          "confidence": 0.577,
+          "bbox_2340": [
+            1246,
+            519,
+            1326,
+            548
+          ],
+          "center_2340": [
+            1286,
+            533
+          ],
+          "center_1920": [
+            1029,
+            533
+          ]
+        },
+        {
+          "text": "Lv.135",
+          "confidence": 0.776,
+          "bbox_2340": [
+            1390,
+            519,
+            1478,
+            550
+          ],
+          "center_2340": [
+            1434,
+            534
+          ],
+          "center_1920": [
+            1161,
+            534
+          ]
+        },
+        {
+          "text": "Lv.120",
+          "confidence": 0.807,
+          "bbox_2340": [
+            1538,
+            519,
+            1630,
+            550
+          ],
+          "center_2340": [
+            1584,
+            534
+          ],
+          "center_1920": [
+            1294,
+            534
+          ]
+        },
+        {
+          "text": "LV.97",
+          "confidence": 0.695,
+          "bbox_2340": [
+            1842,
+            522,
+            1914,
+            548
+          ],
+          "center_2340": [
+            1878,
+            535
+          ],
+          "center_1920": [
+            1556,
+            535
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.789,
+          "bbox_2340": [
+            530,
+            772,
+            642,
+            826
+          ],
+          "center_2340": [
+            586,
+            799
+          ],
+          "center_1920": [
+            407,
+            799
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.794,
+          "bbox_2340": [
+            918,
+            774,
+            1032,
+            825
+          ],
+          "center_2340": [
+            975,
+            799
+          ],
+          "center_1920": [
+            753,
+            799
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.795,
+          "bbox_2340": [
+            1307,
+            772,
+            1421,
+            826
+          ],
+          "center_2340": [
+            1364,
+            799
+          ],
+          "center_1920": [
+            1099,
+            799
+          ]
+        },
+        {
+          "text": "Free",
+          "confidence": 0.7,
+          "bbox_2340": [
+            1694,
+            774,
+            1810,
+            826
+          ],
+          "center_2340": [
+            1752,
+            800
+          ],
+          "center_1920": [
+            1444,
+            800
+          ]
+        },
+        {
+          "text": "AUTO",
+          "confidence": 0.745,
+          "bbox_2340": [
+            628,
+            932,
+            720,
+            975
+          ],
+          "center_2340": [
+            674,
+            953
+          ],
+          "center_1920": [
+            485,
+            953
+          ]
+        },
+        {
+          "text": "NEXT",
+          "confidence": 0.796,
+          "bbox_2340": [
+            1121,
+            920,
+            1289,
+            981
+          ],
+          "center_2340": [
+            1205,
+            950
+          ],
+          "center_1920": [
+            957,
+            950
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_20_01m16s54_friend_battle_team_item_setup.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_20_01m16s54_friend_battle_team_item_setup.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 21,
+      "screen_type": "Friend Battle: Guardian Setup",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 78.1,
+      "end_sec": 82.69,
+      "duration_sec": 4.59,
+      "keyframe_sec": 80.81,
+      "keyframe_time": "01:20.81",
+      "keyframe_frame_no": 4656,
+      "sharpness": 2765.6,
+      "keyframe_file": "keyframes/state_21_01m20s81_friend_battle_guardian_setup.png",
+      "visible_buttons": [
+        "START (1629,951)",
+        "FREE (688,998)"
+      ],
+      "ocr_summary": [
+        "FRIENDBATTLE",
+        "10/10",
+        "max",
+        "140",
+        "50,503,236",
+        "644.160",
+        "EVENT",
+        "Lv.31",
+        "Lv.39",
+        "Picco",
+        "Condor",
+        "SRT",
+        "A guild guardian will help you",
+        "ag",
+        "to wal",
+        "in PVP!"
+      ],
+      "ocr": [
+        {
+          "text": "FRIENDBATTLE",
+          "confidence": 0.854,
+          "bbox_2340": [
+            262,
+            30,
+            690,
+            84
+          ],
+          "center_2340": [
+            476,
+            57
+          ],
+          "center_1920": [
+            309,
+            57
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.828,
+          "bbox_2340": [
+            1109,
+            39,
+            1208,
+            76
+          ],
+          "center_2340": [
+            1158,
+            57
+          ],
+          "center_1920": [
+            916,
+            57
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.697,
+          "bbox_2340": [
+            1236,
+            45,
+            1294,
+            72
+          ],
+          "center_2340": [
+            1265,
+            58
+          ],
+          "center_1920": [
+            1011,
+            58
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.55,
+          "bbox_2340": [
+            1482,
+            39,
+            1546,
+            72
+          ],
+          "center_2340": [
+            1514,
+            55
+          ],
+          "center_1920": [
+            1232,
+            55
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.893,
+          "bbox_2340": [
+            1720,
+            42,
+            1858,
+            72
+          ],
+          "center_2340": [
+            1789,
+            57
+          ],
+          "center_1920": [
+            1476,
+            57
+          ]
+        },
+        {
+          "text": "644.160",
+          "confidence": 0.798,
+          "bbox_2340": [
+            2036,
+            39,
+            2138,
+            74
+          ],
+          "center_2340": [
+            2087,
+            56
+          ],
+          "center_1920": [
+            1741,
+            56
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.741,
+          "bbox_2340": [
+            1361,
+            81,
+            1452,
+            111
+          ],
+          "center_2340": [
+            1406,
+            96
+          ],
+          "center_1920": [
+            1136,
+            96
+          ]
+        },
+        {
+          "text": "Lv.31",
+          "confidence": 0.821,
+          "bbox_2340": [
+            844,
+            166,
+            950,
+            208
+          ],
+          "center_2340": [
+            897,
+            187
+          ],
+          "center_1920": [
+            684,
+            187
+          ]
+        },
+        {
+          "text": "Lv.39",
+          "confidence": 0.77,
+          "bbox_2340": [
+            1354,
+            166,
+            1463,
+            207
+          ],
+          "center_2340": [
+            1408,
+            186
+          ],
+          "center_1920": [
+            1138,
+            186
+          ]
+        },
+        {
+          "text": "Picco",
+          "confidence": 0.825,
+          "bbox_2340": [
+            832,
+            216,
+            960,
+            264
+          ],
+          "center_2340": [
+            896,
+            240
+          ],
+          "center_1920": [
+            683,
+            240
+          ]
+        },
+        {
+          "text": "Condor",
+          "confidence": 0.843,
+          "bbox_2340": [
+            1326,
+            216,
+            1494,
+            264
+          ],
+          "center_2340": [
+            1410,
+            240
+          ],
+          "center_1920": [
+            1140,
+            240
+          ]
+        },
+        {
+          "text": "SRT",
+          "confidence": 0.695,
+          "bbox_2340": [
+            341,
+            326,
+            426,
+            369
+          ],
+          "center_2340": [
+            383,
+            347
+          ],
+          "center_1920": [
+            227,
+            347
+          ]
+        },
+        {
+          "text": "A guild guardian will help you",
+          "confidence": 0.912,
+          "bbox_2340": [
+            812,
+            423,
+            1572,
+            477
+          ],
+          "center_2340": [
+            1192,
+            450
+          ],
+          "center_1920": [
+            946,
+            450
+          ]
+        },
+        {
+          "text": "ag",
+          "confidence": 0.646,
+          "bbox_2340": [
+            290,
+            452,
+            352,
+            490
+          ],
+          "center_2340": [
+            321,
+            471
+          ],
+          "center_1920": [
+            172,
+            471
+          ]
+        },
+        {
+          "text": "to wal",
+          "confidence": 0.674,
+          "bbox_2340": [
+            302,
+            488,
+            420,
+            522
+          ],
+          "center_2340": [
+            361,
+            505
+          ],
+          "center_1920": [
+            207,
+            505
+          ]
+        },
+        {
+          "text": "in PVP!",
+          "confidence": 0.785,
+          "bbox_2340": [
+            814,
+            478,
+            1001,
+            524
+          ],
+          "center_2340": [
+            907,
+            501
+          ],
+          "center_1920": [
+            692,
+            501
+          ]
+        },
+        {
+          "text": "overyoy",
+          "confidence": 0.847,
+          "bbox_2340": [
+            304,
+            525,
+            450,
+            561
+          ],
+          "center_2340": [
+            377,
+            543
+          ],
+          "center_1920": [
+            221,
+            543
+          ]
+        },
+        {
+          "text": "Make a choice and go for it!",
+          "confidence": 0.873,
+          "bbox_2340": [
+            815,
+            530,
+            1526,
+            578
+          ],
+          "center_2340": [
+            1170,
+            554
+          ],
+          "center_1920": [
+            926,
+            554
+          ]
+        },
+        {
+          "text": "inPVR",
+          "confidence": 0.753,
+          "bbox_2340": [
+            320,
+            555,
+            431,
+            592
+          ],
+          "center_2340": [
+            375,
+            573
+          ],
+          "center_1920": [
+            220,
+            573
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.691,
+          "bbox_2340": [
+            821,
+            777,
+            974,
+            826
+          ],
+          "center_2340": [
+            897,
+            801
+          ],
+          "center_1920": [
+            684,
+            801
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.745,
+          "bbox_2340": [
+            1334,
+            777,
+            1487,
+            826
+          ],
+          "center_2340": [
+            1410,
+            801
+          ],
+          "center_1920": [
+            1140,
+            801
+          ]
+        },
+        {
+          "text": "X1",
+          "confidence": 0.495,
+          "bbox_2340": [
+            1408,
+            926,
+            1486,
+            970
+          ],
+          "center_2340": [
+            1447,
+            948
+          ],
+          "center_1920": [
+            1172,
+            948
+          ]
+        },
+        {
+          "text": "START",
+          "confidence": 0.816,
+          "bbox_2340": [
+            1526,
+            921,
+            1732,
+            981
+          ],
+          "center_2340": [
+            1629,
+            951
+          ],
+          "center_1920": [
+            1334,
+            951
+          ]
+        },
+        {
+          "text": "FREE",
+          "confidence": 0.792,
+          "bbox_2340": [
+            648,
+            982,
+            728,
+            1014
+          ],
+          "center_2340": [
+            688,
+            998
+          ],
+          "center_1920": [
+            498,
+            998
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_21_01m20s81_friend_battle_guardian_setup.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_21_01m20s81_friend_battle_guardian_setup.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 22,
+      "screen_type": "PVP: No Trophy Confirm",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 84.87,
+      "end_sec": 89.04,
+      "duration_sec": 4.17,
+      "keyframe_sec": 86.64,
+      "keyframe_time": "01:26.64",
+      "keyframe_frame_no": 4992,
+      "sharpness": 765.5,
+      "keyframe_file": "keyframes/state_22_01m26s64_pvp_no_trophy_confirm.png",
+      "visible_buttons": [
+        "CANCEL (1057,721)",
+        "OK (1358,721)"
+      ],
+      "ocr_summary": [
+        "FRIENDBATTLE",
+        "10/10",
+        "max",
+        "140",
+        "50,503,236",
+        "644.160",
+        "EVENT",
+        "Lv.31",
+        "Lv.39",
+        "Picco",
+        "Condor",
+        "You cannot get a",
+        "Select",
+        "trophy",
+        "a guardian",
+        "to watch"
+      ],
+      "ocr": [
+        {
+          "text": "FRIENDBATTLE",
+          "confidence": 0.886,
+          "bbox_2340": [
+            262,
+            30,
+            690,
+            84
+          ],
+          "center_2340": [
+            476,
+            57
+          ],
+          "center_1920": [
+            309,
+            57
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.748,
+          "bbox_2340": [
+            1110,
+            39,
+            1211,
+            76
+          ],
+          "center_2340": [
+            1160,
+            57
+          ],
+          "center_1920": [
+            917,
+            57
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.717,
+          "bbox_2340": [
+            1236,
+            44,
+            1289,
+            72
+          ],
+          "center_2340": [
+            1262,
+            58
+          ],
+          "center_1920": [
+            1008,
+            58
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.74,
+          "bbox_2340": [
+            1484,
+            39,
+            1546,
+            72
+          ],
+          "center_2340": [
+            1515,
+            55
+          ],
+          "center_1920": [
+            1233,
+            55
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.874,
+          "bbox_2340": [
+            1720,
+            42,
+            1858,
+            72
+          ],
+          "center_2340": [
+            1789,
+            57
+          ],
+          "center_1920": [
+            1476,
+            57
+          ]
+        },
+        {
+          "text": "644.160",
+          "confidence": 0.752,
+          "bbox_2340": [
+            2038,
+            40,
+            2140,
+            72
+          ],
+          "center_2340": [
+            2089,
+            56
+          ],
+          "center_1920": [
+            1743,
+            56
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.749,
+          "bbox_2340": [
+            1361,
+            81,
+            1452,
+            111
+          ],
+          "center_2340": [
+            1406,
+            96
+          ],
+          "center_1920": [
+            1136,
+            96
+          ]
+        },
+        {
+          "text": "Lv.31",
+          "confidence": 0.825,
+          "bbox_2340": [
+            844,
+            166,
+            950,
+            208
+          ],
+          "center_2340": [
+            897,
+            187
+          ],
+          "center_1920": [
+            684,
+            187
+          ]
+        },
+        {
+          "text": "Lv.39",
+          "confidence": 0.812,
+          "bbox_2340": [
+            1352,
+            164,
+            1464,
+            208
+          ],
+          "center_2340": [
+            1408,
+            186
+          ],
+          "center_1920": [
+            1138,
+            186
+          ]
+        },
+        {
+          "text": "Picco",
+          "confidence": 0.822,
+          "bbox_2340": [
+            833,
+            214,
+            960,
+            266
+          ],
+          "center_2340": [
+            896,
+            240
+          ],
+          "center_1920": [
+            683,
+            240
+          ]
+        },
+        {
+          "text": "Condor",
+          "confidence": 0.832,
+          "bbox_2340": [
+            1326,
+            216,
+            1494,
+            266
+          ],
+          "center_2340": [
+            1410,
+            241
+          ],
+          "center_1920": [
+            1140,
+            241
+          ]
+        },
+        {
+          "text": "You cannot get a",
+          "confidence": 0.883,
+          "bbox_2340": [
+            978,
+            357,
+            1438,
+            412
+          ],
+          "center_2340": [
+            1208,
+            384
+          ],
+          "center_1920": [
+            960,
+            384
+          ]
+        },
+        {
+          "text": "Select",
+          "confidence": 0.846,
+          "bbox_2340": [
+            323,
+            414,
+            436,
+            450
+          ],
+          "center_2340": [
+            379,
+            432
+          ],
+          "center_1920": [
+            223,
+            432
+          ]
+        },
+        {
+          "text": "trophy",
+          "confidence": 0.836,
+          "bbox_2340": [
+            1096,
+            414,
+            1286,
+            472
+          ],
+          "center_2340": [
+            1191,
+            443
+          ],
+          "center_1920": [
+            945,
+            443
+          ]
+        },
+        {
+          "text": "a guardian",
+          "confidence": 0.781,
+          "bbox_2340": [
+            292,
+            447,
+            479,
+            490
+          ],
+          "center_2340": [
+            385,
+            468
+          ],
+          "center_1920": [
+            228,
+            468
+          ]
+        },
+        {
+          "text": "to watch",
+          "confidence": 0.803,
+          "bbox_2340": [
+            304,
+            488,
+            458,
+            522
+          ],
+          "center_2340": [
+            381,
+            505
+          ],
+          "center_1920": [
+            225,
+            505
+          ]
+        },
+        {
+          "text": "from the next battle.",
+          "confidence": 0.891,
+          "bbox_2340": [
+            908,
+            470,
+            1470,
+            522
+          ],
+          "center_2340": [
+            1189,
+            496
+          ],
+          "center_1920": [
+            943,
+            496
+          ]
+        },
+        {
+          "text": "over you",
+          "confidence": 0.845,
+          "bbox_2340": [
+            305,
+            525,
+            458,
+            560
+          ],
+          "center_2340": [
+            381,
+            542
+          ],
+          "center_1920": [
+            225,
+            542
+          ]
+        },
+        {
+          "text": "Continue anyway?",
+          "confidence": 0.909,
+          "bbox_2340": [
+            954,
+            525,
+            1458,
+            580
+          ],
+          "center_2340": [
+            1206,
+            552
+          ],
+          "center_1920": [
+            958,
+            552
+          ]
+        },
+        {
+          "text": "inPVP!",
+          "confidence": 0.785,
+          "bbox_2340": [
+            320,
+            555,
+            448,
+            594
+          ],
+          "center_2340": [
+            384,
+            574
+          ],
+          "center_1920": [
+            228,
+            574
+          ]
+        },
+        {
+          "text": "CANCEL",
+          "confidence": 0.85,
+          "bbox_2340": [
+            965,
+            696,
+            1150,
+            746
+          ],
+          "center_2340": [
+            1057,
+            721
+          ],
+          "center_1920": [
+            826,
+            721
+          ]
+        },
+        {
+          "text": "OK",
+          "confidence": 0.636,
+          "bbox_2340": [
+            1319,
+            693,
+            1397,
+            750
+          ],
+          "center_2340": [
+            1358,
+            721
+          ],
+          "center_1920": [
+            1093,
+            721
+          ]
+        },
+        {
+          "text": "START",
+          "confidence": 0.82,
+          "bbox_2340": [
+            1526,
+            921,
+            1732,
+            981
+          ],
+          "center_2340": [
+            1629,
+            951
+          ],
+          "center_1920": [
+            1334,
+            951
+          ]
+        },
+        {
+          "text": "FREE",
+          "confidence": 0.776,
+          "bbox_2340": [
+            650,
+            982,
+            726,
+            1014
+          ],
+          "center_2340": [
+            688,
+            998
+          ],
+          "center_1920": [
+            498,
+            998
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_22_01m26s64_pvp_no_trophy_confirm.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_22_01m26s64_pvp_no_trophy_confirm.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 23,
+      "screen_type": "Friend Battle: Guardian Setup",
+      "is_battle": false,
+      "has_loading_spinner": true,
+      "ocr_full_res": true,
+      "start_sec": 90.91,
+      "end_sec": 92.27,
+      "duration_sec": 1.36,
+      "keyframe_sec": 91.33,
+      "keyframe_time": "01:31.33",
+      "keyframe_frame_no": 5262,
+      "sharpness": 839.4,
+      "keyframe_file": "keyframes/state_23_01m31s33_friend_battle_guardian_setup.png",
+      "visible_buttons": [
+        "START (1627,951)",
+        "FREE (688,998)"
+      ],
+      "ocr_summary": [
+        "FRIEND BATTLE",
+        "9/10 60:00",
+        "140",
+        "R",
+        "50,503,236",
+        "644.160",
+        "EVENT",
+        "Lv.31",
+        "Lv.39",
+        "Picco",
+        "Condor",
+        "Select",
+        "a guardian",
+        "to watch",
+        "over you",
+        "inPVP!"
+      ],
+      "ocr": [
+        {
+          "text": "FRIEND BATTLE",
+          "confidence": 0.887,
+          "bbox_2340": [
+            258,
+            27,
+            692,
+            86
+          ],
+          "center_2340": [
+            475,
+            56
+          ],
+          "center_1920": [
+            308,
+            56
+          ]
+        },
+        {
+          "text": "9/10 60:00",
+          "confidence": 0.857,
+          "bbox_2340": [
+            1126,
+            39,
+            1295,
+            74
+          ],
+          "center_2340": [
+            1210,
+            56
+          ],
+          "center_1920": [
+            962,
+            56
+          ]
+        },
+        {
+          "text": "140",
+          "confidence": 0.539,
+          "bbox_2340": [
+            1482,
+            39,
+            1546,
+            72
+          ],
+          "center_2340": [
+            1514,
+            55
+          ],
+          "center_1920": [
+            1232,
+            55
+          ]
+        },
+        {
+          "text": "R",
+          "confidence": 0.484,
+          "bbox_2340": [
+            1649,
+            48,
+            1673,
+            64
+          ],
+          "center_2340": [
+            1661,
+            56
+          ],
+          "center_1920": [
+            1363,
+            56
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.841,
+          "bbox_2340": [
+            1721,
+            44,
+            1856,
+            69
+          ],
+          "center_2340": [
+            1788,
+            56
+          ],
+          "center_1920": [
+            1476,
+            56
+          ]
+        },
+        {
+          "text": "644.160",
+          "confidence": 0.776,
+          "bbox_2340": [
+            2038,
+            40,
+            2140,
+            72
+          ],
+          "center_2340": [
+            2089,
+            56
+          ],
+          "center_1920": [
+            1743,
+            56
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.82,
+          "bbox_2340": [
+            1360,
+            81,
+            1454,
+            111
+          ],
+          "center_2340": [
+            1407,
+            96
+          ],
+          "center_1920": [
+            1137,
+            96
+          ]
+        },
+        {
+          "text": "Lv.31",
+          "confidence": 0.786,
+          "bbox_2340": [
+            844,
+            166,
+            950,
+            207
+          ],
+          "center_2340": [
+            897,
+            186
+          ],
+          "center_1920": [
+            684,
+            186
+          ]
+        },
+        {
+          "text": "Lv.39",
+          "confidence": 0.745,
+          "bbox_2340": [
+            1354,
+            166,
+            1464,
+            207
+          ],
+          "center_2340": [
+            1409,
+            186
+          ],
+          "center_1920": [
+            1139,
+            186
+          ]
+        },
+        {
+          "text": "Picco",
+          "confidence": 0.823,
+          "bbox_2340": [
+            832,
+            216,
+            960,
+            264
+          ],
+          "center_2340": [
+            896,
+            240
+          ],
+          "center_1920": [
+            683,
+            240
+          ]
+        },
+        {
+          "text": "Condor",
+          "confidence": 0.822,
+          "bbox_2340": [
+            1326,
+            216,
+            1494,
+            264
+          ],
+          "center_2340": [
+            1410,
+            240
+          ],
+          "center_1920": [
+            1140,
+            240
+          ]
+        },
+        {
+          "text": "Select",
+          "confidence": 0.854,
+          "bbox_2340": [
+            322,
+            412,
+            440,
+            452
+          ],
+          "center_2340": [
+            381,
+            432
+          ],
+          "center_1920": [
+            225,
+            432
+          ]
+        },
+        {
+          "text": "a guardian",
+          "confidence": 0.867,
+          "bbox_2340": [
+            290,
+            446,
+            479,
+            490
+          ],
+          "center_2340": [
+            384,
+            468
+          ],
+          "center_1920": [
+            228,
+            468
+          ]
+        },
+        {
+          "text": "to watch",
+          "confidence": 0.797,
+          "bbox_2340": [
+            304,
+            488,
+            458,
+            520
+          ],
+          "center_2340": [
+            381,
+            504
+          ],
+          "center_1920": [
+            225,
+            504
+          ]
+        },
+        {
+          "text": "over you",
+          "confidence": 0.837,
+          "bbox_2340": [
+            304,
+            525,
+            458,
+            560
+          ],
+          "center_2340": [
+            381,
+            542
+          ],
+          "center_1920": [
+            225,
+            542
+          ]
+        },
+        {
+          "text": "inPVP!",
+          "confidence": 0.768,
+          "bbox_2340": [
+            320,
+            555,
+            449,
+            594
+          ],
+          "center_2340": [
+            384,
+            574
+          ],
+          "center_1920": [
+            228,
+            574
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.759,
+          "bbox_2340": [
+            821,
+            776,
+            976,
+            826
+          ],
+          "center_2340": [
+            898,
+            801
+          ],
+          "center_1920": [
+            684,
+            801
+          ]
+        },
+        {
+          "text": "10/10",
+          "confidence": 0.752,
+          "bbox_2340": [
+            1334,
+            777,
+            1488,
+            826
+          ],
+          "center_2340": [
+            1411,
+            801
+          ],
+          "center_1920": [
+            1140,
+            801
+          ]
+        },
+        {
+          "text": "START",
+          "confidence": 0.781,
+          "bbox_2340": [
+            1523,
+            921,
+            1732,
+            981
+          ],
+          "center_2340": [
+            1627,
+            951
+          ],
+          "center_1920": [
+            1332,
+            951
+          ]
+        },
+        {
+          "text": "FREE",
+          "confidence": 0.792,
+          "bbox_2340": [
+            648,
+            982,
+            728,
+            1014
+          ],
+          "center_2340": [
+            688,
+            998
+          ],
+          "center_1920": [
+            498,
+            998
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_23_01m31s33_friend_battle_guardian_setup.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_23_01m31s33_friend_battle_guardian_setup.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 24,
+      "screen_type": "Battle Gameplay HUD",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 94.56,
+      "end_sec": 94.77,
+      "duration_sec": 0.21,
+      "keyframe_sec": 94.66,
+      "keyframe_time": "01:34.66",
+      "keyframe_frame_no": 5454,
+      "sharpness": 3290.4,
+      "keyframe_file": "keyframes/state_24_01m34s66_battle_gameplay_hud.png",
+      "visible_buttons": [
+        "AUTO (2203,321)",
+        "X2 (2200,463)"
+      ],
+      "ocr_summary": [
+        "609aa5d2",
+        "28",
+        "VS",
+        "LV.40JAMES",
+        "1388/2800",
+        "AUTO",
+        "100%",
+        "X2",
+        "Lv.3",
+        "MISSILE",
+        "1103",
+        "1014",
+        "851",
+        "324",
+        "778",
+        "肉1560"
+      ],
+      "ocr": [
+        {
+          "text": "609aa5d2",
+          "confidence": 0.849,
+          "bbox_2340": [
+            654,
+            21,
+            830,
+            60
+          ],
+          "center_2340": [
+            742,
+            40
+          ],
+          "center_1920": [
+            546,
+            40
+          ]
+        },
+        {
+          "text": "28",
+          "confidence": 0.666,
+          "bbox_2340": [
+            942,
+            33,
+            976,
+            54
+          ],
+          "center_2340": [
+            959,
+            43
+          ],
+          "center_1920": [
+            739,
+            43
+          ]
+        },
+        {
+          "text": "VS",
+          "confidence": 0.549,
+          "bbox_2340": [
+            1172,
+            27,
+            1241,
+            80
+          ],
+          "center_2340": [
+            1206,
+            53
+          ],
+          "center_1920": [
+            958,
+            53
+          ]
+        },
+        {
+          "text": "LV.40JAMES",
+          "confidence": 0.826,
+          "bbox_2340": [
+            1438,
+            22,
+            1654,
+            57
+          ],
+          "center_2340": [
+            1546,
+            39
+          ],
+          "center_1920": [
+            1260,
+            39
+          ]
+        },
+        {
+          "text": "1388/2800",
+          "confidence": 0.785,
+          "bbox_2340": [
+            1678,
+            136,
+            2117,
+            204
+          ],
+          "center_2340": [
+            1897,
+            170
+          ],
+          "center_1920": [
+            1572,
+            170
+          ]
+        },
+        {
+          "text": "AUTO",
+          "confidence": 0.706,
+          "bbox_2340": [
+            2158,
+            303,
+            2248,
+            340
+          ],
+          "center_2340": [
+            2203,
+            321
+          ],
+          "center_1920": [
+            1844,
+            321
+          ]
+        },
+        {
+          "text": "100%",
+          "confidence": 0.751,
+          "bbox_2340": [
+            281,
+            342,
+            370,
+            372
+          ],
+          "center_2340": [
+            325,
+            357
+          ],
+          "center_1920": [
+            175,
+            357
+          ]
+        },
+        {
+          "text": "X2",
+          "confidence": 0.485,
+          "bbox_2340": [
+            2165,
+            441,
+            2236,
+            486
+          ],
+          "center_2340": [
+            2200,
+            463
+          ],
+          "center_1920": [
+            1842,
+            463
+          ]
+        },
+        {
+          "text": "Lv.3",
+          "confidence": 0.779,
+          "bbox_2340": [
+            1864,
+            933,
+            1960,
+            981
+          ],
+          "center_2340": [
+            1912,
+            957
+          ],
+          "center_1920": [
+            1586,
+            957
+          ]
+        },
+        {
+          "text": "MISSILE",
+          "confidence": 0.787,
+          "bbox_2340": [
+            478,
+            1006,
+            612,
+            1042
+          ],
+          "center_2340": [
+            545,
+            1024
+          ],
+          "center_1920": [
+            371,
+            1024
+          ]
+        },
+        {
+          "text": "1103",
+          "confidence": 0.753,
+          "bbox_2340": [
+            779,
+            1002,
+            860,
+            1034
+          ],
+          "center_2340": [
+            819,
+            1018
+          ],
+          "center_1920": [
+            614,
+            1018
+          ]
+        },
+        {
+          "text": "1014",
+          "confidence": 0.8,
+          "bbox_2340": [
+            988,
+            1000,
+            1062,
+            1034
+          ],
+          "center_2340": [
+            1025,
+            1017
+          ],
+          "center_1920": [
+            797,
+            1017
+          ]
+        },
+        {
+          "text": "851",
+          "confidence": 0.722,
+          "bbox_2340": [
+            1190,
+            1000,
+            1247,
+            1034
+          ],
+          "center_2340": [
+            1218,
+            1017
+          ],
+          "center_1920": [
+            969,
+            1017
+          ]
+        },
+        {
+          "text": "324",
+          "confidence": 0.739,
+          "bbox_2340": [
+            1384,
+            1002,
+            1454,
+            1035
+          ],
+          "center_2340": [
+            1419,
+            1018
+          ],
+          "center_1920": [
+            1148,
+            1018
+          ]
+        },
+        {
+          "text": "778",
+          "confidence": 0.722,
+          "bbox_2340": [
+            1594,
+            1002,
+            1660,
+            1034
+          ],
+          "center_2340": [
+            1627,
+            1018
+          ],
+          "center_1920": [
+            1332,
+            1018
+          ]
+        },
+        {
+          "text": "肉1560",
+          "confidence": 0.612,
+          "bbox_2340": [
+            1806,
+            1005,
+            1926,
+            1041
+          ],
+          "center_2340": [
+            1866,
+            1023
+          ],
+          "center_1920": [
+            1545,
+            1023
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena",
+        "00_common_lobby_and_popups"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_24_01m34s66_battle_gameplay_hud.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_24_01m34s66_battle_gameplay_hud.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 25,
+      "screen_type": "Battle Gameplay HUD",
+      "is_battle": true,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 98.1,
+      "end_sec": 98.62,
+      "duration_sec": 0.52,
+      "keyframe_sec": 98.51,
+      "keyframe_time": "01:38.51",
+      "keyframe_frame_no": 5676,
+      "sharpness": 2943.3,
+      "keyframe_file": "keyframes/state_25_01m38s51_battle_gameplay_hud.png",
+      "visible_buttons": [
+        "AUTO (2203,321)",
+        "x2 (2199,463)"
+      ],
+      "ocr_summary": [
+        "609aa5d2",
+        "28",
+        "VS",
+        "LVv.40JAMES",
+        "185/2950",
+        "AUTO",
+        "100%",
+        "x2",
+        "Lv.4",
+        "MISSILE",
+        "1103",
+        "1650"
+      ],
+      "ocr": [
+        {
+          "text": "609aa5d2",
+          "confidence": 0.786,
+          "bbox_2340": [
+            653,
+            21,
+            830,
+            60
+          ],
+          "center_2340": [
+            741,
+            40
+          ],
+          "center_1920": [
+            545,
+            40
+          ]
+        },
+        {
+          "text": "28",
+          "confidence": 0.666,
+          "bbox_2340": [
+            942,
+            33,
+            976,
+            54
+          ],
+          "center_2340": [
+            959,
+            43
+          ],
+          "center_1920": [
+            739,
+            43
+          ]
+        },
+        {
+          "text": "VS",
+          "confidence": 0.585,
+          "bbox_2340": [
+            1172,
+            27,
+            1241,
+            80
+          ],
+          "center_2340": [
+            1206,
+            53
+          ],
+          "center_1920": [
+            958,
+            53
+          ]
+        },
+        {
+          "text": "LVv.40JAMES",
+          "confidence": 0.775,
+          "bbox_2340": [
+            1438,
+            24,
+            1654,
+            58
+          ],
+          "center_2340": [
+            1546,
+            41
+          ],
+          "center_1920": [
+            1260,
+            41
+          ]
+        },
+        {
+          "text": "185/2950",
+          "confidence": 0.781,
+          "bbox_2340": [
+            1721,
+            140,
+            2117,
+            204
+          ],
+          "center_2340": [
+            1919,
+            172
+          ],
+          "center_1920": [
+            1592,
+            172
+          ]
+        },
+        {
+          "text": "AUTO",
+          "confidence": 0.756,
+          "bbox_2340": [
+            2158,
+            303,
+            2248,
+            340
+          ],
+          "center_2340": [
+            2203,
+            321
+          ],
+          "center_1920": [
+            1844,
+            321
+          ]
+        },
+        {
+          "text": "100%",
+          "confidence": 0.717,
+          "bbox_2340": [
+            282,
+            344,
+            366,
+            370
+          ],
+          "center_2340": [
+            324,
+            357
+          ],
+          "center_1920": [
+            174,
+            357
+          ]
+        },
+        {
+          "text": "x2",
+          "confidence": 0.513,
+          "bbox_2340": [
+            2165,
+            441,
+            2234,
+            486
+          ],
+          "center_2340": [
+            2199,
+            463
+          ],
+          "center_1920": [
+            1841,
+            463
+          ]
+        },
+        {
+          "text": "Lv.4",
+          "confidence": 0.753,
+          "bbox_2340": [
+            1864,
+            934,
+            1966,
+            981
+          ],
+          "center_2340": [
+            1915,
+            957
+          ],
+          "center_1920": [
+            1588,
+            957
+          ]
+        },
+        {
+          "text": "MISSILE",
+          "confidence": 0.783,
+          "bbox_2340": [
+            478,
+            1006,
+            612,
+            1042
+          ],
+          "center_2340": [
+            545,
+            1024
+          ],
+          "center_1920": [
+            371,
+            1024
+          ]
+        },
+        {
+          "text": "1103",
+          "confidence": 0.758,
+          "bbox_2340": [
+            780,
+            1002,
+            858,
+            1034
+          ],
+          "center_2340": [
+            819,
+            1018
+          ],
+          "center_1920": [
+            614,
+            1018
+          ]
+        },
+        {
+          "text": "1650",
+          "confidence": 0.789,
+          "bbox_2340": [
+            1828,
+            1005,
+            1926,
+            1041
+          ],
+          "center_2340": [
+            1877,
+            1023
+          ],
+          "center_1920": [
+            1555,
+            1023
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena",
+        "00_common_lobby_and_popups"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_25_01m38s51_battle_gameplay_hud.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_25_01m38s51_battle_gameplay_hud.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 26,
+      "screen_type": "PVP / Friend Battle Result (WIN)",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 111.01,
+      "end_sec": 116.95,
+      "duration_sec": 5.94,
+      "keyframe_sec": 113.82,
+      "keyframe_time": "01:53.82",
+      "keyframe_frame_no": 6558,
+      "sharpness": 3201.0,
+      "keyframe_file": "keyframes/state_26_01m53s82_pvp_friend_battle_result_win.png",
+      "visible_buttons": [],
+      "ocr_summary": [
+        "Win",
+        "WIZ",
+        "Win",
+        "Lv.28",
+        "LVv.40",
+        "609aa5d...",
+        "JAMES",
+        "BRONZE",
+        "+40",
+        "TOUCHSCREEN",
+        "If you join a guild,you can get helpfrom a Guild Guardian in battles!"
+      ],
+      "ocr": [
+        {
+          "text": "Win",
+          "confidence": 0.684,
+          "bbox_2340": [
+            550,
+            44,
+            688,
+            111
+          ],
+          "center_2340": [
+            619,
+            77
+          ],
+          "center_1920": [
+            436,
+            77
+          ]
+        },
+        {
+          "text": "WIZ",
+          "confidence": 0.56,
+          "bbox_2340": [
+            1078,
+            69,
+            1336,
+            200
+          ],
+          "center_2340": [
+            1207,
+            134
+          ],
+          "center_1920": [
+            959,
+            134
+          ]
+        },
+        {
+          "text": "Win",
+          "confidence": 0.674,
+          "bbox_2340": [
+            1724,
+            44,
+            1862,
+            111
+          ],
+          "center_2340": [
+            1793,
+            77
+          ],
+          "center_1920": [
+            1480,
+            77
+          ]
+        },
+        {
+          "text": "Lv.28",
+          "confidence": 0.772,
+          "bbox_2340": [
+            960,
+            261,
+            1085,
+            303
+          ],
+          "center_2340": [
+            1022,
+            282
+          ],
+          "center_1920": [
+            795,
+            282
+          ]
+        },
+        {
+          "text": "LVv.40",
+          "confidence": 0.649,
+          "bbox_2340": [
+            1434,
+            264,
+            1565,
+            303
+          ],
+          "center_2340": [
+            1499,
+            283
+          ],
+          "center_1920": [
+            1219,
+            283
+          ]
+        },
+        {
+          "text": "609aa5d...",
+          "confidence": 0.858,
+          "bbox_2340": [
+            896,
+            316,
+            1128,
+            364
+          ],
+          "center_2340": [
+            1012,
+            340
+          ],
+          "center_1920": [
+            786,
+            340
+          ]
+        },
+        {
+          "text": "JAMES",
+          "confidence": 0.78,
+          "bbox_2340": [
+            1436,
+            320,
+            1594,
+            362
+          ],
+          "center_2340": [
+            1515,
+            341
+          ],
+          "center_1920": [
+            1233,
+            341
+          ]
+        },
+        {
+          "text": "BRONZE",
+          "confidence": 0.848,
+          "bbox_2340": [
+            881,
+            476,
+            989,
+            506
+          ],
+          "center_2340": [
+            935,
+            491
+          ],
+          "center_1920": [
+            717,
+            491
+          ]
+        },
+        {
+          "text": "+40",
+          "confidence": 0.545,
+          "bbox_2340": [
+            1194,
+            550,
+            1307,
+            603
+          ],
+          "center_2340": [
+            1250,
+            576
+          ],
+          "center_1920": [
+            997,
+            576
+          ]
+        },
+        {
+          "text": "TOUCHSCREEN",
+          "confidence": 0.844,
+          "bbox_2340": [
+            1058,
+            944,
+            1358,
+            978
+          ],
+          "center_2340": [
+            1208,
+            961
+          ],
+          "center_1920": [
+            960,
+            961
+          ]
+        },
+        {
+          "text": "If you join a guild,you can get helpfrom a Guild Guardian in battles!",
+          "confidence": 0.884,
+          "bbox_2340": [
+            743,
+            1029,
+            1676,
+            1058
+          ],
+          "center_2340": [
+            1209,
+            1043
+          ],
+          "center_1920": [
+            961,
+            1043
+          ]
+        }
+      ],
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "primary_goal": "07_friend_battle",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_keyframe_file": "extracted/04_screen-20261210-071247/keyframes/state_26_01m53s82_pvp_friend_battle_result_win.png",
+      "by_goal_keyframe_file": "keyframes/v04_state_26_01m53s82_pvp_friend_battle_result_win.png",
+      "asset_available": true
+    }
+  ],
+  "transitions": [
+    {
+      "step_id": 16,
+      "transition_kind": "POPUP_CLOSE",
+      "from_state_id": 16,
+      "to_state_id": 17,
+      "from_screen": "PVP Arena: Ranker Info",
+      "to_screen": "Friend Battle: Opponent List",
+      "action_description": "Tutup/dismiss popup [PVP Arena: Ranker Info] -> lanjut ke [Friend Battle: Opponent List]",
+      "before_sec": 62.69,
+      "before_time": "01:02.69",
+      "before_frame_no": 3612,
+      "after_sec": 64.15,
+      "after_time": "01:04.15",
+      "after_frame_no": 3696,
+      "global_diff": 107.41,
+      "local_diff": 182.02,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_16_01m02s69_before.png",
+      "after_file": "before_after/step_16_01m04s15_after.png",
+      "compare_file": "before_after/step_16_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_16_01m02s69_before.png",
+      "by_goal_before_file": "before_after/v04_step_16_01m02s69_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_16_01m04s15_after.png",
+      "by_goal_after_file": "before_after/v04_step_16_01m04s15_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_16_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_16_compare.jpg",
+      "sequence": 1,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 17,
+      "transition_kind": "BUTTON_OR_TOGGLE",
+      "from_state_id": 17,
+      "to_state_id": 18,
+      "from_screen": "Friend Battle: Opponent List",
+      "to_screen": "Friend Battle: Opponent List",
+      "action_description": "Perubahan elemen UI lokal pada area (842, 594) di [Friend Battle: Opponent List]",
+      "before_sec": 65.81,
+      "before_time": "01:05.81",
+      "before_frame_no": 3792,
+      "after_sec": 66.75,
+      "after_time": "01:06.75",
+      "after_frame_no": 3846,
+      "global_diff": 4.44,
+      "local_diff": 57.44,
+      "changed_bbox_2340": [
+        640,
+        320,
+        1044,
+        868
+      ],
+      "changed_center_2340": [
+        842,
+        594
+      ],
+      "changed_center_1920": [
+        635,
+        594
+      ],
+      "before_file": "before_after/step_17_01m05s81_before.png",
+      "after_file": "before_after/step_17_01m06s75_after.png",
+      "compare_file": "before_after/step_17_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_17_01m05s81_before.png",
+      "by_goal_before_file": "before_after/v04_step_17_01m05s81_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_17_01m06s75_after.png",
+      "by_goal_after_file": "before_after/v04_step_17_01m06s75_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_17_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_17_compare.jpg",
+      "sequence": 2,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 18,
+      "transition_kind": "SCENE_CHANGE",
+      "from_state_id": 18,
+      "to_state_id": 19,
+      "from_screen": "Friend Battle: Opponent List",
+      "to_screen": "Friend Battle: Team & Item Setup",
+      "action_description": "Navigasi / aksi dari [Friend Battle: Opponent List] -> [Friend Battle: Team & Item Setup]",
+      "before_sec": 70.4,
+      "before_time": "01:10.40",
+      "before_frame_no": 4056,
+      "after_sec": 71.54,
+      "after_time": "01:11.54",
+      "after_frame_no": 4122,
+      "global_diff": 47.78,
+      "local_diff": 189.98,
+      "changed_bbox_2340": [
+        128,
+        20,
+        2288,
+        856
+      ],
+      "changed_center_2340": [
+        1208,
+        438
+      ],
+      "changed_center_1920": [
+        960,
+        438
+      ],
+      "before_file": "before_after/step_18_01m10s40_before.png",
+      "after_file": "before_after/step_18_01m11s54_after.png",
+      "compare_file": "before_after/step_18_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_18_01m10s40_before.png",
+      "by_goal_before_file": "before_after/v04_step_18_01m10s40_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_18_01m11s54_after.png",
+      "by_goal_after_file": "before_after/v04_step_18_01m11s54_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_18_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_18_compare.jpg",
+      "sequence": 3,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 19,
+      "transition_kind": "BUTTON_OR_TOGGLE",
+      "from_state_id": 19,
+      "to_state_id": 20,
+      "from_screen": "Friend Battle: Team & Item Setup",
+      "to_screen": "Friend Battle: Team & Item Setup",
+      "action_description": "Perubahan elemen UI lokal pada area (620, 528) di [Friend Battle: Team & Item Setup]",
+      "before_sec": 75.19,
+      "before_time": "01:15.19",
+      "before_frame_no": 4332,
+      "after_sec": 76.54,
+      "after_time": "01:16.54",
+      "after_frame_no": 4410,
+      "global_diff": 0.62,
+      "local_diff": 13.7,
+      "changed_bbox_2340": [
+        484,
+        500,
+        756,
+        556
+      ],
+      "changed_center_2340": [
+        620,
+        528
+      ],
+      "changed_center_1920": [
+        437,
+        528
+      ],
+      "before_file": "before_after/step_19_01m15s19_before.png",
+      "after_file": "before_after/step_19_01m16s54_after.png",
+      "compare_file": "before_after/step_19_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_19_01m15s19_before.png",
+      "by_goal_before_file": "before_after/v04_step_19_01m15s19_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_19_01m16s54_after.png",
+      "by_goal_after_file": "before_after/v04_step_19_01m16s54_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_19_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_19_compare.jpg",
+      "sequence": 4,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 20,
+      "transition_kind": "SCENE_CHANGE",
+      "from_state_id": 20,
+      "to_state_id": 21,
+      "from_screen": "Friend Battle: Team & Item Setup",
+      "to_screen": "Friend Battle: Guardian Setup",
+      "action_description": "Navigasi / aksi dari [Friend Battle: Team & Item Setup] -> [Friend Battle: Guardian Setup]",
+      "before_sec": 77.69,
+      "before_time": "01:17.69",
+      "before_frame_no": 4476,
+      "after_sec": 78.31,
+      "after_time": "01:18.31",
+      "after_frame_no": 4512,
+      "global_diff": 118.72,
+      "local_diff": 179.22,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_20_01m17s69_before.png",
+      "after_file": "before_after/step_20_01m18s31_after.png",
+      "compare_file": "before_after/step_20_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_20_01m17s69_before.png",
+      "by_goal_before_file": "before_after/v04_step_20_01m17s69_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_20_01m18s31_after.png",
+      "by_goal_after_file": "before_after/v04_step_20_01m18s31_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_20_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_20_compare.jpg",
+      "sequence": 5,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 21,
+      "transition_kind": "POPUP_OPEN",
+      "from_state_id": 21,
+      "to_state_id": 22,
+      "from_screen": "Friend Battle: Guardian Setup",
+      "to_screen": "PVP: No Trophy Confirm",
+      "action_description": "Popup terbuka: [Friend Battle: Guardian Setup] -> [PVP: No Trophy Confirm]",
+      "before_sec": 82.48,
+      "before_time": "01:22.48",
+      "before_frame_no": 4752,
+      "after_sec": 85.39,
+      "after_time": "01:25.39",
+      "after_frame_no": 4920,
+      "global_diff": 36.51,
+      "local_diff": 121.58,
+      "changed_bbox_2340": [
+        388,
+        284,
+        1848,
+        772
+      ],
+      "changed_center_2340": [
+        1118,
+        528
+      ],
+      "changed_center_1920": [
+        880,
+        528
+      ],
+      "before_file": "before_after/step_21_01m22s48_before.png",
+      "after_file": "before_after/step_21_01m25s39_after.png",
+      "compare_file": "before_after/step_21_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_21_01m22s48_before.png",
+      "by_goal_before_file": "before_after/v04_step_21_01m22s48_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_21_01m25s39_after.png",
+      "by_goal_after_file": "before_after/v04_step_21_01m25s39_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_21_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_21_compare.jpg",
+      "sequence": 6,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 22,
+      "transition_kind": "POPUP_CLOSE",
+      "from_state_id": 22,
+      "to_state_id": 23,
+      "from_screen": "PVP: No Trophy Confirm",
+      "to_screen": "Friend Battle: Guardian Setup",
+      "action_description": "Tutup/dismiss popup [PVP: No Trophy Confirm] -> lanjut ke [Friend Battle: Guardian Setup]",
+      "before_sec": 88.73,
+      "before_time": "01:28.73",
+      "before_frame_no": 5112,
+      "after_sec": 91.33,
+      "after_time": "01:31.33",
+      "after_frame_no": 5262,
+      "global_diff": 49.17,
+      "local_diff": 101.11,
+      "changed_bbox_2340": [
+        196,
+        92,
+        1728,
+        976
+      ],
+      "changed_center_2340": [
+        962,
+        534
+      ],
+      "changed_center_1920": [
+        741,
+        534
+      ],
+      "before_file": "before_after/step_22_01m28s73_before.png",
+      "after_file": "before_after/step_22_01m31s33_after.png",
+      "compare_file": "before_after/step_22_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_22_01m28s73_before.png",
+      "by_goal_before_file": "before_after/v04_step_22_01m28s73_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_22_01m31s33_after.png",
+      "by_goal_after_file": "before_after/v04_step_22_01m31s33_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_22_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_22_compare.jpg",
+      "sequence": 7,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 23,
+      "transition_kind": "SCENE_CHANGE",
+      "from_state_id": 23,
+      "to_state_id": 24,
+      "from_screen": "Friend Battle: Guardian Setup",
+      "to_screen": "Battle Gameplay HUD",
+      "action_description": "Navigasi / aksi dari [Friend Battle: Guardian Setup] -> [Battle Gameplay HUD]",
+      "before_sec": 91.85,
+      "before_time": "01:31.85",
+      "before_frame_no": 5292,
+      "after_sec": 94.66,
+      "after_time": "01:34.66",
+      "after_frame_no": 5454,
+      "global_diff": 54.75,
+      "local_diff": 105.24,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_23_01m31s85_before.png",
+      "after_file": "before_after/step_23_01m34s66_after.png",
+      "compare_file": "before_after/step_23_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_23_01m31s85_before.png",
+      "by_goal_before_file": "before_after/v04_step_23_01m31s85_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_23_01m34s66_after.png",
+      "by_goal_after_file": "before_after/v04_step_23_01m34s66_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_23_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_23_compare.jpg",
+      "sequence": 8,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 24,
+      "transition_kind": "UI_MOVEMENT",
+      "from_state_id": 24,
+      "to_state_id": 25,
+      "from_screen": "Battle Gameplay HUD",
+      "to_screen": "Battle Gameplay HUD",
+      "action_description": "Perubahan panel / scroll / pilih banner pada [Battle Gameplay HUD]",
+      "before_sec": 94.66,
+      "before_time": "01:34.66",
+      "before_frame_no": 5454,
+      "after_sec": 98.51,
+      "after_time": "01:38.51",
+      "after_frame_no": 5676,
+      "global_diff": 12.4,
+      "local_diff": 61.58,
+      "changed_bbox_2340": [
+        256,
+        116,
+        2196,
+        1060
+      ],
+      "changed_center_2340": [
+        1226,
+        588
+      ],
+      "changed_center_1920": [
+        976,
+        588
+      ],
+      "before_file": "before_after/step_24_01m34s66_before.png",
+      "after_file": "before_after/step_24_01m38s51_after.png",
+      "compare_file": "before_after/step_24_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_24_01m34s66_before.png",
+      "by_goal_before_file": "before_after/v04_step_24_01m34s66_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_24_01m38s51_after.png",
+      "by_goal_after_file": "before_after/v04_step_24_01m38s51_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_24_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_24_compare.jpg",
+      "sequence": 9,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 25,
+      "transition_kind": "POPUP_OPEN",
+      "from_state_id": 25,
+      "to_state_id": 26,
+      "from_screen": "Battle Gameplay HUD",
+      "to_screen": "PVP / Friend Battle Result (WIN)",
+      "action_description": "Popup terbuka: [Battle Gameplay HUD] -> [PVP / Friend Battle Result (WIN)]",
+      "before_sec": 98.2,
+      "before_time": "01:38.20",
+      "before_frame_no": 5658,
+      "after_sec": 111.32,
+      "after_time": "01:51.32",
+      "after_frame_no": 6414,
+      "global_diff": 62.19,
+      "local_diff": 127.54,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_25_01m38s20_before.png",
+      "after_file": "before_after/step_25_01m51s32_after.png",
+      "compare_file": "before_after/step_25_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "07_friend_battle",
+        "06_pvp_arena"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_25_01m38s20_before.png",
+      "by_goal_before_file": "before_after/v04_step_25_01m38s20_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_25_01m51s32_after.png",
+      "by_goal_after_file": "before_after/v04_step_25_01m51s32_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_25_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_25_compare.jpg",
+      "sequence": 10,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 26,
+      "transition_kind": "POPUP_OPEN",
+      "from_state_id": 26,
+      "to_state_id": 27,
+      "from_screen": "PVP / Friend Battle Result (WIN)",
+      "to_screen": "PVP Arena: Ranker Info",
+      "action_description": "Popup terbuka: [PVP / Friend Battle Result (WIN)] -> [PVP Arena: Ranker Info]",
+      "before_sec": 116.74,
+      "before_time": "01:56.74",
+      "before_frame_no": 6726,
+      "after_sec": 118.09,
+      "after_time": "01:58.09",
+      "after_frame_no": 6804,
+      "global_diff": 64.69,
+      "local_diff": 166.79,
+      "changed_bbox_2340": [
+        148,
+        0,
+        2256,
+        1080
+      ],
+      "changed_center_2340": [
+        1202,
+        540
+      ],
+      "changed_center_1920": [
+        955,
+        540
+      ],
+      "before_file": "before_after/step_26_01m56s74_before.png",
+      "after_file": "before_after/step_26_01m58s09_after.png",
+      "compare_file": "before_after/step_26_compare.jpg",
+      "source_video_index": 4,
+      "source_video_file": "screen-20261210-071247.mp4",
+      "source_folder": "04_screen-20261210-071247",
+      "goals": [
+        "06_pvp_arena",
+        "07_friend_battle"
+      ],
+      "source_before_file": "extracted/04_screen-20261210-071247/before_after/step_26_01m56s74_before.png",
+      "by_goal_before_file": "before_after/v04_step_26_01m56s74_before.png",
+      "source_after_file": "extracted/04_screen-20261210-071247/before_after/step_26_01m58s09_after.png",
+      "by_goal_after_file": "before_after/v04_step_26_01m58s09_after.png",
+      "source_compare_file": "extracted/04_screen-20261210-071247/before_after/step_26_compare.jpg",
+      "by_goal_compare_file": "before_after/v04_step_26_compare.jpg",
+      "sequence": 11,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    }
+  ],
+  "templates": {
+    "goal": "07_friend_battle",
+    "cropped_templates": [
+      {
+        "slug": "btn_friend_battle",
+        "text": "FRIENDBATTLE",
+        "confidence": 0.875,
+        "source_video": "04_screen-20261210-071247",
+        "bbox_2340": [
+          1478,
+          763,
+          1896,
+          848
+        ],
+        "center_2340": [
+          1687,
+          805
+        ],
+        "center_1920": [
+          1386,
+          805
+        ],
+        "width": 418,
+        "height": 85,
+        "file": "btn_friend_battle.png",
+        "by_goal_file": "templates/cropped/btn_friend_battle.png",
+        "asset_available": true
+      },
+      {
+        "slug": "btn_battle",
+        "text": "BATTLE",
+        "confidence": 0.853,
+        "source_video": "04_screen-20261210-071247",
+        "bbox_2340": [
+          1550,
+          876,
+          1824,
+          965
+        ],
+        "center_2340": [
+          1687,
+          920
+        ],
+        "center_1920": [
+          1386,
+          920
+        ],
+        "width": 274,
+        "height": 89,
+        "file": "btn_battle.png",
+        "by_goal_file": "templates/cropped/btn_battle.png",
+        "asset_available": true
+      },
+      {
+        "slug": "tab_friends",
+        "text": "FRIENDS",
+        "confidence": 0.871,
+        "source_video": "05_screen-20261210-071531",
+        "bbox_2340": [
+          655,
+          176,
+          898,
+          253
+        ],
+        "center_2340": [
+          776,
+          214
+        ],
+        "center_1920": [
+          576,
+          214
+        ],
+        "width": 243,
+        "height": 77,
+        "file": "tab_friends.png",
+        "by_goal_file": "templates/cropped/tab_friends.png",
+        "asset_available": true
+      }
+    ],
+    "sprite_atlases": [
+      {
+        "atlas": "hd/friend/friend_ui",
+        "slug": "hd__friend__friend_ui",
+        "by_goal_dir": "templates/sprites/hd__friend__friend_ui",
+        "sprite_count": 21,
+        "sprites": [
+          "entry_bg.png",
+          "entry_friend_pop_bg.png",
+          "entry_friend_pop_press_bg.png",
+          "entry_friends_ch01.png",
+          "entry_none_friends_bg.png",
+          "entry_none_friends_plus.png",
+          "entry_pop_bg00.png",
+          "entry_pop_bg03.png",
+          "friends_about_help_bg.png",
+          "friends_btn_00.png",
+          "friends_point_arrow00.png",
+          "friends_point_icon00.png",
+          "friends_profile_frame02.png",
+          "friends_profile_frame03.png",
+          "invite_bg_00.png",
+          "invite_bg_01.png",
+          "invite_bg_frame00.png",
+          "invite_bg_frame01.png",
+          "invite_dot.png",
+          "invite_icon_00.png",
+          "invite_stamp.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/friend/ml_friend_locale_en",
+        "slug": "hd__friend__ml_friend_locale_en",
+        "by_goal_dir": "templates/sprites/hd__friend__ml_friend_locale_en",
+        "sprite_count": 1,
+        "sprites": [
+          "ml_invite_btn_done_en.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "pvp_popup/pvp_popup",
+        "slug": "pvp_popup__pvp_popup",
+        "by_goal_dir": "templates/sprites/pvp_popup__pvp_popup",
+        "sprite_count": 9,
+        "sprites": [
+          "back_glow1.png",
+          "back_glow2.png",
+          "particle.png",
+          "pvp_popup01_bro_bg01.png",
+          "pvp_popup01_red_bg_center01.png",
+          "pvp_popup01_red_bg_center02.png",
+          "pvp_popup01_red_bg_left.png",
+          "pvp_popup01_red_rank_shadow.png",
+          "pvp_season_start_img.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "pvp_popup/ml_pvp_popup_en",
+        "slug": "pvp_popup__ml_pvp_popup_en",
+        "by_goal_dir": "templates/sprites/pvp_popup__ml_pvp_popup_en",
+        "sprite_count": 3,
+        "sprites": [
+          "ml_pvp_popup_title_downgrade_en.png",
+          "ml_pvp_popup_title_upgrade_en.png",
+          "ml_pvp_season_result_en.png"
+        ],
+        "asset_available": true
+      }
+    ],
+    "standalone_sprites": [],
+    "counts": {
+      "cropped_templates": 3,
+      "sprites": 34
+    }
+  }
+}

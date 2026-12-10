@@ -1,0 +1,323 @@
+{
+  "goal": "08_gacha",
+  "cropped_templates": [
+    {
+      "slug": "tab_rangers",
+      "text": "RANGERS",
+      "confidence": 0.867,
+      "source_video": "06_screen-20261210-071903",
+      "bbox_2340": [
+        1530,
+        134,
+        1748,
+        205
+      ],
+      "center_2340": [
+        1639,
+        169
+      ],
+      "center_1920": [
+        1343,
+        169
+      ],
+      "width": 218,
+      "height": 71,
+      "file": "tab_rangers.png",
+      "by_goal_file": "templates/cropped/tab_rangers.png",
+      "asset_available": true
+    },
+    {
+      "slug": "tab_gear",
+      "text": "GEAR",
+      "confidence": 0.793,
+      "source_video": "06_screen-20261210-071903",
+      "bbox_2340": [
+        1778,
+        132,
+        1942,
+        206
+      ],
+      "center_2340": [
+        1860,
+        169
+      ],
+      "center_1920": [
+        1540,
+        169
+      ],
+      "width": 164,
+      "height": 74,
+      "file": "tab_gear.png",
+      "by_goal_file": "templates/cropped/tab_gear.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_skip",
+      "text": "Skip >",
+      "confidence": 0.774,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        2038,
+        939,
+        2235,
+        1036
+      ],
+      "center_2340": [
+        2136,
+        987
+      ],
+      "center_1920": [
+        1785,
+        987
+      ],
+      "width": 197,
+      "height": 97,
+      "file": "btn_skip.png",
+      "by_goal_file": "templates/cropped/btn_skip.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_once_more",
+      "text": "ONCEMORE",
+      "confidence": 0.878,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        1053,
+        830,
+        1374,
+        920
+      ],
+      "center_2340": [
+        1213,
+        875
+      ],
+      "center_1920": [
+        964,
+        875
+      ],
+      "width": 321,
+      "height": 90,
+      "file": "btn_once_more.png",
+      "by_goal_file": "templates/cropped/btn_once_more.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_go_to_team",
+      "text": "Go to Team",
+      "confidence": 0.821,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        1377,
+        838,
+        1706,
+        926
+      ],
+      "center_2340": [
+        1541,
+        882
+      ],
+      "center_1920": [
+        1256,
+        882
+      ],
+      "width": 329,
+      "height": 88,
+      "file": "btn_go_to_team.png",
+      "by_goal_file": "templates/cropped/btn_go_to_team.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_history",
+      "text": "HISTORY",
+      "confidence": 0.871,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        1756,
+        984,
+        1955,
+        1062
+      ],
+      "center_2340": [
+        1855,
+        1023
+      ],
+      "center_1920": [
+        1535,
+        1023
+      ],
+      "width": 199,
+      "height": 78,
+      "file": "btn_history.png",
+      "by_goal_file": "templates/cropped/btn_history.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_cancel",
+      "text": "CANCEL",
+      "confidence": 0.853,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        930,
+        768,
+        1187,
+        858
+      ],
+      "center_2340": [
+        1058,
+        813
+      ],
+      "center_1920": [
+        827,
+        813
+      ],
+      "width": 257,
+      "height": 90,
+      "file": "btn_cancel.png",
+      "by_goal_file": "templates/cropped/btn_cancel.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_ok",
+      "text": "OK",
+      "confidence": 0.647,
+      "source_video": "07_screen-20261210-072044",
+      "bbox_2340": [
+        764,
+        828,
+        964,
+        926
+      ],
+      "center_2340": [
+        864,
+        877
+      ],
+      "center_1920": [
+        654,
+        877
+      ],
+      "width": 200,
+      "height": 98,
+      "file": "btn_ok.png",
+      "by_goal_file": "templates/cropped/btn_ok.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_shop",
+      "text": "SHOP",
+      "confidence": 0.799,
+      "source_video": "06_screen-20261210-071903",
+      "bbox_2340": [
+        1834,
+        23,
+        1967,
+        92
+      ],
+      "center_2340": [
+        1900,
+        57
+      ],
+      "center_1920": [
+        1575,
+        57
+      ],
+      "width": 133,
+      "height": 69,
+      "file": "btn_shop.png",
+      "by_goal_file": "templates/cropped/btn_shop.png",
+      "asset_available": true
+    }
+  ],
+  "sprite_atlases": [
+    {
+      "atlas": "hd/gacha/gacha_ui",
+      "slug": "hd__gacha__gacha_ui",
+      "by_goal_dir": "templates/sprites/hd__gacha__gacha_ui",
+      "sprite_count": 16,
+      "sprites": [
+        "ga_bg00.png",
+        "ga_bg_le.png",
+        "ga_bg_none.png",
+        "ga_bg_pre.png",
+        "ga_bg_star.png",
+        "ga_gear_bg_blue.png",
+        "ga_gear_bg_gray.png",
+        "ga_img_fire.png",
+        "ga_picto_bg.png",
+        "ga_ribbon01_bg.png",
+        "ga_ribbon02_bg.png",
+        "ga_ribbon03_bg.png",
+        "ga_ribbon04_bg.png",
+        "ga_tab_off.png",
+        "ga_tab_on.png",
+        "ga_tab_star.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/gacha/gacha_play_ui",
+      "slug": "hd__gacha__gacha_play_ui",
+      "by_goal_dir": "templates/sprites/hd__gacha__gacha_play_ui",
+      "sprite_count": 28,
+      "sprites": [
+        "battle_tip_arrow.png",
+        "battle_tip_btn.png",
+        "fire_dust_p.png",
+        "ga_bg01.png",
+        "ga_bg01_b_foot.png",
+        "ga_bg02.png",
+        "ga_bg02_b_foot.png",
+        "ga_bg03.png",
+        "ga_bg_shadow.png",
+        "ga_source_ball00.png",
+        "ga_source_ball01.png",
+        "ga_source_ball02.png",
+        "ga_source_ball03.png",
+        "ga_source_ball04.png",
+        "gacha ball-back.png",
+        "gacha ball-front.png",
+        "gacha ball-lightglow.png",
+        "gacha ball-logo.png",
+        "gacha ball-prizmglow.png",
+        "gacha ball_lineglow.png",
+        "salphinx_chin_gold.png",
+        "salphinx_chin_nor.png",
+        "salphinx_foot_glow1.png",
+        "salphinx_foot_glow2.png",
+        "salphinx_logo_glow.png",
+        "star2_p.png",
+        "star3_p.png",
+        "star_p.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/gacha/gacha_play_ui2",
+      "slug": "hd__gacha__gacha_play_ui2",
+      "by_goal_dir": "templates/sprites/hd__gacha__gacha_play_ui2",
+      "sprite_count": 4,
+      "sprites": [
+        "salphinx_face_gold.png",
+        "salphinx_face_normal.png",
+        "salphinx_glow_gold.png",
+        "salphinx_glow_normal.png"
+      ],
+      "asset_available": true
+    }
+  ],
+  "standalone_sprites": [
+    {
+      "file": "gachapanel__com_btn_bl01.png",
+      "by_goal_file": "templates/sprites/_standalone/gachapanel__com_btn_bl01.png",
+      "asset_available": true
+    },
+    {
+      "file": "gachapanel__com_btn_purple.png",
+      "by_goal_file": "templates/sprites/_standalone/gachapanel__com_btn_purple.png",
+      "asset_available": true
+    }
+  ],
+  "counts": {
+    "cropped_templates": 9,
+    "sprites": 50
+  }
+}

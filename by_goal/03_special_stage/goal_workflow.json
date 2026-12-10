@@ -1,0 +1,2129 @@
+{
+  "slug": "03_special_stage",
+  "title": "Special Stage",
+  "description": "Special Stage Tutorial/Map -> Entry -> Team/Support -> Battle -> Clear.",
+  "source_videos": [
+    "01_screen-20261210-070210",
+    "02_screen-20261210-070442"
+  ],
+  "counts": {
+    "states": 7,
+    "primary_states": 7,
+    "transitions": 8,
+    "cropped_templates": 3,
+    "sprites": 86
+  },
+  "states": [
+    {
+      "state_id": 32,
+      "screen_type": "Special Stage: Tutorial",
+      "is_battle": true,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 96.72,
+      "end_sec": 96.99,
+      "duration_sec": 0.27,
+      "keyframe_sec": 96.9,
+      "keyframe_time": "01:36.90",
+      "keyframe_frame_no": 5380,
+      "sharpness": 761.9,
+      "keyframe_file": "keyframes/state_32_01m36s90_special_stage_tutorial.png",
+      "visible_buttons": [],
+      "ocr_summary": [],
+      "ocr": [],
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_32_01m36s90_special_stage_tutorial.png",
+      "by_goal_keyframe_file": "keyframes/v01_state_32_01m36s90_special_stage_tutorial.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 33,
+      "screen_type": "Special Stage: Tutorial",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 97.26,
+      "end_sec": 99.6,
+      "duration_sec": 2.34,
+      "keyframe_sec": 97.98,
+      "keyframe_time": "01:37.98",
+      "keyframe_frame_no": 5440,
+      "sharpness": 3056.0,
+      "keyframe_file": "keyframes/state_33_01m37s98_special_stage_tutorial.png",
+      "visible_buttons": [],
+      "ocr_summary": [
+        "There are so many powerful evolution materials",
+        "that help Rangers evolve on these planets!"
+      ],
+      "ocr": [
+        {
+          "text": "There are so many powerful evolution materials",
+          "confidence": 0.921,
+          "bbox_2340": [
+            510,
+            128,
+            1910,
+            190
+          ],
+          "center_2340": [
+            1210,
+            159
+          ],
+          "center_1920": [
+            962,
+            159
+          ]
+        },
+        {
+          "text": "that help Rangers evolve on these planets!",
+          "confidence": 0.877,
+          "bbox_2340": [
+            588,
+            190,
+            1832,
+            248
+          ],
+          "center_2340": [
+            1210,
+            219
+          ],
+          "center_1920": [
+            962,
+            219
+          ]
+        }
+      ],
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_33_01m37s98_special_stage_tutorial.png",
+      "by_goal_keyframe_file": "keyframes/v01_state_33_01m37s98_special_stage_tutorial.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 34,
+      "screen_type": "Special Stage: Tutorial",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 101.58,
+      "end_sec": 104.01,
+      "duration_sec": 2.43,
+      "keyframe_sec": 102.3,
+      "keyframe_time": "01:42.30",
+      "keyframe_frame_no": 5680,
+      "sharpness": 7287.1,
+      "keyframe_file": "keyframes/state_34_01m42s30_special_stage_tutorial.png",
+      "visible_buttons": [],
+      "ocr_summary": [
+        "Use them to unleashyour",
+        "Rangers'true powers!"
+      ],
+      "ocr": [
+        {
+          "text": "Use them to unleashyour",
+          "confidence": 0.862,
+          "bbox_2340": [
+            842,
+            129,
+            1571,
+            186
+          ],
+          "center_2340": [
+            1206,
+            157
+          ],
+          "center_1920": [
+            958,
+            157
+          ]
+        },
+        {
+          "text": "Rangers'true powers!",
+          "confidence": 0.889,
+          "bbox_2340": [
+            890,
+            192,
+            1530,
+            244
+          ],
+          "center_2340": [
+            1210,
+            218
+          ],
+          "center_1920": [
+            962,
+            218
+          ]
+        }
+      ],
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_34_01m42s30_special_stage_tutorial.png",
+      "by_goal_keyframe_file": "keyframes/v01_state_34_01m42s30_special_stage_tutorial.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 35,
+      "screen_type": "Special Stage: Tutorial",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 105.81,
+      "end_sec": 109.14,
+      "duration_sec": 3.33,
+      "keyframe_sec": 108.33,
+      "keyframe_time": "01:48.33",
+      "keyframe_frame_no": 6015,
+      "sharpness": 4539.8,
+      "keyframe_file": "keyframes/state_35_01m48s33_special_stage_tutorial.png",
+      "visible_buttons": [],
+      "ocr_summary": [
+        "Use them to unleashyour",
+        "Rangers'true powers!"
+      ],
+      "ocr": [
+        {
+          "text": "Use them to unleashyour",
+          "confidence": 0.862,
+          "bbox_2340": [
+            842,
+            129,
+            1571,
+            186
+          ],
+          "center_2340": [
+            1206,
+            157
+          ],
+          "center_1920": [
+            958,
+            157
+          ]
+        },
+        {
+          "text": "Rangers'true powers!",
+          "confidence": 0.889,
+          "bbox_2340": [
+            890,
+            192,
+            1530,
+            244
+          ],
+          "center_2340": [
+            1210,
+            218
+          ],
+          "center_1920": [
+            962,
+            218
+          ]
+        }
+      ],
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_35_01m48s33_special_stage_tutorial.png",
+      "by_goal_keyframe_file": "keyframes/v01_state_35_01m48s33_special_stage_tutorial.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 36,
+      "screen_type": "Special Stage: Tutorial",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 109.68,
+      "end_sec": 111.31,
+      "duration_sec": 1.63,
+      "keyframe_sec": 110.49,
+      "keyframe_time": "01:50.49",
+      "keyframe_frame_no": 6135,
+      "sharpness": 4495.1,
+      "keyframe_file": "keyframes/state_36_01m50s49_special_stage_tutorial.png",
+      "visible_buttons": [
+        "START (1889,721)"
+      ],
+      "ocr_summary": [
+        "START"
+      ],
+      "ocr": [
+        {
+          "text": "START",
+          "confidence": 0.805,
+          "bbox_2340": [
+            1655,
+            579,
+            2124,
+            864
+          ],
+          "center_2340": [
+            1889,
+            721
+          ],
+          "center_1920": [
+            1565,
+            721
+          ]
+        }
+      ],
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_36_01m50s49_special_stage_tutorial.png",
+      "by_goal_keyframe_file": "keyframes/v01_state_36_01m50s49_special_stage_tutorial.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 37,
+      "screen_type": "Special Stage Map",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 112.39,
+      "end_sec": 114.82,
+      "duration_sec": 2.43,
+      "keyframe_sec": 114.01,
+      "keyframe_time": "01:54.01",
+      "keyframe_frame_no": 6330,
+      "sharpness": 2522.2,
+      "keyframe_file": "keyframes/state_37_01m54s01_special_stage_map.png",
+      "visible_buttons": [],
+      "ocr_summary": [
+        "SPECIAL STAGE",
+        ".322",
+        "/85",
+        "max",
+        "80",
+        "R",
+        "50,497,956",
+        "EVENT",
+        "3",
+        "FIRST",
+        "FIRST",
+        "FIRST",
+        "5",
+        "FIRST",
+        "FIRST",
+        "FIRST"
+      ],
+      "ocr": [
+        {
+          "text": "SPECIAL STAGE",
+          "confidence": 0.718,
+          "bbox_2340": [
+            264,
+            27,
+            688,
+            80
+          ],
+          "center_2340": [
+            476,
+            53
+          ],
+          "center_1920": [
+            309,
+            53
+          ]
+        },
+        {
+          "text": ".322",
+          "confidence": 0.711,
+          "bbox_2340": [
+            1306,
+            34,
+            1386,
+            78
+          ],
+          "center_2340": [
+            1346,
+            56
+          ],
+          "center_1920": [
+            1083,
+            56
+          ]
+        },
+        {
+          "text": "/85",
+          "confidence": 0.486,
+          "bbox_2340": [
+            1382,
+            42,
+            1436,
+            70
+          ],
+          "center_2340": [
+            1409,
+            56
+          ],
+          "center_1920": [
+            1139,
+            56
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.747,
+          "bbox_2340": [
+            1464,
+            45,
+            1518,
+            72
+          ],
+          "center_2340": [
+            1491,
+            58
+          ],
+          "center_1920": [
+            1212,
+            58
+          ]
+        },
+        {
+          "text": "80",
+          "confidence": 0.594,
+          "bbox_2340": [
+            1727,
+            39,
+            1775,
+            74
+          ],
+          "center_2340": [
+            1751,
+            56
+          ],
+          "center_1920": [
+            1443,
+            56
+          ]
+        },
+        {
+          "text": "R",
+          "confidence": 0.495,
+          "bbox_2340": [
+            1878,
+            48,
+            1901,
+            66
+          ],
+          "center_2340": [
+            1889,
+            57
+          ],
+          "center_1920": [
+            1565,
+            57
+          ]
+        },
+        {
+          "text": "50,497,956",
+          "confidence": 0.695,
+          "bbox_2340": [
+            1949,
+            42,
+            2088,
+            72
+          ],
+          "center_2340": [
+            2018,
+            57
+          ],
+          "center_1920": [
+            1680,
+            57
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.719,
+          "bbox_2340": [
+            1590,
+            81,
+            1682,
+            111
+          ],
+          "center_2340": [
+            1636,
+            96
+          ],
+          "center_1920": [
+            1340,
+            96
+          ]
+        },
+        {
+          "text": "3",
+          "confidence": 0.499,
+          "bbox_2340": [
+            2090,
+            218,
+            2120,
+            252
+          ],
+          "center_2340": [
+            2105,
+            235
+          ],
+          "center_1920": [
+            1757,
+            235
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.823,
+          "bbox_2340": [
+            1307,
+            262,
+            1390,
+            294
+          ],
+          "center_2340": [
+            1348,
+            278
+          ],
+          "center_1920": [
+            1084,
+            278
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.828,
+          "bbox_2340": [
+            1546,
+            264,
+            1631,
+            300
+          ],
+          "center_2340": [
+            1588,
+            282
+          ],
+          "center_1920": [
+            1298,
+            282
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.824,
+          "bbox_2340": [
+            2062,
+            272,
+            2147,
+            306
+          ],
+          "center_2340": [
+            2104,
+            289
+          ],
+          "center_1920": [
+            1756,
+            289
+          ]
+        },
+        {
+          "text": "5",
+          "confidence": 0.5,
+          "bbox_2340": [
+            1730,
+            380,
+            1756,
+            412
+          ],
+          "center_2340": [
+            1743,
+            396
+          ],
+          "center_1920": [
+            1436,
+            396
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.823,
+          "bbox_2340": [
+            1157,
+            422,
+            1244,
+            452
+          ],
+          "center_2340": [
+            1200,
+            437
+          ],
+          "center_1920": [
+            953,
+            437
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.797,
+          "bbox_2340": [
+            1696,
+            434,
+            1784,
+            468
+          ],
+          "center_2340": [
+            1740,
+            451
+          ],
+          "center_1920": [
+            1433,
+            451
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.779,
+          "bbox_2340": [
+            1901,
+            434,
+            1988,
+            468
+          ],
+          "center_2340": [
+            1944,
+            451
+          ],
+          "center_1920": [
+            1614,
+            451
+          ]
+        },
+        {
+          "text": "COLLABORATION",
+          "confidence": 0.891,
+          "bbox_2340": [
+            724,
+            472,
+            881,
+            504
+          ],
+          "center_2340": [
+            802,
+            488
+          ],
+          "center_1920": [
+            599,
+            488
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.696,
+          "bbox_2340": [
+            557,
+            534,
+            656,
+            594
+          ],
+          "center_2340": [
+            606,
+            564
+          ],
+          "center_1920": [
+            425,
+            564
+          ]
+        },
+        {
+          "text": "TIME",
+          "confidence": 0.797,
+          "bbox_2340": [
+            1354,
+            658,
+            1434,
+            690
+          ],
+          "center_2340": [
+            1394,
+            674
+          ],
+          "center_1920": [
+            1125,
+            674
+          ]
+        },
+        {
+          "text": "15:59:54",
+          "confidence": 0.791,
+          "bbox_2340": [
+            1458,
+            658,
+            1588,
+            690
+          ],
+          "center_2340": [
+            1523,
+            674
+          ],
+          "center_1920": [
+            1240,
+            674
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.804,
+          "bbox_2340": [
+            1690,
+            648,
+            1780,
+            684
+          ],
+          "center_2340": [
+            1735,
+            666
+          ],
+          "center_1920": [
+            1428,
+            666
+          ]
+        },
+        {
+          "text": "MY HERO",
+          "confidence": 0.797,
+          "bbox_2340": [
+            582,
+            708,
+            856,
+            768
+          ],
+          "center_2340": [
+            719,
+            738
+          ],
+          "center_1920": [
+            525,
+            738
+          ]
+        },
+        {
+          "text": "CRIMSON",
+          "confidence": 0.865,
+          "bbox_2340": [
+            1338,
+            708,
+            1616,
+            766
+          ],
+          "center_2340": [
+            1477,
+            737
+          ],
+          "center_1920": [
+            1199,
+            737
+          ]
+        },
+        {
+          "text": "EVOLUT",
+          "confidence": 0.795,
+          "bbox_2340": [
+            2046,
+            710,
+            2285,
+            765
+          ],
+          "center_2340": [
+            2165,
+            737
+          ],
+          "center_1920": [
+            1811,
+            737
+          ]
+        },
+        {
+          "text": "ACADEMIA",
+          "confidence": 0.782,
+          "bbox_2340": [
+            558,
+            777,
+            881,
+            837
+          ],
+          "center_2340": [
+            719,
+            807
+          ],
+          "center_1920": [
+            525,
+            807
+          ]
+        },
+        {
+          "text": "VOLCANO",
+          "confidence": 0.832,
+          "bbox_2340": [
+            1330,
+            777,
+            1622,
+            832
+          ],
+          "center_2340": [
+            1476,
+            804
+          ],
+          "center_1920": [
+            1198,
+            804
+          ]
+        },
+        {
+          "text": "MINO",
+          "confidence": 0.697,
+          "bbox_2340": [
+            2146,
+            774,
+            2286,
+            837
+          ],
+          "center_2340": [
+            2216,
+            805
+          ],
+          "center_1920": [
+            1856,
+            805
+          ]
+        },
+        {
+          "text": "Easy",
+          "confidence": 0.794,
+          "bbox_2340": [
+            2200,
+            874,
+            2280,
+            915
+          ],
+          "center_2340": [
+            2240,
+            894
+          ],
+          "center_1920": [
+            1877,
+            894
+          ]
+        },
+        {
+          "text": "MY",
+          "confidence": 0.652,
+          "bbox_2340": [
+            232,
+            948,
+            276,
+            978
+          ],
+          "center_2340": [
+            254,
+            963
+          ],
+          "center_1920": [
+            112,
+            963
+          ]
+        },
+        {
+          "text": "MATERIALS",
+          "confidence": 0.854,
+          "bbox_2340": [
+            170,
+            975,
+            340,
+            1014
+          ],
+          "center_2340": [
+            255,
+            994
+          ],
+          "center_1920": [
+            113,
+            994
+          ]
+        },
+        {
+          "text": "StageEntry Time",
+          "confidence": 0.875,
+          "bbox_2340": [
+            1896,
+            974,
+            2180,
+            1006
+          ],
+          "center_2340": [
+            2038,
+            990
+          ],
+          "center_1920": [
+            1698,
+            990
+          ]
+        }
+      ],
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/01_screen-20261210-070210/keyframes/state_37_01m54s01_special_stage_map.png",
+      "by_goal_keyframe_file": "keyframes/v01_state_37_01m54s01_special_stage_map.png",
+      "asset_available": true
+    },
+    {
+      "state_id": 25,
+      "screen_type": "Special Stage Map",
+      "is_battle": false,
+      "has_loading_spinner": false,
+      "ocr_full_res": true,
+      "start_sec": 117.79,
+      "end_sec": 129.06,
+      "duration_sec": 11.27,
+      "keyframe_sec": 119.35,
+      "keyframe_time": "01:59.35",
+      "keyframe_frame_no": 6858,
+      "sharpness": 2553.5,
+      "keyframe_file": "keyframes/state_25_01m59s35_special_stage_map.png",
+      "visible_buttons": [],
+      "ocr_summary": [
+        "SPECIAL STAGE",
+        "1.321/85",
+        "max",
+        "130",
+        "R",
+        "50,503,236",
+        "EVENT",
+        "3",
+        "FIRST",
+        "FIRST",
+        "FIRST",
+        "5",
+        "FIRST",
+        "FIRST",
+        "FIRST",
+        "COLLABORATION"
+      ],
+      "ocr": [
+        {
+          "text": "SPECIAL STAGE",
+          "confidence": 0.742,
+          "bbox_2340": [
+            264,
+            28,
+            688,
+            81
+          ],
+          "center_2340": [
+            476,
+            54
+          ],
+          "center_1920": [
+            309,
+            54
+          ]
+        },
+        {
+          "text": "1.321/85",
+          "confidence": 0.742,
+          "bbox_2340": [
+            1306,
+            36,
+            1440,
+            80
+          ],
+          "center_2340": [
+            1373,
+            58
+          ],
+          "center_1920": [
+            1107,
+            58
+          ]
+        },
+        {
+          "text": "max",
+          "confidence": 0.746,
+          "bbox_2340": [
+            1464,
+            45,
+            1518,
+            72
+          ],
+          "center_2340": [
+            1491,
+            58
+          ],
+          "center_1920": [
+            1212,
+            58
+          ]
+        },
+        {
+          "text": "130",
+          "confidence": 0.7,
+          "bbox_2340": [
+            1715,
+            39,
+            1775,
+            74
+          ],
+          "center_2340": [
+            1745,
+            56
+          ],
+          "center_1920": [
+            1437,
+            56
+          ]
+        },
+        {
+          "text": "R",
+          "confidence": 0.496,
+          "bbox_2340": [
+            1878,
+            48,
+            1901,
+            68
+          ],
+          "center_2340": [
+            1889,
+            58
+          ],
+          "center_1920": [
+            1565,
+            58
+          ]
+        },
+        {
+          "text": "50,503,236",
+          "confidence": 0.859,
+          "bbox_2340": [
+            1948,
+            42,
+            2088,
+            72
+          ],
+          "center_2340": [
+            2018,
+            57
+          ],
+          "center_1920": [
+            1680,
+            57
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.719,
+          "bbox_2340": [
+            1590,
+            81,
+            1682,
+            111
+          ],
+          "center_2340": [
+            1636,
+            96
+          ],
+          "center_1920": [
+            1340,
+            96
+          ]
+        },
+        {
+          "text": "3",
+          "confidence": 0.499,
+          "bbox_2340": [
+            2090,
+            218,
+            2120,
+            252
+          ],
+          "center_2340": [
+            2105,
+            235
+          ],
+          "center_1920": [
+            1757,
+            235
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.82,
+          "bbox_2340": [
+            1307,
+            262,
+            1390,
+            294
+          ],
+          "center_2340": [
+            1348,
+            278
+          ],
+          "center_1920": [
+            1084,
+            278
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.827,
+          "bbox_2340": [
+            1546,
+            264,
+            1631,
+            300
+          ],
+          "center_2340": [
+            1588,
+            282
+          ],
+          "center_1920": [
+            1298,
+            282
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.823,
+          "bbox_2340": [
+            2062,
+            272,
+            2147,
+            306
+          ],
+          "center_2340": [
+            2104,
+            289
+          ],
+          "center_1920": [
+            1756,
+            289
+          ]
+        },
+        {
+          "text": "5",
+          "confidence": 0.499,
+          "bbox_2340": [
+            1730,
+            380,
+            1757,
+            416
+          ],
+          "center_2340": [
+            1743,
+            398
+          ],
+          "center_1920": [
+            1436,
+            398
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.819,
+          "bbox_2340": [
+            1157,
+            422,
+            1244,
+            452
+          ],
+          "center_2340": [
+            1200,
+            437
+          ],
+          "center_1920": [
+            953,
+            437
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.822,
+          "bbox_2340": [
+            1696,
+            434,
+            1784,
+            468
+          ],
+          "center_2340": [
+            1740,
+            451
+          ],
+          "center_1920": [
+            1433,
+            451
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.777,
+          "bbox_2340": [
+            1901,
+            434,
+            1988,
+            468
+          ],
+          "center_2340": [
+            1944,
+            451
+          ],
+          "center_1920": [
+            1614,
+            451
+          ]
+        },
+        {
+          "text": "COLLABORATION",
+          "confidence": 0.828,
+          "bbox_2340": [
+            724,
+            472,
+            881,
+            504
+          ],
+          "center_2340": [
+            802,
+            488
+          ],
+          "center_1920": [
+            599,
+            488
+          ]
+        },
+        {
+          "text": "EVENT",
+          "confidence": 0.699,
+          "bbox_2340": [
+            557,
+            534,
+            656,
+            594
+          ],
+          "center_2340": [
+            606,
+            564
+          ],
+          "center_1920": [
+            425,
+            564
+          ]
+        },
+        {
+          "text": "TIME",
+          "confidence": 0.792,
+          "bbox_2340": [
+            1354,
+            658,
+            1434,
+            690
+          ],
+          "center_2340": [
+            1394,
+            674
+          ],
+          "center_1920": [
+            1125,
+            674
+          ]
+        },
+        {
+          "text": "15:55:47",
+          "confidence": 0.776,
+          "bbox_2340": [
+            1458,
+            660,
+            1586,
+            690
+          ],
+          "center_2340": [
+            1522,
+            675
+          ],
+          "center_1920": [
+            1239,
+            675
+          ]
+        },
+        {
+          "text": "FIRST",
+          "confidence": 0.809,
+          "bbox_2340": [
+            1690,
+            648,
+            1778,
+            684
+          ],
+          "center_2340": [
+            1734,
+            666
+          ],
+          "center_1920": [
+            1428,
+            666
+          ]
+        },
+        {
+          "text": "MY HERO",
+          "confidence": 0.77,
+          "bbox_2340": [
+            582,
+            708,
+            856,
+            768
+          ],
+          "center_2340": [
+            719,
+            738
+          ],
+          "center_1920": [
+            525,
+            738
+          ]
+        },
+        {
+          "text": "CRIMSON",
+          "confidence": 0.866,
+          "bbox_2340": [
+            1338,
+            708,
+            1616,
+            766
+          ],
+          "center_2340": [
+            1477,
+            737
+          ],
+          "center_1920": [
+            1199,
+            737
+          ]
+        },
+        {
+          "text": "EVOLUT",
+          "confidence": 0.801,
+          "bbox_2340": [
+            2046,
+            710,
+            2285,
+            765
+          ],
+          "center_2340": [
+            2165,
+            737
+          ],
+          "center_1920": [
+            1811,
+            737
+          ]
+        },
+        {
+          "text": "ACADEMIA",
+          "confidence": 0.867,
+          "bbox_2340": [
+            557,
+            777,
+            881,
+            837
+          ],
+          "center_2340": [
+            719,
+            807
+          ],
+          "center_1920": [
+            525,
+            807
+          ]
+        },
+        {
+          "text": "VOLCANO",
+          "confidence": 0.868,
+          "bbox_2340": [
+            1330,
+            777,
+            1622,
+            831
+          ],
+          "center_2340": [
+            1476,
+            804
+          ],
+          "center_1920": [
+            1198,
+            804
+          ]
+        },
+        {
+          "text": "MINO",
+          "confidence": 0.705,
+          "bbox_2340": [
+            2146,
+            774,
+            2286,
+            837
+          ],
+          "center_2340": [
+            2216,
+            805
+          ],
+          "center_1920": [
+            1856,
+            805
+          ]
+        },
+        {
+          "text": "Easy",
+          "confidence": 0.789,
+          "bbox_2340": [
+            2200,
+            874,
+            2280,
+            915
+          ],
+          "center_2340": [
+            2240,
+            894
+          ],
+          "center_1920": [
+            1877,
+            894
+          ]
+        },
+        {
+          "text": "MY",
+          "confidence": 0.656,
+          "bbox_2340": [
+            232,
+            948,
+            276,
+            978
+          ],
+          "center_2340": [
+            254,
+            963
+          ],
+          "center_1920": [
+            112,
+            963
+          ]
+        },
+        {
+          "text": "MATERIALS",
+          "confidence": 0.857,
+          "bbox_2340": [
+            170,
+            975,
+            340,
+            1014
+          ],
+          "center_2340": [
+            255,
+            994
+          ],
+          "center_1920": [
+            113,
+            994
+          ]
+        },
+        {
+          "text": "StageEntry Time",
+          "confidence": 0.875,
+          "bbox_2340": [
+            1896,
+            974,
+            2180,
+            1006
+          ],
+          "center_2340": [
+            2038,
+            990
+          ],
+          "center_1920": [
+            1698,
+            990
+          ]
+        }
+      ],
+      "source_video_index": 2,
+      "source_video_file": "screen-20261210-070442.mp4",
+      "source_folder": "02_screen-20261210-070442",
+      "primary_goal": "03_special_stage",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_keyframe_file": "extracted/02_screen-20261210-070442/keyframes/state_25_01m59s35_special_stage_map.png",
+      "by_goal_keyframe_file": "keyframes/v02_state_25_01m59s35_special_stage_map.png",
+      "asset_available": true
+    }
+  ],
+  "transitions": [
+    {
+      "step_id": 31,
+      "transition_kind": "POPUP_CLOSE",
+      "from_state_id": 31,
+      "to_state_id": 32,
+      "from_screen": "Popup: Attendance Event",
+      "to_screen": "Special Stage: Tutorial",
+      "action_description": "Tutup/dismiss popup [Popup: Attendance Event] -> lanjut ke [Special Stage: Tutorial]",
+      "before_sec": 95.1,
+      "before_time": "01:35.10",
+      "before_frame_no": 5280,
+      "after_sec": 96.9,
+      "after_time": "01:36.90",
+      "after_frame_no": 5380,
+      "global_diff": 117.36,
+      "local_diff": 211.91,
+      "changed_bbox_2340": [
+        244,
+        0,
+        2016,
+        1080
+      ],
+      "changed_center_2340": [
+        1130,
+        540
+      ],
+      "changed_center_1920": [
+        891,
+        540
+      ],
+      "before_file": "before_after/step_31_01m35s10_before.png",
+      "after_file": "before_after/step_31_01m36s90_after.png",
+      "compare_file": "before_after/step_31_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_31_01m35s10_before.png",
+      "by_goal_before_file": "before_after/v01_step_31_01m35s10_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_31_01m36s90_after.png",
+      "by_goal_after_file": "before_after/v01_step_31_01m36s90_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_31_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_31_compare.jpg",
+      "sequence": 1,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 32,
+      "transition_kind": "POPUP_OR_PANEL_UPDATE",
+      "from_state_id": 32,
+      "to_state_id": 33,
+      "from_screen": "Special Stage: Tutorial",
+      "to_screen": "Special Stage: Tutorial",
+      "action_description": "Perubahan panel / scroll / pilih banner pada [Special Stage: Tutorial]",
+      "before_sec": 96.81,
+      "before_time": "01:36.81",
+      "before_frame_no": 5375,
+      "after_sec": 97.44,
+      "after_time": "01:37.44",
+      "after_frame_no": 5410,
+      "global_diff": 48.1,
+      "local_diff": 198.45,
+      "changed_bbox_2340": [
+        436,
+        44,
+        1980,
+        328
+      ],
+      "changed_center_2340": [
+        1208,
+        186
+      ],
+      "changed_center_1920": [
+        960,
+        186
+      ],
+      "before_file": "before_after/step_32_01m36s81_before.png",
+      "after_file": "before_after/step_32_01m37s44_after.png",
+      "compare_file": "before_after/step_32_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_32_01m36s81_before.png",
+      "by_goal_before_file": "before_after/v01_step_32_01m36s81_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_32_01m37s44_after.png",
+      "by_goal_after_file": "before_after/v01_step_32_01m37s44_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_32_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_32_compare.jpg",
+      "sequence": 2,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 33,
+      "transition_kind": "SCENE_CHANGE",
+      "from_state_id": 33,
+      "to_state_id": 34,
+      "from_screen": "Special Stage: Tutorial",
+      "to_screen": "Special Stage: Tutorial",
+      "action_description": "Perubahan panel / scroll / pilih banner pada [Special Stage: Tutorial]",
+      "before_sec": 99.15,
+      "before_time": "01:39.15",
+      "before_frame_no": 5505,
+      "after_sec": 101.94,
+      "after_time": "01:41.94",
+      "after_frame_no": 5660,
+      "global_diff": 79.0,
+      "local_diff": 214.91,
+      "changed_bbox_2340": [
+        232,
+        0,
+        2184,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_33_01m39s15_before.png",
+      "after_file": "before_after/step_33_01m41s94_after.png",
+      "compare_file": "before_after/step_33_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_33_01m39s15_before.png",
+      "by_goal_before_file": "before_after/v01_step_33_01m39s15_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_33_01m41s94_after.png",
+      "by_goal_after_file": "before_after/v01_step_33_01m41s94_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_33_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_33_compare.jpg",
+      "sequence": 3,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 34,
+      "transition_kind": "SCENE_CHANGE",
+      "from_state_id": 34,
+      "to_state_id": 35,
+      "from_screen": "Special Stage: Tutorial",
+      "to_screen": "Special Stage: Tutorial",
+      "action_description": "Perubahan panel / scroll / pilih banner pada [Special Stage: Tutorial]",
+      "before_sec": 103.65,
+      "before_time": "01:43.65",
+      "before_frame_no": 5755,
+      "after_sec": 106.17,
+      "after_time": "01:46.17",
+      "after_frame_no": 5895,
+      "global_diff": 66.28,
+      "local_diff": 201.96,
+      "changed_bbox_2340": [
+        232,
+        0,
+        2172,
+        1080
+      ],
+      "changed_center_2340": [
+        1202,
+        540
+      ],
+      "changed_center_1920": [
+        955,
+        540
+      ],
+      "before_file": "before_after/step_34_01m43s65_before.png",
+      "after_file": "before_after/step_34_01m46s17_after.png",
+      "compare_file": "before_after/step_34_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_34_01m43s65_before.png",
+      "by_goal_before_file": "before_after/v01_step_34_01m43s65_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_34_01m46s17_after.png",
+      "by_goal_after_file": "before_after/v01_step_34_01m46s17_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_34_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_34_compare.jpg",
+      "sequence": 4,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 35,
+      "transition_kind": "UI_MOVEMENT",
+      "from_state_id": 35,
+      "to_state_id": 36,
+      "from_screen": "Special Stage: Tutorial",
+      "to_screen": "Special Stage: Tutorial",
+      "action_description": "Perubahan panel / scroll / pilih banner pada [Special Stage: Tutorial]",
+      "before_sec": 108.96,
+      "before_time": "01:48.96",
+      "before_frame_no": 6050,
+      "after_sec": 110.04,
+      "after_time": "01:50.04",
+      "after_frame_no": 6110,
+      "global_diff": 0.0,
+      "local_diff": 0.11,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_35_01m48s96_before.png",
+      "after_file": "before_after/step_35_01m50s04_after.png",
+      "compare_file": "before_after/step_35_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_35_01m48s96_before.png",
+      "by_goal_before_file": "before_after/v01_step_35_01m48s96_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_35_01m50s04_after.png",
+      "by_goal_after_file": "before_after/v01_step_35_01m50s04_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_35_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_35_compare.jpg",
+      "sequence": 5,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 36,
+      "transition_kind": "SCENE_CHANGE",
+      "from_state_id": 36,
+      "to_state_id": 37,
+      "from_screen": "Special Stage: Tutorial",
+      "to_screen": "Special Stage Map",
+      "action_description": "Navigasi / aksi dari [Special Stage: Tutorial] -> [Special Stage Map]",
+      "before_sec": 111.12,
+      "before_time": "01:51.12",
+      "before_frame_no": 6170,
+      "after_sec": 112.66,
+      "after_time": "01:52.66",
+      "after_frame_no": 6255,
+      "global_diff": 95.27,
+      "local_diff": 198.08,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1080
+      ],
+      "changed_center_2340": [
+        1208,
+        540
+      ],
+      "changed_center_1920": [
+        960,
+        540
+      ],
+      "before_file": "before_after/step_36_01m51s12_before.png",
+      "after_file": "before_after/step_36_01m52s66_after.png",
+      "compare_file": "before_after/step_36_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_36_01m51s12_before.png",
+      "by_goal_before_file": "before_after/v01_step_36_01m51s12_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_36_01m52s66_after.png",
+      "by_goal_after_file": "before_after/v01_step_36_01m52s66_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_36_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_36_compare.jpg",
+      "sequence": 6,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 37,
+      "transition_kind": "UI_MOVEMENT",
+      "from_state_id": 37,
+      "to_state_id": 38,
+      "from_screen": "Special Stage Map",
+      "to_screen": "Overlay: Quick Menu Dropdown",
+      "action_description": "Navigasi / aksi dari [Special Stage Map] -> [Overlay: Quick Menu Dropdown]",
+      "before_sec": 114.64,
+      "before_time": "01:54.64",
+      "before_frame_no": 6365,
+      "after_sec": 115.27,
+      "after_time": "01:55.27",
+      "after_frame_no": 6400,
+      "global_diff": 9.24,
+      "local_diff": 65.77,
+      "changed_bbox_2340": [
+        340,
+        116,
+        2288,
+        868
+      ],
+      "changed_center_2340": [
+        1314,
+        492
+      ],
+      "changed_center_1920": [
+        1054,
+        492
+      ],
+      "before_file": "before_after/step_37_01m54s64_before.png",
+      "after_file": "before_after/step_37_01m55s27_after.png",
+      "compare_file": "before_after/step_37_compare.jpg",
+      "source_video_index": 1,
+      "source_video_file": "screen-20261210-070210.mp4",
+      "source_folder": "01_screen-20261210-070210",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/01_screen-20261210-070210/before_after/step_37_01m54s64_before.png",
+      "by_goal_before_file": "before_after/v01_step_37_01m54s64_before.png",
+      "source_after_file": "extracted/01_screen-20261210-070210/before_after/step_37_01m55s27_after.png",
+      "by_goal_after_file": "before_after/v01_step_37_01m55s27_after.png",
+      "source_compare_file": "extracted/01_screen-20261210-070210/before_after/step_37_compare.jpg",
+      "by_goal_compare_file": "before_after/v01_step_37_compare.jpg",
+      "sequence": 7,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    },
+    {
+      "step_id": 24,
+      "transition_kind": "POPUP_OPEN",
+      "from_state_id": 24,
+      "to_state_id": 25,
+      "from_screen": "Overlay: Quick Menu Dropdown",
+      "to_screen": "Special Stage Map",
+      "action_description": "Popup terbuka: [Overlay: Quick Menu Dropdown] -> [Special Stage Map]",
+      "before_sec": 116.74,
+      "before_time": "01:56.74",
+      "before_frame_no": 6708,
+      "after_sec": 118.2,
+      "after_time": "01:58.20",
+      "after_frame_no": 6792,
+      "global_diff": 80.13,
+      "local_diff": 188.59,
+      "changed_bbox_2340": [
+        128,
+        0,
+        2288,
+        1060
+      ],
+      "changed_center_2340": [
+        1208,
+        530
+      ],
+      "changed_center_1920": [
+        960,
+        530
+      ],
+      "before_file": "before_after/step_24_01m56s74_before.png",
+      "after_file": "before_after/step_24_01m58s20_after.png",
+      "compare_file": "before_after/step_24_compare.jpg",
+      "source_video_index": 2,
+      "source_video_file": "screen-20261210-070442.mp4",
+      "source_folder": "02_screen-20261210-070442",
+      "goals": [
+        "03_special_stage"
+      ],
+      "source_before_file": "extracted/02_screen-20261210-070442/before_after/step_24_01m56s74_before.png",
+      "by_goal_before_file": "before_after/v02_step_24_01m56s74_before.png",
+      "source_after_file": "extracted/02_screen-20261210-070442/before_after/step_24_01m58s20_after.png",
+      "by_goal_after_file": "before_after/v02_step_24_01m58s20_after.png",
+      "source_compare_file": "extracted/02_screen-20261210-070442/before_after/step_24_compare.jpg",
+      "by_goal_compare_file": "before_after/v02_step_24_compare.jpg",
+      "sequence": 8,
+      "before_asset_available": true,
+      "after_asset_available": true,
+      "compare_asset_available": true
+    }
+  ],
+  "templates": {
+    "goal": "03_special_stage",
+    "cropped_templates": [
+      {
+        "slug": "btn_start",
+        "text": "START",
+        "confidence": 0.825,
+        "source_video": "02_screen-20261210-070442",
+        "bbox_2340": [
+          1598,
+          898,
+          1906,
+          1006
+        ],
+        "center_2340": [
+          1752,
+          952
+        ],
+        "center_1920": [
+          1444,
+          952
+        ],
+        "width": 308,
+        "height": 108,
+        "file": "btn_start.png",
+        "by_goal_file": "templates/cropped/btn_start.png",
+        "asset_available": true
+      },
+      {
+        "slug": "btn_next",
+        "text": "NEXT",
+        "confidence": 0.797,
+        "source_video": "02_screen-20261210-070442",
+        "bbox_2340": [
+          1082,
+          896,
+          1328,
+          1002
+        ],
+        "center_2340": [
+          1205,
+          949
+        ],
+        "center_1920": [
+          957,
+          949
+        ],
+        "width": 246,
+        "height": 106,
+        "file": "btn_next.png",
+        "by_goal_file": "templates/cropped/btn_next.png",
+        "asset_available": true
+      },
+      {
+        "slug": "btn_free",
+        "text": "FREE",
+        "confidence": 0.795,
+        "source_video": "02_screen-20261210-070442",
+        "bbox_2340": [
+          536,
+          968,
+          669,
+          1030
+        ],
+        "center_2340": [
+          602,
+          999
+        ],
+        "center_1920": [
+          421,
+          999
+        ],
+        "width": 133,
+        "height": 62,
+        "file": "btn_free.png",
+        "by_goal_file": "templates/cropped/btn_free.png",
+        "asset_available": true
+      }
+    ],
+    "sprite_atlases": [
+      {
+        "atlas": "hd/special/special_stage_entry_ui",
+        "slug": "hd__special__special_stage_entry_ui",
+        "by_goal_dir": "templates/sprites/hd__special__special_stage_entry_ui",
+        "sprite_count": 5,
+        "sprites": [
+          "specialstage_item_bg.png",
+          "specialstage_minimap_icon_01.png",
+          "specialstage_minimap_icon_02.png",
+          "specialstage_minimap_icon_03.png",
+          "specialstage_start_bg_bottom.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/special/ml_special_stage_entry_en.16",
+        "slug": "hd__special__ml_special_stage_entry_en_16",
+        "by_goal_dir": "templates/sprites/hd__special__ml_special_stage_entry_en_16",
+        "sprite_count": 1,
+        "sprites": [
+          "ml_specialstage_title_en.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/special_area/special_stage_area_ui",
+        "slug": "hd__special_area__special_stage_area_ui",
+        "by_goal_dir": "templates/sprites/hd__special_area__special_stage_area_ui",
+        "sprite_count": 23,
+        "sprites": [
+          "ml_materials_btn_txt_de.png",
+          "ml_materials_btn_txt_en.png",
+          "ml_materials_btn_txt_ja.png",
+          "ml_materials_btn_txt_th.png",
+          "ml_materials_btn_txt_tw.png",
+          "ml_specialstage_icon_event_txt_de.png",
+          "ml_specialstage_icon_event_txt_en.png",
+          "ml_specialstage_icon_event_txt_ja.png",
+          "ml_specialstage_icon_event_txt_th.png",
+          "ml_specialstage_icon_event_txt_tw.png",
+          "specialstage_btn_final.png",
+          "specialstage_btn_final01.png",
+          "specialstage_btn_normal.png",
+          "specialstage_btn_normal01.png",
+          "specialstage_btn_press_num_01.png",
+          "specialstage_btn_press_num_02.png",
+          "specialstage_btn_press_num_03.png",
+          "specialstage_btn_press_num_04.png",
+          "specialstage_btn_press_num_05.png",
+          "specialstage_icon_event.png",
+          "specialstage_materials_btn.png",
+          "specialstage_materials_icon.png",
+          "specialstage_time_of_entry_btn.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/battle/battle_clear",
+        "slug": "hd__battle__battle_clear",
+        "by_goal_dir": "templates/sprites/hd__battle__battle_clear",
+        "sprite_count": 16,
+        "sprites": [
+          "battle_boost_icon.png",
+          "battle_boost_light.png",
+          "battle_clear_bg.png",
+          "battle_clear_bg_bottom.png",
+          "battle_clear_bg_shadow.png",
+          "battle_clear_bg_top_gra.png",
+          "battle_clear_carpet.png",
+          "battle_clear_popup_bg_column.png",
+          "battle_clear_popup_coin.png",
+          "battle_img_cooltime.png",
+          "battle_img_cooltime_bg.png",
+          "fx_progress-bar_glow.png",
+          "particle_1.png",
+          "particle_2.png",
+          "particle_3.png",
+          "particle_4.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/battle/battle_clearbonus",
+        "slug": "hd__battle__battle_clearbonus",
+        "by_goal_dir": "templates/sprites/hd__battle__battle_clearbonus",
+        "sprite_count": 10,
+        "sprites": [
+          "battle_clearpopup_slot_event_bg.png",
+          "battle_clearpopup_slot_key.png",
+          "battle_clearpopup_slot_light00.png",
+          "battle_clearpopup_slot_light01.png",
+          "battle_clearpopup_slot_shadow.png",
+          "battle_clearpopup_slot_type_shadow.png",
+          "fx_roulette_a_shadow.png",
+          "ro_rangers.png",
+          "shop_coin_img03.png",
+          "shop_coin_img06.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/battle/battle_fail",
+        "slug": "hd__battle__battle_fail",
+        "by_goal_dir": "templates/sprites/hd__battle__battle_fail",
+        "sprite_count": 11,
+        "sprites": [
+          "battle_clear_bg_shadow.png",
+          "battle_clear_bg_top_gra.png",
+          "battle_clear_popup_bg_column.png",
+          "battle_img_cooltime.png",
+          "battle_img_cooltime_bg.png",
+          "battle_lose_bg.png",
+          "battle_lose_bg_bottom.png",
+          "battle_lose_flag.png",
+          "battle_tip_arrow.png",
+          "battle_tip_btn.png",
+          "particle_4.png"
+        ],
+        "asset_available": true
+      },
+      {
+        "atlas": "hd/battle/battle_result_ml",
+        "slug": "hd__battle__battle_result_ml",
+        "by_goal_dir": "templates/sprites/hd__battle__battle_result_ml",
+        "sprite_count": 20,
+        "sprites": [
+          "ml_battle_clear_exp_de.png",
+          "ml_battle_clear_exp_en.png",
+          "ml_battle_clear_exp_ja.png",
+          "ml_battle_clear_exp_th.png",
+          "ml_battle_clear_exp_tw.png",
+          "ml_battle_clear_flag_de.png",
+          "ml_battle_clear_flag_en.png",
+          "ml_battle_clear_flag_ja.png",
+          "ml_battle_clear_flag_th.png",
+          "ml_battle_clear_flag_tw.png",
+          "ml_battle_lose_failed_de.png",
+          "ml_battle_lose_failed_en.png",
+          "ml_battle_lose_failed_ja.png",
+          "ml_battle_lose_failed_th.png",
+          "ml_battle_lose_failed_tw.png",
+          "ml_battle_lose_flag_de.png",
+          "ml_battle_lose_flag_en.png",
+          "ml_battle_lose_flag_ja.png",
+          "ml_battle_lose_flag_th.png",
+          "ml_battle_lose_flag_tw.png"
+        ],
+        "asset_available": true
+      }
+    ],
+    "standalone_sprites": [],
+    "counts": {
+      "cropped_templates": 3,
+      "sprites": 86
+    }
+  }
+}

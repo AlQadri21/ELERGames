@@ -1,0 +1,157 @@
+{
+  "goal": "07_friend_battle",
+  "cropped_templates": [
+    {
+      "slug": "btn_friend_battle",
+      "text": "FRIENDBATTLE",
+      "confidence": 0.875,
+      "source_video": "04_screen-20261210-071247",
+      "bbox_2340": [
+        1478,
+        763,
+        1896,
+        848
+      ],
+      "center_2340": [
+        1687,
+        805
+      ],
+      "center_1920": [
+        1386,
+        805
+      ],
+      "width": 418,
+      "height": 85,
+      "file": "btn_friend_battle.png",
+      "by_goal_file": "templates/cropped/btn_friend_battle.png",
+      "asset_available": true
+    },
+    {
+      "slug": "btn_battle",
+      "text": "BATTLE",
+      "confidence": 0.853,
+      "source_video": "04_screen-20261210-071247",
+      "bbox_2340": [
+        1550,
+        876,
+        1824,
+        965
+      ],
+      "center_2340": [
+        1687,
+        920
+      ],
+      "center_1920": [
+        1386,
+        920
+      ],
+      "width": 274,
+      "height": 89,
+      "file": "btn_battle.png",
+      "by_goal_file": "templates/cropped/btn_battle.png",
+      "asset_available": true
+    },
+    {
+      "slug": "tab_friends",
+      "text": "FRIENDS",
+      "confidence": 0.871,
+      "source_video": "05_screen-20261210-071531",
+      "bbox_2340": [
+        655,
+        176,
+        898,
+        253
+      ],
+      "center_2340": [
+        776,
+        214
+      ],
+      "center_1920": [
+        576,
+        214
+      ],
+      "width": 243,
+      "height": 77,
+      "file": "tab_friends.png",
+      "by_goal_file": "templates/cropped/tab_friends.png",
+      "asset_available": true
+    }
+  ],
+  "sprite_atlases": [
+    {
+      "atlas": "hd/friend/friend_ui",
+      "slug": "hd__friend__friend_ui",
+      "by_goal_dir": "templates/sprites/hd__friend__friend_ui",
+      "sprite_count": 21,
+      "sprites": [
+        "entry_bg.png",
+        "entry_friend_pop_bg.png",
+        "entry_friend_pop_press_bg.png",
+        "entry_friends_ch01.png",
+        "entry_none_friends_bg.png",
+        "entry_none_friends_plus.png",
+        "entry_pop_bg00.png",
+        "entry_pop_bg03.png",
+        "friends_about_help_bg.png",
+        "friends_btn_00.png",
+        "friends_point_arrow00.png",
+        "friends_point_icon00.png",
+        "friends_profile_frame02.png",
+        "friends_profile_frame03.png",
+        "invite_bg_00.png",
+        "invite_bg_01.png",
+        "invite_bg_frame00.png",
+        "invite_bg_frame01.png",
+        "invite_dot.png",
+        "invite_icon_00.png",
+        "invite_stamp.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "hd/friend/ml_friend_locale_en",
+      "slug": "hd__friend__ml_friend_locale_en",
+      "by_goal_dir": "templates/sprites/hd__friend__ml_friend_locale_en",
+      "sprite_count": 1,
+      "sprites": [
+        "ml_invite_btn_done_en.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "pvp_popup/pvp_popup",
+      "slug": "pvp_popup__pvp_popup",
+      "by_goal_dir": "templates/sprites/pvp_popup__pvp_popup",
+      "sprite_count": 9,
+      "sprites": [
+        "back_glow1.png",
+        "back_glow2.png",
+        "particle.png",
+        "pvp_popup01_bro_bg01.png",
+        "pvp_popup01_red_bg_center01.png",
+        "pvp_popup01_red_bg_center02.png",
+        "pvp_popup01_red_bg_left.png",
+        "pvp_popup01_red_rank_shadow.png",
+        "pvp_season_start_img.png"
+      ],
+      "asset_available": true
+    },
+    {
+      "atlas": "pvp_popup/ml_pvp_popup_en",
+      "slug": "pvp_popup__ml_pvp_popup_en",
+      "by_goal_dir": "templates/sprites/pvp_popup__ml_pvp_popup_en",
+      "sprite_count": 3,
+      "sprites": [
+        "ml_pvp_popup_title_downgrade_en.png",
+        "ml_pvp_popup_title_upgrade_en.png",
+        "ml_pvp_season_result_en.png"
+      ],
+      "asset_available": true
+    }
+  ],
+  "standalone_sprites": [],
+  "counts": {
+    "cropped_templates": 3,
+    "sprites": 34
+  }
+}
